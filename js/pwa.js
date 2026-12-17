@@ -59,7 +59,12 @@ async function downloadAudio() {
 }
 
 function updateBanner(reg) {
-  const show = () => { if (reg.waiting && navigator.serviceWorker.controller) $('#upd').hidden = false; };
+  // hors leçon : la mise à jour s'applique toute seule ; pendant une leçon : bandeau
+  const show = () => {
+    if (!reg.waiting || !navigator.serviceWorker.controller) return;
+    if ($('#L').hidden) reg.waiting.postMessage('skipWaiting');
+    else $('#upd').hidden = false;
+  };
   show();
   reg.addEventListener('updatefound', () => {
     const w = reg.installing;
