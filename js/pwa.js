@@ -97,7 +97,7 @@ export async function initPwa() {
   $('#dlau').addEventListener('click', downloadAudio);
   if ('serviceWorker' in navigator && window.isSecureContext) {
     try {
-      const reg = await navigator.serviceWorker.register('sw.js');
+      const reg = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
       updateBanner(reg);
       await navigator.serviceWorker.ready;
       ready = true;
