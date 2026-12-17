@@ -86,10 +86,11 @@ const renderStatsView = () => renderStats($('#stats'), S, C, { lessonDone });
 function toast(t) { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2600); }
 
 /* ---------- construction des exercices ---------- */
-const TYPES = ['hz2fr', 'listen', 'fr2hz', 'zy'];
+// exercices de base ; « bon zhuyin » seulement si le zhuyin est activé dans les Réglages
+const types = () => S.set.zy ? ['hz2fr', 'listen', 'fr2hz', 'zy'] : ['hz2fr', 'listen', 'fr2hz', 'hz2fr'];
 const nSyl = w => w.z.trim().split(/\s+/).length;
 const canTone = w => w.z && nSyl(w) <= 3 && !hasThirdToneSandhi(w.z);
-const canType = w => w.z && nSyl(w) <= 3;
+const canType = w => S.set.zy && w.z && nSyl(w) <= 3;
 const canWrite = w => S.set.write && [...w.h].some(c => C.strokes[c]);
 
 function mcq(w, t, pool) {
@@ -148,7 +149,7 @@ function buildLesson(u, li) {
   const local = u.lessons.slice(0, li + 1).flat();
   const q = [];
   if (li === 0 && u.grammar.length) q.push({ t: 'gram', g: u.grammar });
-  words.forEach((w, k) => { q.push({ t: 'intro', w }); q.push(mcq(w, TYPES[k % 4], local)); });
+  words.forEach((w, k) => { q.push({ t: 'intro', w }); q.push(mcq(w, types()[k % 4], local)); });
   const practice = [];
   let pp = sh(words).slice(0, 4);
   if (pp.length < 4) pp = pp.concat(sh(local.filter(x => !pp.includes(x))).slice(0, 4 - pp.length));
@@ -156,7 +157,7 @@ function buildLesson(u, li) {
   const ty = sh(words).find(canType); if (ty) practice.push({ t: 'type', w: ty });
   const to = sh(words).find(canTone); if (to) practice.push(toneQ(to));
   const wr = sh(words).sort((a, b) => a.h.length - b.h.length).find(canWrite); if (wr) practice.push(writeQ(wr));
-  sh(words).slice(0, 2).forEach(w => practice.push(mcq(w, TYPES[1 + (Math.random() * 3 | 0)], local)));
+  sh(words).slice(0, 2).forEach(w => practice.push(mcq(w, types()[1 + (Math.random() * 3 | 0)], local)));
   q.push(...sh(practice));
   const sents = sentencesFor(u, li);
   sents.forEach(s => q.push({ t: 'sent', s }));
@@ -170,7 +171,7 @@ function buildReview(words, opts = {}) {
   const lw = learned(), pool = lw.length >= 8 ? lw : WL;
   const q = [];
   words.forEach(w => {
-    const kinds = ['hz2fr', 'listen', 'fr2hz', 'zy'];
+    const kinds = ['hz2fr', 'listen', 'fr2hz'].concat(S.set.zy ? ['zy'] : []);
     if (canType(w)) kinds.push('type', 'type');
     if (canTone(w)) kinds.push('tone');
     const k = pick(kinds);
@@ -270,7 +271,7 @@ function show() {
     }
     case 'write': {
       const word = [...w.h].map((c, i) => i === cur.ci ? `<b class="hl">${c}</b>` : c).join('');
-      h = `<h2 class="pr">Écrivez le caractère</h2><p class="hint"><span lang="zh-Hant-TW" class="wctx">${word}</span> ${w.z ? `· ${w.z.split(/\s+/)[cur.ci] || ''}` : ''}${S.set.py && w.p ? ` · ${esc(w.p)}` : ''} · « ${esc(w.f)} »</p><div class="hw-wrap"><div id="hw" class="hw"></div></div><div class="hw-tools"><button class="say" id="demo">Voir l’ordre des traits</button></div><p class="note">Tracez les traits dans l’ordre avec le doigt ou la souris. Un indice apparaît après deux erreurs.</p>`;
+      h = `<h2 class="pr">Écrivez le caractère</h2><p class="hint"><span lang="zh-Hant-TW" class="wctx">${word}</span> ${S.set.zy && w.z ? `· ${w.z.split(/\s+/)[cur.ci] || ''}` : ''}${S.set.py && w.p ? ` · ${esc(w.p)}` : ''} · « ${esc(w.f)} »</p><div class="hw-wrap"><div id="hw" class="hw"></div></div><div class="hw-tools"><button class="say" id="demo">Voir l’ordre des traits</button></div><p class="note">Tracez les traits dans l’ordre avec le doigt ou la souris. Un indice apparaît après deux erreurs.</p>`;
       go.disabled = false; go.textContent = 'Passer';
       break;
     }
@@ -361,7 +362,7 @@ ex.addEventListener('click', e => {
   if (b.dataset.a !== undefined) { cur.a.splice(+b.dataset.a, 1); rs(); return; }
 });
 
-const wordAns = w => `<span lang="zh-Hant-TW">${w.h}</span> · ${w.z}${S.set.py ? ' · ' + w.p : ''} — ${esc(w.f)}`;
+const wordAns = w => `<span lang="zh-Hant-TW">${w.h}</span>${S.set.zy ? ' · ' + w.z : ''}${S.set.py ? ' · ' + w.p : ''} — ${esc(w.f)}`;
 function check() {
   let good, ans;
   const w = cur.w;

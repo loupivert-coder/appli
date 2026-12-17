@@ -10,7 +10,7 @@ export const defaults = () => ({
   xp: 0, streak: 0, best: 0, last: '',
   cards: {},                 // id du mot -> fiche de révision (voir srs.js)
   days: {},                  // AAAA-MM-JJ -> { xp, lessons, reviews, ok, ko }
-  set: { zy: true, py: true, pyOn: 1, auto: true, write: true, goal: 30 }
+  set: { zy: false, py: true, pyOn: 2, auto: true, write: true, goal: 30 }
 });
 
 /**
@@ -23,7 +23,8 @@ export function migrate(d, content, today = dayKey()) {
   S.xp = +d.xp || 0; S.streak = +d.streak || 0; S.best = Math.max(+d.best || 0, S.streak); S.last = d.last || '';
   S.set = { ...S.set, ...(d.set || {}) };
   // pinyin affiché par défaut (comme les applis du même genre) : activé une fois pour les anciennes sauvegardes
-  if (!S.set.pyOn) { S.set.py = true; S.set.pyOn = 1; }
+  // pinyin seul par défaut, comme les applis pour débutants (zhuyin à activer dans les Réglages)
+  if ((S.set.pyOn || 0) < 2) { S.set.py = true; S.set.zy = false; S.set.pyOn = 2; }
   if (d.days && typeof d.days === 'object') S.days = d.days;
   if (d.cards && typeof d.cards === 'object') {
     for (const [id, c] of Object.entries(d.cards)) if (content.byId[id] && c && c.due) S.cards[id] = { ...newCard(today), ...c };

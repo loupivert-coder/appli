@@ -59,7 +59,7 @@ t('migration v1 (par caractères) et v2 (par identifiant)', () => {
   const v1 = migrate({ xp: 30, streak: 2, learned: { '你好': 1, '不存在': 1 }, set: { py: true } }, content, '2026-12-17');
   assert.deepEqual(Object.keys(v1.cards), ['ni3hao3']);
   assert.equal(v1.cards.ni3hao3.due, '2026-12-17');
-  assert.equal(v1.set.py, true); assert.equal(v1.set.zy, true); assert.equal(v1.set.goal, 30);
+  assert.equal(v1.set.py, true); assert.equal(v1.set.zy, false); assert.equal(v1.set.goal, 30);
   const v2 = migrate({ version: 2, xp: 5, learned: { xie4xie5: 1 } }, content, '2026-12-17');
   assert.deepEqual(Object.keys(v2.cards), ['xie4xie5']);
 });
