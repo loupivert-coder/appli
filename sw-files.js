@@ -1,6 +1,6 @@
 // Généré par npm run build : ne pas modifier à la main.
 self.LANTERNE = {
- "version": "bb7664815627",
+ "version": "b3864b0ff15e",
  "files": [
   "index.html",
   "manifest.webmanifest",
@@ -33,6 +33,7 @@ self.LANTERNE = {
   "js/zhuyin.js",
   "vendor/hanzi-writer.min.js",
   "data/index.json",
+  "data/readings.json",
   "data/units/animaux-nature.json",
   "data/units/argent.json",
   "data/units/banque-poste.json",

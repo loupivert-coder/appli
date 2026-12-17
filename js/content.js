@@ -6,12 +6,13 @@ export const isPunct = t => /^[\p{P}\s]+$/u.test(t);
 
 export async function loadContent(base = 'data/') {
   const index = await (await fetch(base + 'index.json')).json();
-  const [raw, strokes] = await Promise.all([
+  const [raw, strokes, readings] = await Promise.all([
     Promise.all(index.units.map(id => fetch(`${base}units/${id}.json`).then(r => {
       if (!r.ok) throw new Error(`Unité introuvable : ${id}`);
       return r.json();
     }))),
-    fetch(base + 'strokes/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    fetch(base + 'strokes/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch(base + 'readings.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
   ]);
 
   const byId = {};       // id -> mot
@@ -40,5 +41,5 @@ export async function loadContent(base = 'data/') {
     } : null;
     delete u.raw;
   });
-  return { units, byId, byHanzi, words: Object.values(byId), strokes };
+  return { units, byId, byHanzi, words: Object.values(byId), strokes, readings };
 }

@@ -69,6 +69,12 @@ h1 span{margin-left:.2em;font-weight:700;opacity:.9}
 .wd .zy{letter-spacing:.06em}
 .wd.big b{font-size:clamp(56px,14vw,88px);line-height:1.1}
 .wd.big small{font-size:18px}
+.wd.in{vertical-align:bottom;margin:0 2px;line-height:1.15}
+.wd.in b{font-size:1.2em}
+.wd.in small{font-size:12px}
+.gram p,.gram h3,.note{line-height:1.9}
+.gram .ex{align-items:center}
+.gram .exz .wd.in b{font-size:22px}
 .card{display:grid;justify-items:center;gap:12px;padding:28px 16px;border-radius:24px;background:var(--soft);text-align:center}
 .fr{font-size:22px;font-weight:800;margin:0}
 .say{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:var(--jade);color:#fff;border-radius:999px;padding:10px 18px;font-weight:800;min-height:44px}

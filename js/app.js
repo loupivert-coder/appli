@@ -31,9 +31,17 @@ function say(t, o = {}) { if (!t) return; play(t, o.voice === 'B' ? 'B' : 'A', x
 
 const spk = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
-function W(w, o = {}) { return `<span class="wd${o.big ? ' big' : ''}">${S.set.zy && !o.noz && w.z ? `<small class="zy">${w.z}</small>` : ''}<b lang="zh-Hant-TW">${w.h}</b>${S.set.py && !o.nop && w.p ? `<small class="py">${w.p}</small>` : ''}</span>`; }
+function W(w, o = {}) { return `<span class="wd${o.big ? ' big' : ''}${o.in ? ' in' : ''}">${S.set.zy && !o.noz && w.z ? `<small class="zy">${w.z}</small>` : ''}<b lang="zh-Hant-TW">${w.h}</b>${S.set.py && !o.nop && w.p ? `<small class="py">${w.p}</small>` : ''}</span>`; }
+/** Texte libre : chaque passage en caractères chinois reçoit zhuyin et pinyin (data/readings.json). */
+const HAN = /\p{Script=Han}+/gu;
+function annot(run) {
+  const seg = C && C.readings && C.readings[run];
+  if (seg) return seg.map(([h, z, p]) => W({ h, z, p }, { in: 1 })).join('');
+  return [...run].map(c => { const w = C && C.byHanzi[c]; return w ? W(w, { in: 1 }) : `<b lang="zh-Hant-TW">${c}</b>`; }).join('');
+}
+function ZH(s) { s = String(s ?? ''); let out = '', i = 0; for (const m of s.matchAll(HAN)) { out += esc(s.slice(i, m.index)) + annot(m[0]); i = m.index + m[0].length; } return out + esc(s.slice(i)); }
 /** Une phrase : un bloc par mot (zhuyin au-dessus), la ponctuation telle quelle. */
-const line = (toks, o = {}) => `<span class="line">${toks.map(t => t.punct ? `<span class="pu" lang="zh-Hant-TW">${t.h}</span>` : W(t, { nop: 1, ...o })).join('')}</span>`;
+const line = (toks, o = {}) => `<span class="line">${toks.map(t => t.punct ? `<span class="pu" lang="zh-Hant-TW">${t.h}</span>` : W(t, o)).join('')}</span>`;
 
 function lan(st, ch) {
   const body = st === 'lock' ? 'var(--lock)' : 'var(--red)', tx = st === 'lock' ? 'var(--mute)' : '#fff';
@@ -224,7 +232,7 @@ const TONE_PATH = { 1: 'M4 6H28', 2: 'M4 22L28 5', 3: 'M4 14Q14 30 28 20', 4: 'M
 const toneIcon = t => `<span class="ti"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">${t === 5 ? '<circle cx="16" cy="18" r="4" fill="currentColor"/>' : `<path d="${TONE_PATH[t]}" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>`}</svg><small>${TONE_NAME[t]}</small></span>`;
 
 function gramHtml(g) {
-  return `<p class="lab">Point de grammaire</p><div class="gram">${g.map(x => `<article><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${(x.examples || []).map(([zh, fr]) => `<div class="ex"><b lang="zh-Hant-TW">${esc(zh)}</b><button class="say round" data-say="${esc(zh)}" aria-label="Écouter">${spk}</button><span>${esc(fr)}</span></div>`).join('')}</article>`).join('')}</div>`;
+  return `<p class="lab">Point de grammaire</p><div class="gram">${g.map(x => `<article><h3>${ZH(x.title)}</h3><p>${ZH(x.text)}</p>${(x.examples || []).map(([zh, fr]) => `<div class="ex"><span class="exz">${ZH(zh)}</span><button class="say round" data-say="${esc(zh)}" aria-label="Écouter">${spk}</button><span>${esc(fr)}</span></div>`).join('')}</article>`).join('')}</div>`;
 }
 
 function show() {
@@ -233,14 +241,14 @@ function show() {
   const w = cur.w; let h = '';
   switch (cur.t) {
     case 'gram': h = gramHtml(cur.g); go.disabled = false; go.textContent = 'Continuer'; break;
-    case 'intro': h = `<p class="lab">Nouveau mot</p><div class="card">${W(w, { big: 1 })}<p class="fr">${esc(w.f)}</p>${w.n ? `<p class="note">${esc(w.n)}</p>` : ''}<button class="say" data-say="${w.h}">${spk} Écouter</button></div>`; go.disabled = false; go.textContent = 'Continuer'; break;
+    case 'intro': h = `<p class="lab">Nouveau mot</p><div class="card">${W(w, { big: 1 })}<p class="fr">${esc(w.f)}</p>${w.n ? `<p class="note">${ZH(w.n)}</p>` : ''}<button class="say" data-say="${w.h}">${spk} Écouter</button></div>`; go.disabled = false; go.textContent = 'Continuer'; break;
     case 'hz2fr': h = `<h2 class="pr">Que veut dire ce mot ?</h2><div class="q">${W(w, { big: 1 })}<button class="say round" data-say="${w.h}" aria-label="Écouter">${spk}</button></div>${opts(x => esc(x.f))}`; break;
-    case 'listen': h = `<h2 class="pr">Écoutez, puis choisissez le bon mot</h2><button class="say huge" data-say="${w.h}" aria-label="Réécouter">${spk}</button>${opts(x => W(x, { nop: 1 }))}`; break;
-    case 'fr2hz': h = `<h2 class="pr">Comment dit-on « ${esc(w.f)} » ?</h2>${opts(x => W(x, { nop: 1 }))}`; break;
+    case 'listen': h = `<h2 class="pr">Écoutez, puis choisissez le bon mot</h2><button class="say huge" data-say="${w.h}" aria-label="Réécouter">${spk}</button>${opts(x => W(x))}`; break;
+    case 'fr2hz': h = `<h2 class="pr">Comment dit-on « ${esc(w.f)} » ?</h2>${opts(x => W(x))}`; break;
     case 'zy': h = `<h2 class="pr">Quel est le bon zhuyin ?</h2><div class="q">${W(w, { big: 1, noz: 1, nop: 1 })}<button class="say round" data-say="${w.h}" aria-label="Écouter">${spk}</button></div>${opts(x => `<span class="zyo">${x.z}</span>`)}`; break;
     case 'pairs':
       pk = { L: null, R: null }; miss = 0; cur.bad = new Set(); go.hidden = true;
-      h = `<h2 class="pr">Associez les paires</h2><div class="pg"><div class="pc">${sh(cur.ws).map(x => `<button class="opt" data-p="L" data-h="${x.id}" data-c="${x.h}">${W(x, { nop: 1 })}</button>`).join('')}</div><div class="pc">${sh(cur.ws).map(x => `<button class="opt" data-p="R" data-h="${x.id}">${esc(x.f)}</button>`).join('')}</div></div>`;
+      h = `<h2 class="pr">Associez les paires</h2><div class="pg"><div class="pc">${sh(cur.ws).map(x => `<button class="opt" data-p="L" data-h="${x.id}" data-c="${x.h}">${W(x)}</button>`).join('')}</div><div class="pc">${sh(cur.ws).map(x => `<button class="opt" data-p="R" data-h="${x.id}">${esc(x.f)}</button>`).join('')}</div></div>`;
       break;
     case 'sent': {
       const s = cur.s;
@@ -256,13 +264,13 @@ function show() {
       h = `<h2 class="pr">Quels tons entendez-vous ?</h2><div class="q">${W(w, { big: 1, noz: 1, nop: 1 })}<button class="say round" data-say="${w.h}" aria-label="Écouter">${spk}</button></div>${opts(a => `<span class="tones-o">${a.map(toneIcon).join('')}</span>`)}`;
       break;
     case 'cloze': {
-      const parts = cur.s.all.map((t, k) => k === cur.k ? `<span class="blank" aria-label="mot manquant">？</span>` : t.punct ? `<span class="pu">${t.h}</span>` : W(t, { nop: 1 }));
-      h = `<h2 class="pr">Complétez la phrase</h2><div class="cz"><span class="line">${parts.join('')}</span><p class="hint">« ${esc(cur.s.f)} »</p></div>${opts(x => W(x, { nop: 1 }))}`;
+      const parts = cur.s.all.map((t, k) => k === cur.k ? `<span class="blank" aria-label="mot manquant">？</span>` : t.punct ? `<span class="pu">${t.h}</span>` : W(t));
+      h = `<h2 class="pr">Complétez la phrase</h2><div class="cz"><span class="line">${parts.join('')}</span><p class="hint">« ${esc(cur.s.f)} »</p></div>${opts(x => W(x))}`;
       break;
     }
     case 'write': {
       const word = [...w.h].map((c, i) => i === cur.ci ? `<b class="hl">${c}</b>` : c).join('');
-      h = `<h2 class="pr">Écrivez le caractère</h2><p class="hint"><span lang="zh-Hant-TW" class="wctx">${word}</span> ${w.z ? `· ${w.z.split(/\s+/)[cur.ci] || ''}` : ''} · « ${esc(w.f)} »</p><div class="hw-wrap"><div id="hw" class="hw"></div></div><div class="hw-tools"><button class="say" id="demo">Voir l’ordre des traits</button></div><p class="note">Tracez les traits dans l’ordre avec le doigt ou la souris. Un indice apparaît après deux erreurs.</p>`;
+      h = `<h2 class="pr">Écrivez le caractère</h2><p class="hint"><span lang="zh-Hant-TW" class="wctx">${word}</span> ${w.z ? `· ${w.z.split(/\s+/)[cur.ci] || ''}` : ''}${S.set.py && w.p ? ` · ${esc(w.p)}` : ''} · « ${esc(w.f)} »</p><div class="hw-wrap"><div id="hw" class="hw"></div></div><div class="hw-tools"><button class="say" id="demo">Voir l’ordre des traits</button></div><p class="note">Tracez les traits dans l’ordre avec le doigt ou la souris. Un indice apparaît après deux erreurs.</p>`;
       go.disabled = false; go.textContent = 'Passer';
       break;
     }
@@ -312,8 +320,8 @@ function nextDlg() {
 
 /* --- phrases à construire --- */
 function rs() {
-  $('#ans').innerHTML = cur.a.map((k, j) => `<button class="tile" data-a="${j}">${W(cur.bank[k], { nop: 1 })}</button>`).join('');
-  $('#bank').innerHTML = cur.bank.map((t, k) => `<button class="tile${cur.a.includes(k) ? ' used' : ''}" data-b="${k}">${W(t, { nop: 1 })}</button>`).join('');
+  $('#ans').innerHTML = cur.a.map((k, j) => `<button class="tile" data-a="${j}">${W(cur.bank[k])}</button>`).join('');
+  $('#bank').innerHTML = cur.bank.map((t, k) => `<button class="tile${cur.a.includes(k) ? ' used' : ''}" data-b="${k}">${W(t)}</button>`).join('');
   go.disabled = !cur.a.length;
 }
 function renderZin() {
@@ -360,7 +368,7 @@ function check() {
   if (cur.t === 'sent') {
     const s = cur.s;
     good = cur.a.map(k => cur.bank[k].h).join('') === s.tok.map(t => t.h).join('');
-    ans = `<span lang="zh-Hant-TW">${s.text}</span> <span class="note">(${s.tok.map(t => S.set.py ? t.p : t.z).join(' ')})</span>`; say(s.text);
+    ans = line(s.all); say(s.text);
     if (good) s.tok.forEach(t => mark(t, true));
   } else if (cur.t === 'type') {
     const alt = w.z.trim().split(/\s+/).map(x => x.startsWith('˙') ? x.slice(1) + '˙' : x).join('');
@@ -373,7 +381,7 @@ function check() {
     const l = cur.d.lines[cur.step]; good = cur.o[sel] === l;
     ex.querySelectorAll('.opt').forEach((o, k) => { if (cur.o[k] === l) o.classList.add('good'); else if (k === sel) o.classList.add('bad'); });
     if (!good) cur.miss++;
-    ans = `<span lang="zh-Hant-TW">${l.text}</span> — ${esc(l.f)}`; say(l.text, { voice: 'B' });
+    ans = `${line(l.all)} — ${esc(l.f)}`; say(l.text, { voice: 'B' });
   } else {
     if (sel === null) return;
     if (cur.t === 'tone') {
@@ -383,7 +391,7 @@ function check() {
     } else {
       good = cur.o[sel].h === w.h;
       ex.querySelectorAll('.opt').forEach((o, k) => { if (cur.o[k].h === w.h) o.classList.add('good'); else if (k === sel) o.classList.add('bad'); });
-      ans = cur.t === 'cloze' ? `<span lang="zh-Hant-TW">${cur.s.text}</span> — ${esc(cur.s.f)}` : wordAns(w);
+      ans = cur.t === 'cloze' ? `${line(cur.s.all)} — ${esc(cur.s.f)}` : wordAns(w);
     }
     say(cur.t === 'cloze' ? cur.s.text : w.h); mark(w, good);
   }

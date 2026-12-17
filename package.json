@@ -10,8 +10,9 @@
     "format": "node scripts/format-content.mjs",
     "assets": "node scripts/build-assets.mjs",
     "audio": "node scripts/generate-audio.mjs",
-    "build": "node scripts/build-sw.mjs",
-    "fonts": "node scripts/build-fonts.mjs"
+    "build": "node scripts/build-readings.mjs && node scripts/build-sw.mjs",
+    "fonts": "node scripts/build-fonts.mjs",
+    "readings": "node scripts/build-readings.mjs"
   },
   "devDependencies": {
     "hanzi-writer": "^3.7.3",

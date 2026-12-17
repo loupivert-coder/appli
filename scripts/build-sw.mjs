@@ -28,6 +28,7 @@ export function appFiles() {
     ...list('js', f => f.endsWith('.js')),
     'vendor/hanzi-writer.min.js',
     'data/index.json',
+    'data/readings.json',
     ...list('data/units', f => f.endsWith('.json')),
     ...list('data/strokes', f => f.endsWith('.json')),
   ].filter(f => fs.existsSync(path.join(root, f)));

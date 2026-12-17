@@ -57,7 +57,7 @@ export function renderStats(el, S, C, { lessonDone }) {
   <h3>Progression par unité</h3>
   <ul class="units">${units}</ul>
   <h3>Mots à travailler</h3>
-  ${hard.length ? `<ul class="hard">${hard.map(w => `<li><button class="say-w" data-c="${esc(w.h)}"><b lang="zh-Hant-TW">${esc(w.h)}</b><small>${esc(w.z)}</small></button><span>${esc(w.f)}</span></li>`).join('')}</ul>` : '<p class="note">Aucun mot difficile pour l’instant.</p>'}`;
+  ${hard.length ? `<ul class="hard">${hard.map(w => `<li><button class="say-w" data-c="${esc(w.h)}"><b lang="zh-Hant-TW">${esc(w.h)}</b><small>${esc(w.z)}${S.set && S.set.py && w.p ? ' · ' + esc(w.p) : ''}</small></button><span>${esc(w.f)}</span></li>`).join('')}</ul>` : '<p class="note">Aucun mot difficile pour l’instant.</p>'}`;
 
   const chart = el.querySelector('.chart'), tip = chart.querySelector('.tip');
   const showTip = c => {
