@@ -16,5 +16,13 @@
       {"id": "zai4jian4", "hanzi": "再見", "zhuyin": "ㄗㄞˋ ㄐㄧㄢˋ", "pinyin": "zàijiàn", "fr": "au revoir"}
     ]}
   ],
-  "sentences": []
+  "sentences": [],
+  "dialogue": {"context": "Dans la rue, le matin", "lines": [
+    {"id": "d-salutations-1", "who": "A", "tokens": ["早安", "！"], "fr": "Bonjour !"},
+    {"id": "d-salutations-2", "who": "B", "tokens": ["早安", "！"], "fr": "Bonjour !"},
+    {"id": "d-salutations-3", "who": "A", "tokens": ["對不起", "！"], "fr": "Pardon !"},
+    {"id": "d-salutations-4", "who": "B", "tokens": ["沒關係", "。"], "fr": "Ce n’est pas grave."},
+    {"id": "d-salutations-5", "who": "A", "tokens": ["謝謝", "！", "再見", "！"], "fr": "Merci ! Au revoir !"},
+    {"id": "d-salutations-6", "who": "B", "tokens": ["再見", "！"], "fr": "Au revoir !"}
+  ]}
 }

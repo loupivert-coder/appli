@@ -44,7 +44,9 @@ function checkWord(w, where) {
   nWords++;
 }
 
+const isPunct = t => /^[\p{P}\s]+$/u.test(t);
 function resolveToken(t) {
+  if (isPunct(t)) return true;                       // ponctuation : 。！？，
   if (ids.has(t)) return true;                       // jeton donné par identifiant
   const c = known.get(t);
   if (!c) return 'inconnu';
@@ -77,12 +79,29 @@ for (const uid of index.units) {
     checkTokens(s.tokens, at);
     nSent++;
   }
-  for (const [k, d] of (u.dialogue || []).entries()) {
-    const at = `${uid} dialogue réplique ${k + 1}`;
-    if (!d.id) err(at, 'identifiant manquant'); else if (ids.has(d.id)) err(at, 'identifiant déjà utilisé'); else ids.set(d.id, at);
-    if (!Array.isArray(d.tokens) || !d.fr) err(at, 'tokens ou fr manquant'); else checkTokens(d.tokens, at);
+  if (!u.dialogue) warn(uid, 'pas de mini-dialogue');
+  else {
+    if (!u.dialogue.context) err(`${uid} dialogue`, 'champ « context » manquant');
+    const lines = u.dialogue.lines || [];
+    if (lines.length < 2) err(`${uid} dialogue`, 'au moins 2 répliques');
+    if (!lines.some(d => d.who === 'B')) err(`${uid} dialogue`, 'aucune réplique de B (le rôle de l’apprenant)');
+    for (const [k, d] of lines.entries()) {
+      const at = `${uid} dialogue réplique ${k + 1}`;
+      if (!d.id) err(at, 'identifiant manquant'); else if (ids.has(d.id)) err(at, 'identifiant déjà utilisé'); else ids.set(d.id, at);
+      if (d.who !== 'A' && d.who !== 'B') err(at, '« who » doit valoir A ou B');
+      if (!Array.isArray(d.tokens) || !d.fr) err(at, 'tokens ou fr manquant'); else checkTokens(d.tokens, at);
+    }
   }
 }
+
+// données d'écriture (npm run assets)
+const strokesFile = path.join(root, 'data', 'strokes', 'index.json');
+if (fs.existsSync(strokesFile)) {
+  const strokes = JSON.parse(fs.readFileSync(strokesFile, 'utf8'));
+  const miss = new Set();
+  for (const ws of known.values()) for (const w of ws) for (const c of w.hanzi) if (/\p{Script=Han}/u.test(c) && !strokes[c]) miss.add(c);
+  if (miss.size) warn('écriture', `pas de données pour ${[...miss].join(' ')} : lancer « npm run assets »`);
+} else warn('écriture', 'data/strokes/index.json absent : lancer « npm run assets »');
 
 console.log(`${index.units.length} unités, ${nWords} mots, ${nSent} phrases.`);
 if (doubts.length) { console.log(`\nEntrées incertaines (${doubts.length}) :`); doubts.forEach(d => console.log('  ? ' + d)); }

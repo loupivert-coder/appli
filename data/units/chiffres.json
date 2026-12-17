@@ -19,5 +19,11 @@
       {"id": "shi2", "hanzi": "十", "zhuyin": "ㄕˊ", "pinyin": "shí", "fr": "dix"}
     ]}
   ],
-  "sentences": []
+  "sentences": [],
+  "dialogue": {"context": "On compte ensemble", "lines": [
+    {"id": "d-chiffres-1", "who": "A", "tokens": ["一", "、", "二", "、", "三", "！"], "fr": "Un, deux, trois !"},
+    {"id": "d-chiffres-2", "who": "B", "tokens": ["四", "、", "五", "、", "六", "！"], "fr": "Quatre, cinq, six !"},
+    {"id": "d-chiffres-3", "who": "A", "tokens": ["七", "、", "八", "、", "九", "！"], "fr": "Sept, huit, neuf !"},
+    {"id": "d-chiffres-4", "who": "B", "tokens": ["十", "！"], "fr": "Dix !"}
+  ]}
 }

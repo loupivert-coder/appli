@@ -23,6 +23,10 @@ export function formatUnit(u) {
         L.push('    ]}' + (j < v.length - 1 ? ',' : ''));
       });
       L.push('  ]' + end);
+    } else if (k === 'dialogue' && v && Array.isArray(v.lines)) {
+      L.push('  "dialogue": {' + Object.keys(v).filter(x => x !== 'lines').map(x => `"${x}": ${JSON.stringify(v[x])}, `).join('') + '"lines": [');
+      v.lines.forEach((x, n) => L.push('    ' + one(x) + (n < v.lines.length - 1 ? ',' : '')));
+      L.push('  ]}' + end);
     } else if (Array.isArray(v) && v.length && typeof v[0] === 'object') {
       L.push(`  "${k}": [`);
       v.forEach((x, n) => L.push('    ' + one(x) + (n < v.length - 1 ? ',' : '')));

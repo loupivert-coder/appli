@@ -6,7 +6,13 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/serve.mjs",
-    "test": "node scripts/check-content.mjs",
-    "format": "node scripts/format-content.mjs"
+    "test": "node scripts/check-content.mjs && node scripts/test-engine.mjs",
+    "format": "node scripts/format-content.mjs",
+    "assets": "node scripts/build-assets.mjs"
+  },
+  "devDependencies": {
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1",
+    "hanzi-writer-data-acjk": "^1.0.0"
   }
 }

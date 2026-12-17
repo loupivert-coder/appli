@@ -24,5 +24,11 @@
   "sentences": [
     {"id": "s-se-presenter-1", "tokens": ["我", "是", "法國人"], "fr": "Je suis français(e)."},
     {"id": "s-se-presenter-2", "tokens": ["他", "是", "臺灣人"], "fr": "Il est taïwanais."}
-  ]
+  ],
+  "dialogue": {"context": "Premier cours de chinois", "lines": [
+    {"id": "d-se-presenter-1", "who": "A", "tokens": ["你好", "！", "我", "是", "老師", "。"], "fr": "Bonjour ! Je suis le professeur."},
+    {"id": "d-se-presenter-2", "who": "B", "tokens": ["你好", "！", "我", "是", "法國人", "。"], "fr": "Bonjour ! Je suis français(e)."},
+    {"id": "d-se-presenter-3", "who": "A", "tokens": ["他", "是", "臺灣人", "。"], "fr": "Lui, il est taïwanais."},
+    {"id": "d-se-presenter-4", "who": "B", "tokens": ["你好", "！"], "fr": "Bonjour !"}
+  ]}
 }

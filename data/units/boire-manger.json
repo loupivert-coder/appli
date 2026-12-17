@@ -24,5 +24,11 @@
   "sentences": [
     {"id": "s-boire-manger-1", "tokens": ["我", "要", "喝", "珍珠奶茶"], "fr": "Je veux boire un thé aux perles."},
     {"id": "s-boire-manger-2", "tokens": ["便當", "很", "好吃"], "fr": "Le bento est très bon."}
-  ]
+  ],
+  "dialogue": {"context": "À l’heure du déjeuner", "lines": [
+    {"id": "d-boire-manger-1", "who": "A", "tokens": ["我", "要", "吃", "便當", "。"], "fr": "Je veux manger un bento."},
+    {"id": "d-boire-manger-2", "who": "B", "tokens": ["我", "要", "喝", "珍珠奶茶", "。"], "fr": "Moi, je veux boire un thé aux perles."},
+    {"id": "d-boire-manger-3", "who": "A", "tokens": ["便當", "很", "好吃", "！"], "fr": "Le bento est très bon !"},
+    {"id": "d-boire-manger-4", "who": "B", "tokens": ["很", "好吃", "！"], "fr": "Très bon !"}
+  ]}
 }

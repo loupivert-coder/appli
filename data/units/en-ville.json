@@ -20,5 +20,12 @@
   "sentences": [
     {"id": "s-en-ville-1", "tokens": ["捷運", "在哪裡"], "fr": "Où est le métro ?"},
     {"id": "s-en-ville-2", "tokens": ["這個", "多少錢"], "fr": "Combien coûte ceci ?"}
-  ]
+  ],
+  "dialogue": {"context": "Au marché de nuit", "lines": [
+    {"id": "d-en-ville-1", "who": "A", "tokens": ["你好", "！"], "fr": "Bonjour !"},
+    {"id": "d-en-ville-2", "who": "B", "tokens": ["你好", "！", "這個", "多少錢", "？"], "fr": "Bonjour ! Combien coûte ceci ?"},
+    {"id": "d-en-ville-3", "who": "A", "tokens": ["五", "十", "。"], "fr": "Cinquante."},
+    {"id": "d-en-ville-4", "who": "B", "tokens": ["謝謝", "！"], "fr": "Merci !"},
+    {"id": "d-en-ville-5", "who": "A", "tokens": ["謝謝", "！", "再見", "！"], "fr": "Merci ! Au revoir !"}
+  ]}
 }

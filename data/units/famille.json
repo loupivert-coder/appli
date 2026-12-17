@@ -20,5 +20,11 @@
   "sentences": [
     {"id": "s-famille-1", "tokens": ["他", "是", "我", "哥哥"], "fr": "C'est mon grand frère."},
     {"id": "s-famille-2", "tokens": ["我", "爸爸", "是", "老師"], "fr": "Mon père est professeur."}
-  ]
+  ],
+  "dialogue": {"context": "Présenter sa famille", "lines": [
+    {"id": "d-famille-1", "who": "A", "tokens": ["他", "是", "我", "爸爸", "。"], "fr": "Voici mon père."},
+    {"id": "d-famille-2", "who": "B", "tokens": ["你好", "！", "我", "是", "法國人", "。"], "fr": "Bonjour ! Je suis français(e)."},
+    {"id": "d-famille-3", "who": "A", "tokens": ["我", "爸爸", "是", "老師", "。"], "fr": "Mon père est professeur."},
+    {"id": "d-famille-4", "who": "B", "tokens": ["我", "媽媽", "是", "老師", "！"], "fr": "Ma mère est professeure !"}
+  ]}
 }

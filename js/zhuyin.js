@@ -119,3 +119,19 @@ export function normPinyin(py) {
 export function hanCount(str) {
   return [...str].filter(c => /\p{Script=Han}/u.test(c)).length;
 }
+
+/** Zhuyin normalisé pour comparer une saisie : sans espaces, sans signe de 1er ton facultatif. */
+export function normZhuyin(zy) {
+  return zy.normalize('NFC').replace(/[\sˉ]/g, '');
+}
+
+/** Tons d'une chaîne zhuyin, ex. "ㄋㄧˇ ㄏㄠˇ" -> [3, 3]. */
+export function tonesOf(zy) {
+  return zy.trim().split(/\s+/).map(s => parseSyllable(s).tone);
+}
+
+/** Vrai si deux 3e tons se suivent : la prononciation réelle diffère alors de l'écrit (sandhi). */
+export function hasThirdToneSandhi(zy) {
+  const t = tonesOf(zy);
+  return t.some((x, i) => x === 3 && t[i + 1] === 3);
+}

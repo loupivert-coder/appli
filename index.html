@@ -27,10 +27,11 @@
     <div class="cta"><button id="cont" class="gold">Commencer</button><button id="rev" class="ghost">Révision</button></div>
   </div>
 </header>
-<nav class="tabs" id="tabs"><button data-v="path" class="on">Parcours</button><button data-v="abc">Alphabet <span lang="zh-Hant-TW">ㄅㄆㄇ</span></button><button data-v="set">Réglages</button></nav>
+<nav class="tabs" id="tabs"><button data-v="path" class="on">Parcours</button><button data-v="abc">Alphabet <span lang="zh-Hant-TW">ㄅㄆㄇ</span></button><button data-v="stats">Statistiques</button><button data-v="set">Réglages</button></nav>
 
 <main>
 <section id="v-path" class="band">
+  <div id="today" class="today"></div>
   <p class="ph" id="ph"></p>
   <div id="path"><p class="loading">Chargement des leçons…</p></div>
 </section>
@@ -43,14 +44,24 @@
   </div>
 </section>
 
+<section id="v-stats" class="band stats-v" hidden>
+  <div class="wrap" id="stats"></div>
+</section>
+
 <section id="v-set" class="band set" hidden>
   <div class="wrap">
     <h2>Réglages</h2>
     <label><input type="checkbox" id="s-zy"> Afficher le zhuyin (ㄅㄆㄇ)</label>
     <label><input type="checkbox" id="s-py"> Afficher le pinyin</label>
     <label><input type="checkbox" id="s-au"> Lire les mots automatiquement</label>
+    <label><input type="checkbox" id="s-wr"> Exercices d’écriture des caractères</label>
+    <label class="sel">Objectif quotidien
+      <select id="s-goal"><option value="10">10 XP · tranquille</option><option value="20">20 XP · régulier</option><option value="30">30 XP · sérieux</option><option value="50">50 XP · intensif</option></select>
+    </label>
     <p id="vs"></p>
-    <p class="note">Votre progression est enregistrée dans ce navigateur, sur cet appareil.</p>
+    <h3>Sauvegarde</h3>
+    <p class="note">Votre progression est enregistrée dans ce navigateur, sur cet appareil. Exportez-la dans un fichier pour la garder en lieu sûr ou la transférer sur un autre appareil.</p>
+    <div class="row"><button id="exp" class="ghost2">Exporter ma progression</button><button id="imp" class="ghost2">Importer un fichier</button><input type="file" id="impf" accept=".json,application/json" hidden></div>
     <button id="rst" class="danger">Remettre ma progression à zéro</button>
   </div>
 </section>
