@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "voices": {
+  "A": "zh-TW-HsiaoChenNeural",
+  "B": "zh-TW-YunJheNeural"
+ },
+ "files": {}
+}

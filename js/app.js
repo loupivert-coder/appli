@@ -6,6 +6,8 @@ import { normZhuyin, tonesOf, hasThirdToneSandhi } from './zhuyin.js';
 import { keyboardHtml, applyKey } from './keyboard.js';
 import { writeQuiz } from './writer.js';
 import { renderStats } from './stats.js';
+import { ini, med, fin, tones, toneDrill } from './alphabet.js';
+import { loadAudio, play, stopAudio, audioCount } from './audio.js';
 
 const $ = s => document.querySelector(s);
 const sh = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -14,26 +16,17 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 
 let C, U, WL, S;
 
-/* ---------- alphabet ---------- */
-const ini = [['ㄅ','b','玻'],['ㄆ','p','坡'],['ㄇ','m','摸'],['ㄈ','f','佛'],['ㄉ','d','得'],['ㄊ','t','特'],['ㄋ','n','訥'],['ㄌ','l','勒'],['ㄍ','g','哥'],['ㄎ','k','科'],['ㄏ','h','喝'],['ㄐ','j','基'],['ㄑ','q','欺'],['ㄒ','x','希'],['ㄓ','zh','知'],['ㄔ','ch','吃'],['ㄕ','sh','詩'],['ㄖ','r','日'],['ㄗ','z','資'],['ㄘ','c','雌'],['ㄙ','s','思']];
-const med = [['ㄧ','i / y','衣'],['ㄨ','u / w','烏'],['ㄩ','ü / yu','迂']];
-const fin = [['ㄚ','a','啊'],['ㄛ','o','喔'],['ㄜ','e','鵝'],['ㄝ','ê','耶'],['ㄞ','ai','哀'],['ㄟ','ei','欸'],['ㄠ','ao','熬'],['ㄡ','ou','歐'],['ㄢ','an','安'],['ㄣ','en','恩'],['ㄤ','ang','昂'],['ㄥ','eng','鞥'],['ㄦ','er','兒']];
-const tones = [['媽','ㄇㄚ','mā','1er ton, sans signe : haut et plat'],['麻','ㄇㄚˊ','má','2e ton ˊ : montant'],['馬','ㄇㄚˇ','mǎ','3e ton ˇ : bas (à Taïwan, il remonte rarement)'],['罵','ㄇㄚˋ','mà','4e ton ˋ : descendant, sec'],['嗎','˙ㄇㄚ','ma','ton neutre ˙ : léger et court']];
-// syllabes d'entraînement aux tons (un mot réel par ton)
-const toneDrill = [
-  ['媽','ㄇㄚ','mā','maman'],['麻','ㄇㄚˊ','má','chanvre'],['馬','ㄇㄚˇ','mǎ','cheval'],['罵','ㄇㄚˋ','mà','gronder'],
-  ['湯','ㄊㄤ','tāng','soupe'],['糖','ㄊㄤˊ','táng','sucre'],['躺','ㄊㄤˇ','tǎng','s’allonger'],['燙','ㄊㄤˋ','tàng','brûlant'],
-  ['衣','ㄧ','yī','vêtement'],['姨','ㄧˊ','yí','tante'],['椅','ㄧˇ','yǐ','chaise'],['意','ㄧˋ','yì','idée'],
-  ['書','ㄕㄨ','shū','livre'],['熟','ㄕㄨˊ','shú','mûr, cuit'],['鼠','ㄕㄨˇ','shǔ','souris'],['樹','ㄕㄨˋ','shù','arbre']
-].map(([h, z, p, f]) => ({ id: '', h, z, p, f }));
+
 
 /* ---------- voix ---------- */
 let V = null; const hasTTS = 'speechSynthesis' in window;
 function pickV() { if (!hasTTS) return; const vs = speechSynthesis.getVoices(); V = vs.find(v => /zh[-_]TW/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang) && /Taiwan|Mei-Jia|HanHan|Yating|Zhiwei/i.test(v.name)) || vs.find(v => /^(zh|cmn)/i.test(v.lang)) || null; voiceInfo(); }
-function voiceInfo() { const e = $('#vs'); if (!e) return; e.textContent = !hasTTS ? "Ce navigateur ne sait pas lire de texte à voix haute." : V ? 'Voix utilisée : ' + V.name + ' (' + V.lang + ').' : "Aucune voix chinoise trouvée sur cet appareil. Ajoutez la voix « Chinois (Taïwan) » dans les réglages de synthèse vocale de votre téléphone ou ordinateur pour entendre les mots."; }
+function voiceInfo() { const e = $('#vs'); if (!e) return; const n = audioCount(); e.textContent = (n ? n + ' fichiers audio (voix de Taïwan). En secours — ' : '') + (!hasTTS ? "Ce navigateur ne sait pas lire de texte à voix haute." : V ? 'Voix utilisée : ' + V.name + ' (' + V.lang + ').' : "Aucune voix chinoise trouvée sur cet appareil. Ajoutez la voix « Chinois (Taïwan) » dans les réglages de synthèse vocale de votre téléphone ou ordinateur pour entendre les mots."); }
 if (hasTTS) { pickV(); speechSynthesis.onvoiceschanged = pickV; }
-/** Lit un texte. voice 'B' : voix plus grave pour la 2e personne des dialogues. */
-function say(t, o = {}) { if (!hasTTS || !t) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'zh-TW'; if (V) u.voice = V; u.rate = .8; if (o.voice === 'B') u.pitch = .7; speechSynthesis.speak(u); } catch (e) {} }
+/** Synthèse vocale du navigateur (secours). voice 'B' : voix plus grave. */
+function tts(t, o = {}) { if (!hasTTS || !t) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'zh-TW'; if (V) u.voice = V; u.rate = .8; if (o.voice === 'B') u.pitch = .7; speechSynthesis.speak(u); } catch (e) {} }
+/** Lit un texte : fichier audio s'il existe (audio.json), sinon synthèse vocale. */
+function say(t, o = {}) { if (!t) return; play(t, o.voice === 'B' ? 'B' : 'A', x => tts(x, o)); }
 
 const spk = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
@@ -222,7 +215,7 @@ function start(q, meta) {
   tot = q.filter(s => SCORED.has(s.t)).length;
   $('#L').hidden = false; document.body.style.overflow = 'hidden'; show();
 }
-function close() { $('#L').hidden = true; document.body.style.overflow = ''; cur = null; writer = null; if (hasTTS) try { speechSynthesis.cancel(); } catch (e) {} }
+function close() { $('#L').hidden = true; document.body.style.overflow = ''; cur = null; writer = null; stopAudio(); }
 
 function opts(lab, cls = '') { return `<div class="opts ${cls}">${cur.o.map((x, k) => `<button class="opt" data-k="${k}">${lab(x)}</button>`).join('')}</div>`; }
 const TONE_NAME = { 1: '1er', 2: '2e', 3: '3e', 4: '4e', 5: 'neutre' };
@@ -494,6 +487,7 @@ async function init() {
   }
   U = C.units; WL = C.words; S = load(C);
   bind(); renderHome(); renderAbc(); voiceInfo();
+  loadAudio().then(voiceInfo);
   // retour sur l'onglet : la date a pu changer (série, révisions du jour)
   document.addEventListener('visibilitychange', () => { if (!document.hidden && $('#L').hidden) renderHome(); });
 }

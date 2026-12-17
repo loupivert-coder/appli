@@ -86,6 +86,8 @@ function checkWord(w, where) {
   }
   if (w.zhuyin) checkMoe(w, at);
   if (w.incertain) doubts.push(`${w.hanzi} ${w.zhuyin} ${w.pinyin} — ${w.incertain}`);
+  if ('tts' in w && (typeof w.tts !== 'string' || !/\p{Script=Han}/u.test(w.tts))) err(at, 'champ « tts » : texte en caractères chinois attendu');
+  for (const k of Object.keys(w)) if (!['id', 'hanzi', 'zhuyin', 'pinyin', 'fr', 'note', 'incertain', 'tts'].includes(k)) warn(at, `champ inconnu « ${k} »`);
   if (!known.has(w.hanzi)) known.set(w.hanzi, []);
   known.get(w.hanzi).push(w);
   nWords++;

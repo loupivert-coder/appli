@@ -35,6 +35,9 @@ Ensuite, ouvrez **http://localhost:8000** dans votre navigateur. Pour arrêter l
   réussi revient après 3 jours, puis 7, puis de plus en plus tard.
 - **Motivation** : XP, jours de série, objectif quotidien réglable, écran de statistiques.
 - **Alphabet** : tableau du zhuyin, les tons, et un entraînement aux tons.
+- **Audio** : un fichier par mot, phrase, réplique de dialogue et exemple de grammaire (voix neuronales
+  de Taïwan, ou vos propres enregistrements). S'il manque un fichier, l'appli lit le texte avec la
+  synthèse vocale du navigateur.
 - **Sauvegarde** : dans le navigateur, avec export et import dans un fichier (Réglages).
 
 ## Organisation
@@ -50,6 +53,10 @@ js/srs.js               révision espacée (SM-2 adapté)
 js/keyboard.js          clavier zhuyin à l'écran
 js/writer.js            exercice d'écriture (hanzi-writer)
 js/stats.js             écran de statistiques
+js/audio.js             lecture des fichiers audio, synthèse vocale en secours
+js/alphabet.js          tableau du zhuyin et syllabes d'entraînement aux tons
+audio/<id>.mp3          sons (npm run audio, ou vos enregistrements)
+audio.json              liste des sons, lue par l'appli (npm run audio)
 vendor/                 hanzi-writer (copié par npm run assets)
 data/strokes/           ordre des traits des caractères utilisés (npm run assets)
 data/index.json         ordre des unités
@@ -59,6 +66,7 @@ scripts/test-engine.mjs     tests du moteur : révision, sauvegarde, zhuyin (npm
 scripts/build-assets.mjs    copie hanzi-writer et les données d'écriture (npm run assets)
 scripts/format-content.mjs  remise en forme des JSON (npm run format)
 scripts/serve.mjs           serveur local (npm start)
+scripts/generate-audio.mjs  génère les sons manquants avec Azure (npm run audio)
 ```
 
 ## Format d'une unité (`data/units/<id>.json`)
@@ -130,3 +138,142 @@ l'ordre des traits de la norme de Taïwan. Si le caractère n'y figure pas, il p
 **Make Me a Hanzi**, dont l'ordre des traits peut parfois différer de celui de Taïwan. Le script
 liste les caractères concernés. Les deux jeux de données sont publiés sous licence Arphic Public
 License (`data/strokes/ARPHICPL.TXT`) ; hanzi-writer est sous licence MIT.
+
+## Audio
+
+### Comment l'appli choisit le son
+
+Pour chaque mot, phrase, réplique de dialogue ou exemple de grammaire, l'appli cherche le fichier
+correspondant dans `audio.json`, puis le lit depuis `audio/`. Le nom du fichier est l'identifiant :
+`audio/ni3hao3.mp3` pour le mot 你好, `audio/s-salutations-1.mp3` pour une phrase,
+`audio/d-salutations-2.mp3` pour une réplique, `audio/g-salutations-1-1.mp3` pour un exemple de
+grammaire, `audio/c-73bb.mp3` pour un caractère de l'onglet Alphabet. S'il n'y a pas de fichier,
+ou s'il ne se lit pas, l'appli lit le texte avec la voix chinoise (Taïwan) du navigateur.
+
+### Générer les sons avec Azure, pas à pas
+
+Le script `scripts/generate-audio.mjs` utilise le service Azure Speech avec deux voix de Taïwan :
+**zh-TW-HsiaoChenNeural** (voix principale) et **zh-TW-YunJheNeural** (deuxième personne des
+dialogues). Il ne génère que les fichiers qui manquent : on peut le relancer sans rien perdre.
+Il y a environ 1 300 sons, soit à peu près 5 000 caractères, bien en dessous du quota gratuit
+d'Azure (offre « Free F0 », 500 000 caractères par mois pour les voix neuronales au moment où
+j'écris ces lignes : vérifiez sur la page de tarifs d'Azure).
+
+La clé et la région sont lues **uniquement** dans deux variables d'environnement,
+`AZURE_SPEECH_KEY` et `AZURE_SPEECH_REGION`. Elles ne doivent jamais être écrites dans le code ni
+envoyées sur GitHub.
+
+**1. Créer la ressource Azure (une seule fois)**
+
+1. Connectez-vous au portail Azure (portal.azure.com) ; un compte gratuit suffit.
+2. Cherchez « Speech » (ou « Services Speech ») et cliquez sur « Créer ».
+3. Choisissez un groupe de ressources (ou créez-en un), une région (par exemple « East Asia » ou
+   « West Europe »), un nom, et le niveau tarifaire **Free F0**. Validez.
+4. Une fois la ressource créée, ouvrez la page **« Clés et point de terminaison »**
+   (« Keys and Endpoint »). Notez :
+   - **CLÉ 1** (KEY 1) : une longue suite de lettres et de chiffres, c'est `AZURE_SPEECH_KEY` ;
+   - **Emplacement/Région** (Location/Region) : par exemple `eastasia` ou `westeurope`, c'est
+     `AZURE_SPEECH_REGION` (en minuscules, sans espace).
+
+**2. Définir les variables sur votre ordinateur**
+
+Remplacez `VOTRE_CLE` et `VOTRE_REGION` par vos valeurs. Ne collez la clé nulle part ailleurs
+(ni dans un fichier du projet, ni dans un message).
+
+*macOS (Terminal, shell zsh par défaut)* — pour la session de Terminal en cours seulement :
+
+```bash
+export AZURE_SPEECH_KEY="VOTRE_CLE"
+```
+
+```bash
+export AZURE_SPEECH_REGION="VOTRE_REGION"
+```
+
+Pour ne pas avoir à le refaire à chaque fois, ajoutez ces deux lignes à la fin du fichier `~/.zshrc`
+(il est dans votre dossier personnel, pas dans le projet), puis ouvrez un nouveau Terminal :
+
+```bash
+open -e ~/.zshrc
+```
+
+*Linux* : mêmes commandes `export`, à ajouter dans `~/.bashrc` pour les garder.
+
+*Windows (PowerShell)* — pour la fenêtre en cours seulement :
+
+```powershell
+$env:AZURE_SPEECH_KEY = "VOTRE_CLE"
+```
+
+```powershell
+$env:AZURE_SPEECH_REGION = "VOTRE_REGION"
+```
+
+Pour les garder de façon permanente pour votre compte Windows (puis fermez et rouvrez PowerShell) :
+
+```powershell
+setx AZURE_SPEECH_KEY "VOTRE_CLE"
+```
+
+```powershell
+setx AZURE_SPEECH_REGION "VOTRE_REGION"
+```
+
+*Autre possibilité, tous systèmes* : créez à la racine du projet un fichier nommé `.env` contenant
+ces deux lignes. Ce fichier est ignoré par git (voir `.gitignore`) et n'est donc jamais envoyé sur
+GitHub ; les variables d'environnement passent avant lui si les deux existent.
+
+```
+AZURE_SPEECH_KEY=VOTRE_CLE
+AZURE_SPEECH_REGION=VOTRE_REGION
+```
+
+**3. Vérifier que les variables sont vues (sans afficher la clé)**
+
+```bash
+node -e "console.log('clé :', process.env.AZURE_SPEECH_KEY ? 'définie' : 'absente', '· région :', process.env.AZURE_SPEECH_REGION || 'absente')"
+```
+
+**4. Lancer la génération**
+
+D'abord un essai à blanc, qui n'appelle pas Azure et liste ce qui serait généré :
+
+```bash
+npm run audio -- --dry-run
+```
+
+Puis un petit essai de 10 fichiers, à écouter dans l'appli :
+
+```bash
+npm run audio -- --limit=10
+```
+
+Puis tout le reste (une à deux minutes) :
+
+```bash
+npm run audio
+```
+
+On peut interrompre avec Ctrl+C et relancer : le script reprend là où il s'était arrêté. Il écrit
+aussi `audio/A-ECOUTER.md`, la liste des caractères seuls à écouter en priorité : sans contexte, la
+voix peut choisir une autre lecture du caractère, ou un ton plein au lieu du ton neutre.
+
+Autres options : `--only=ni3hao3,s-salutations-1` (seulement ces identifiants),
+`--concurrency=2` (moins d'appels en parallèle si Azure répond « trop de requêtes »).
+
+### Remplacer un son par un vrai enregistrement
+
+Déposez votre fichier dans `audio/` avec **le même nom** que le son à remplacer (par exemple
+`audio/xie4xie5.mp3`). Les formats `.m4a`, `.ogg` et `.wav` sont aussi acceptés
+(`audio/xie4xie5.m4a`) ; ils passent alors avant le `.mp3` généré. Relancez ensuite :
+
+```bash
+npm run audio
+```
+
+Le script reconnaît que le fichier n'est pas celui qu'il a produit, le marque « enregistrement »
+dans `audio.json` et ne l'écrasera jamais, même si le texte du mot change plus tard (il vous
+le signale alors). Pour revenir au son généré, supprimez votre fichier et relancez le script.
+
+Pour qu'un mot soit prononcé autrement par la voix de synthèse sans changer son affichage, on peut
+ajouter au mot un champ facultatif `"tts"` (texte à lire) dans son unité, puis relancer le script.

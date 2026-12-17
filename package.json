@@ -1,6 +1,6 @@
 {
   "name": "lanterne",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "private": true,
   "description": "Lanterne 燈籠 : apprendre le mandarin de Taïwan (caractères traditionnels, zhuyin) en français.",
   "type": "module",
@@ -8,7 +8,8 @@
     "start": "node scripts/serve.mjs",
     "test": "node scripts/check-content.mjs && node scripts/test-engine.mjs",
     "format": "node scripts/format-content.mjs",
-    "assets": "node scripts/build-assets.mjs"
+    "assets": "node scripts/build-assets.mjs",
+    "audio": "node scripts/generate-audio.mjs"
   },
   "devDependencies": {
     "hanzi-writer": "^3.7.3",
