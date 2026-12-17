@@ -1,0 +1,28 @@
+{
+  "id": "boire-manger",
+  "title": "Boire et manger",
+  "icon": "茶",
+  "level": "A1",
+  "grammar": [
+    {"title": "很 + adjectif", "text": "En chinois, un adjectif s’emploie directement après le sujet, sans 是. On ajoute presque toujours 很 « très », qui sert souvent juste de lien et se traduit à peine.", "examples": [["便當很好吃。", "Le bento est (très) bon."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "chi1", "hanzi": "吃", "zhuyin": "ㄔ", "pinyin": "chī", "fr": "manger"},
+      {"id": "he1", "hanzi": "喝", "zhuyin": "ㄏㄜ", "pinyin": "hē", "fr": "boire"},
+      {"id": "shui3", "hanzi": "水", "zhuyin": "ㄕㄨㄟˇ", "pinyin": "shuǐ", "fr": "eau"},
+      {"id": "cha2", "hanzi": "茶", "zhuyin": "ㄔㄚˊ", "pinyin": "chá", "fr": "thé"},
+      {"id": "zhen1zhu1nai3cha2", "hanzi": "珍珠奶茶", "zhuyin": "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ", "pinyin": "zhēnzhū nǎichá", "fr": "thé aux perles (bubble tea)"}
+    ]},
+    {"words": [
+      {"id": "hao3chi1", "hanzi": "好吃", "zhuyin": "ㄏㄠˇ ㄔ", "pinyin": "hǎochī", "fr": "délicieux"},
+      {"id": "bian4dang1", "hanzi": "便當", "zhuyin": "ㄅㄧㄢˋ ㄉㄤ", "pinyin": "biàndāng", "fr": "bento, plat à emporter"},
+      {"id": "yao4", "hanzi": "要", "zhuyin": "ㄧㄠˋ", "pinyin": "yào", "fr": "vouloir"},
+      {"id": "hen3", "hanzi": "很", "zhuyin": "ㄏㄣˇ", "pinyin": "hěn", "fr": "très"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-boire-manger-1", "tokens": ["我", "要", "喝", "珍珠奶茶"], "fr": "Je veux boire un thé aux perles."},
+    {"id": "s-boire-manger-2", "tokens": ["便當", "很", "好吃"], "fr": "Le bento est très bon."}
+  ]
+}

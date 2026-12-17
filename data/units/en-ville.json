@@ -1,0 +1,24 @@
+{
+  "id": "en-ville",
+  "title": "En ville",
+  "icon": "市",
+  "level": "A1",
+  "lessons": [
+    {"words": [
+      {"id": "jie2yun4", "hanzi": "捷運", "zhuyin": "ㄐㄧㄝˊ ㄩㄣˋ", "pinyin": "jiéyùn", "fr": "métro"},
+      {"id": "ji4cheng2che1", "hanzi": "計程車", "zhuyin": "ㄐㄧˋ ㄔㄥˊ ㄔㄜ", "pinyin": "jìchéngchē", "fr": "taxi"},
+      {"id": "bian4li4shang1dian4", "hanzi": "便利商店", "zhuyin": "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", "pinyin": "biànlì shāngdiàn", "fr": "supérette"},
+      {"id": "ye4shi4", "hanzi": "夜市", "zhuyin": "ㄧㄝˋ ㄕˋ", "pinyin": "yèshì", "fr": "marché de nuit"}
+    ]},
+    {"words": [
+      {"id": "jiao3ta4che1", "hanzi": "腳踏車", "zhuyin": "ㄐㄧㄠˇ ㄊㄚˋ ㄔㄜ", "pinyin": "jiǎotàchē", "fr": "vélo"},
+      {"id": "zai4na3li3", "hanzi": "在哪裡", "zhuyin": "ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ", "pinyin": "zài nǎlǐ", "fr": "où est… ?", "incertain": "Écrit nǎlǐ, mais le 3e ton change à l’oral : on prononce nálǐ (à Taïwan aussi souvent 在哪 / 在哪邊)."},
+      {"id": "duo1shao3qian2", "hanzi": "多少錢", "zhuyin": "ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ", "pinyin": "duōshǎo qián", "fr": "combien ça coûte ?"},
+      {"id": "zhe4ge5", "hanzi": "這個", "zhuyin": "ㄓㄜˋ ˙ㄍㄜ", "pinyin": "zhège", "fr": "ceci, celui-ci", "incertain": "Taïwan : ㄓㄜˋ ˙ㄍㄜ (dictionnaire) mais on entend très souvent ㄓㄟˋ ˙ㄍㄜ zhèige à l’oral."}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-en-ville-1", "tokens": ["捷運", "在哪裡"], "fr": "Où est le métro ?"},
+    {"id": "s-en-ville-2", "tokens": ["這個", "多少錢"], "fr": "Combien coûte ceci ?"}
+  ]
+}

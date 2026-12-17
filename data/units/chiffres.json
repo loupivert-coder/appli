@@ -1,0 +1,23 @@
+{
+  "id": "chiffres",
+  "title": "Les chiffres",
+  "icon": "三",
+  "level": "A1",
+  "lessons": [
+    {"words": [
+      {"id": "yi1", "hanzi": "一", "zhuyin": "ㄧ", "pinyin": "yī", "fr": "un"},
+      {"id": "er4", "hanzi": "二", "zhuyin": "ㄦˋ", "pinyin": "èr", "fr": "deux"},
+      {"id": "san1", "hanzi": "三", "zhuyin": "ㄙㄢ", "pinyin": "sān", "fr": "trois"},
+      {"id": "si4", "hanzi": "四", "zhuyin": "ㄙˋ", "pinyin": "sì", "fr": "quatre"},
+      {"id": "wu3", "hanzi": "五", "zhuyin": "ㄨˇ", "pinyin": "wǔ", "fr": "cinq"}
+    ]},
+    {"words": [
+      {"id": "liu4", "hanzi": "六", "zhuyin": "ㄌㄧㄡˋ", "pinyin": "liù", "fr": "six"},
+      {"id": "qi1", "hanzi": "七", "zhuyin": "ㄑㄧ", "pinyin": "qī", "fr": "sept"},
+      {"id": "ba1", "hanzi": "八", "zhuyin": "ㄅㄚ", "pinyin": "bā", "fr": "huit"},
+      {"id": "jiu3", "hanzi": "九", "zhuyin": "ㄐㄧㄡˇ", "pinyin": "jiǔ", "fr": "neuf"},
+      {"id": "shi2", "hanzi": "十", "zhuyin": "ㄕˊ", "pinyin": "shí", "fr": "dix"}
+    ]}
+  ],
+  "sentences": []
+}

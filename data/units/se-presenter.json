@@ -1,0 +1,28 @@
+{
+  "id": "se-presenter",
+  "title": "Se présenter",
+  "icon": "我",
+  "level": "A1",
+  "grammar": [
+    {"title": "是 shì : « être » entre deux noms", "text": "是 relie deux noms ou pronoms : A 是 B. Il ne se conjugue pas : 我是, 你是, 他是 restent identiques.", "examples": [["我是法國人。", "Je suis français(e)."]]},
+    {"title": "叫 jiào : s’appeler", "text": "Pour dire son prénom, on utilise 叫 : 我叫 + prénom.", "examples": [["我叫 Marie。", "Je m’appelle Marie."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "wo3", "hanzi": "我", "zhuyin": "ㄨㄛˇ", "pinyin": "wǒ", "fr": "je, moi"},
+      {"id": "ni3", "hanzi": "你", "zhuyin": "ㄋㄧˇ", "pinyin": "nǐ", "fr": "tu, toi"},
+      {"id": "ta1", "hanzi": "他", "zhuyin": "ㄊㄚ", "pinyin": "tā", "fr": "il, lui"},
+      {"id": "shi4", "hanzi": "是", "zhuyin": "ㄕˋ", "pinyin": "shì", "fr": "être"}
+    ]},
+    {"words": [
+      {"id": "jiao4", "hanzi": "叫", "zhuyin": "ㄐㄧㄠˋ", "pinyin": "jiào", "fr": "s'appeler"},
+      {"id": "fa4guo2ren2", "hanzi": "法國人", "zhuyin": "ㄈㄚˋ ㄍㄨㄛˊ ㄖㄣˊ", "pinyin": "Fàguó rén", "fr": "Français(e)"},
+      {"id": "tai2wan1ren2", "hanzi": "臺灣人", "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖㄣˊ", "pinyin": "Táiwān rén", "fr": "Taïwanais(e)"},
+      {"id": "lao3shi1", "hanzi": "老師", "zhuyin": "ㄌㄠˇ ㄕ", "pinyin": "lǎoshī", "fr": "professeur"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-se-presenter-1", "tokens": ["我", "是", "法國人"], "fr": "Je suis français(e)."},
+    {"id": "s-se-presenter-2", "tokens": ["他", "是", "臺灣人"], "fr": "Il est taïwanais."}
+  ]
+}

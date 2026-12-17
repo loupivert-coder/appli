@@ -1,0 +1,12 @@
+{
+  "name": "lanterne",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Lanterne 燈籠 : apprendre le mandarin de Taïwan (caractères traditionnels, zhuyin) en français.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/check-content.mjs",
+    "format": "node scripts/format-content.mjs"
+  }
+}

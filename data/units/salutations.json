@@ -1,0 +1,20 @@
+{
+  "id": "salutations",
+  "title": "Salutations",
+  "icon": "好",
+  "level": "A1",
+  "lessons": [
+    {"words": [
+      {"id": "ni3hao3", "hanzi": "你好", "zhuyin": "ㄋㄧˇ ㄏㄠˇ", "pinyin": "nǐ hǎo", "fr": "bonjour"},
+      {"id": "zao3an1", "hanzi": "早安", "zhuyin": "ㄗㄠˇ ㄢ", "pinyin": "zǎo ān", "fr": "bon matin"},
+      {"id": "xie4xie5", "hanzi": "謝謝", "zhuyin": "ㄒㄧㄝˋ ˙ㄒㄧㄝ", "pinyin": "xièxie", "fr": "merci"},
+      {"id": "bu2ke4qi4", "hanzi": "不客氣", "zhuyin": "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ", "pinyin": "bú kèqì", "fr": "de rien"}
+    ]},
+    {"words": [
+      {"id": "dui4bu4qi3", "hanzi": "對不起", "zhuyin": "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "pinyin": "duìbùqǐ", "fr": "pardon, désolé(e)", "incertain": "Dictionnaire du ministère : ㄅㄨˋ ; à l’oral le 不 est souvent léger (duìbuqǐ)."},
+      {"id": "mei2guan1xi4", "hanzi": "沒關係", "zhuyin": "ㄇㄟˊ ㄍㄨㄢ ㄒㄧˋ", "pinyin": "méi guānxì", "fr": "ce n'est pas grave"},
+      {"id": "zai4jian4", "hanzi": "再見", "zhuyin": "ㄗㄞˋ ㄐㄧㄢˋ", "pinyin": "zàijiàn", "fr": "au revoir"}
+    ]}
+  ],
+  "sentences": []
+}

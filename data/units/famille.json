@@ -1,0 +1,24 @@
+{
+  "id": "famille",
+  "title": "La famille",
+  "icon": "家",
+  "level": "A1",
+  "lessons": [
+    {"words": [
+      {"id": "ba4ba5", "hanzi": "爸爸", "zhuyin": "ㄅㄚˋ ˙ㄅㄚ", "pinyin": "bàba", "fr": "papa"},
+      {"id": "ma1ma5", "hanzi": "媽媽", "zhuyin": "ㄇㄚ ˙ㄇㄚ", "pinyin": "māma", "fr": "maman"},
+      {"id": "ge1ge5", "hanzi": "哥哥", "zhuyin": "ㄍㄜ ˙ㄍㄜ", "pinyin": "gēge", "fr": "grand frère"},
+      {"id": "jie3jie5", "hanzi": "姊姊", "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ", "pinyin": "jiějie", "fr": "grande sœur"}
+    ]},
+    {"words": [
+      {"id": "di4di5", "hanzi": "弟弟", "zhuyin": "ㄉㄧˋ ˙ㄉㄧ", "pinyin": "dìdi", "fr": "petit frère"},
+      {"id": "mei4mei5", "hanzi": "妹妹", "zhuyin": "ㄇㄟˋ ˙ㄇㄟ", "pinyin": "mèimei", "fr": "petite sœur"},
+      {"id": "peng2you3", "hanzi": "朋友", "zhuyin": "ㄆㄥˊ ㄧㄡˇ", "pinyin": "péngyǒu", "fr": "ami(e)"},
+      {"id": "jia1", "hanzi": "家", "zhuyin": "ㄐㄧㄚ", "pinyin": "jiā", "fr": "maison, famille"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-famille-1", "tokens": ["他", "是", "我", "哥哥"], "fr": "C'est mon grand frère."},
+    {"id": "s-famille-2", "tokens": ["我", "爸爸", "是", "老師"], "fr": "Mon père est professeur."}
+  ]
+}
