@@ -6,6 +6,7 @@
 //   Priorité aux données animCJK « ZhHant » (ordre des traits de la norme de Taïwan),
 //   sinon données Make Me a Hanzi de hanzi-writer-data (ordre parfois différent de Taïwan).
 // - data/strokes/index.json : liste des caractères disponibles et de leur source.
+import { writeSwFiles } from './build-sw.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -50,3 +51,4 @@ fs.writeFileSync(path.join(out, 'index.json'), JSON.stringify(list) + '\n');
 console.log(`${chars.size} caractères : ${chars.size - fallback.length - missing.length} avec l'ordre des traits de Taïwan (animCJK).`);
 if (fallback.length) console.log(`À vérifier (données Make Me a Hanzi, ordre parfois différent à Taïwan) : ${fallback.join(' ')}`);
 if (missing.length) console.log(`Sans données d'écriture : ${missing.join(' ')}`);
+writeSwFiles();

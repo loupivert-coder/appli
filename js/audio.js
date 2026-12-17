@@ -29,6 +29,8 @@ export async function loadAudio(base = '') {
 }
 
 export const audioCount = () => count;
+/** Adresses de tous les sons (pour les garder hors ligne). */
+export const audioUrls = () => [...new Set([...byKey.values()])];
 
 /** URL du fichier pour ce texte et cette voix ('A' ou 'B'), ou null. */
 export function audioUrl(text, speaker = 'A') {

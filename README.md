@@ -23,6 +23,9 @@ python3 -m http.server 8000
 
 Ensuite, ouvrez **http://localhost:8000** dans votre navigateur. Pour arrêter le serveur : `Ctrl+C`.
 
+Après une première visite, l'appli fonctionne aussi **sans connexion** et peut être installée
+(voir « Installer l'appli et l'utiliser hors ligne » plus bas).
+
 ## Ce que fait l'appli
 
 - **Parcours en lanternes** : une unité par thème, 2 à 4 leçons chacune, une note de grammaire au début
@@ -39,6 +42,8 @@ Ensuite, ouvrez **http://localhost:8000** dans votre navigateur. Pour arrêter l
   de Taïwan, ou vos propres enregistrements). S'il manque un fichier, l'appli lit le texte avec la
   synthèse vocale du navigateur.
 - **Sauvegarde** : dans le navigateur, avec export et import dans un fichier (Réglages).
+- **Hors ligne et installable** : toutes les leçons, les polices et l'écriture des caractères
+  fonctionnent sans connexion ; les sons sont gardés à la première écoute, ou tous d'un coup.
 
 ## Organisation
 
@@ -55,6 +60,12 @@ js/writer.js            exercice d'écriture (hanzi-writer)
 js/stats.js             écran de statistiques
 js/audio.js             lecture des fichiers audio, synthèse vocale en secours
 js/alphabet.js          tableau du zhuyin et syllabes d'entraînement aux tons
+js/pwa.js               installation, mises à jour, sons gardés hors ligne
+sw.js                   service worker (mode hors ligne)
+sw-files.js             liste des fichiers gardés hors ligne (npm run build)
+manifest.webmanifest    nom, couleurs et icônes de l'appli installée
+icons/                  icônes (icon.svg est la source des PNG)
+fonts/                  polices Nunito et Noto Sans TC réduite (npm run fonts)
 audio/<id>.mp3          sons (npm run audio, ou vos enregistrements)
 audio.json              liste des sons, lue par l'appli (npm run audio)
 vendor/                 hanzi-writer (copié par npm run assets)
@@ -67,6 +78,9 @@ scripts/build-assets.mjs    copie hanzi-writer et les données d'écriture (npm 
 scripts/format-content.mjs  remise en forme des JSON (npm run format)
 scripts/serve.mjs           serveur local (npm start)
 scripts/generate-audio.mjs  génère les sons manquants avec Azure (npm run audio)
+scripts/build-sw.mjs        met à jour la liste hors ligne (npm run build)
+scripts/build-fonts.mjs     télécharge et réduit les polices (npm run fonts)
+scripts/check-build.mjs     vérifie que la liste hors ligne est à jour (npm test)
 ```
 
 ## Format d'une unité (`data/units/<id>.json`)
@@ -138,6 +152,49 @@ l'ordre des traits de la norme de Taïwan. Si le caractère n'y figure pas, il p
 **Make Me a Hanzi**, dont l'ordre des traits peut parfois différer de celui de Taïwan. Le script
 liste les caractères concernés. Les deux jeux de données sont publiés sous licence Arphic Public
 License (`data/strokes/ARPHICPL.TXT`) ; hanzi-writer est sous licence MIT.
+
+## Installer l'appli et l'utiliser hors ligne
+
+Lanterne est une PWA (application web installable). À la première visite, le navigateur garde
+sur l'appareil l'appli, les 36 unités, les polices et les données d'écriture (environ 3 Mo).
+Les sons sont gardés à la première écoute ; le bouton **Réglages → Garder tous les sons hors
+ligne** les télécharge tous d'un coup.
+
+- **Ordinateur (Chrome, Edge)** : icône d'installation dans la barre d'adresse, ou
+  **Réglages → Installer l'appli**.
+- **Android (Chrome)** : menu ⋮ → « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+- **iPhone, iPad (Safari)** : bouton Partager → « Sur l'écran d'accueil ».
+
+Le mode hors ligne ne fonctionne que sur une adresse **https://**, ou sur `http://localhost`.
+Sur votre ordinateur, `npm start` suffit. Pour l'installer sur un téléphone, il faut publier
+l'appli en https.
+
+### Publier l'appli gratuitement (GitHub Pages)
+
+L'appli n'a besoin d'aucun serveur : ce sont des fichiers. Sur GitHub, dans le dépôt :
+**Settings → Pages → Build and deployment → Source : « Deploy from a branch »**, choisissez la
+branche et le dossier `/ (root)`, puis **Save**. Après une ou deux minutes, l'appli est en ligne à
+une adresse du type `https://<votre-nom>.github.io/<dépôt>/`. Ouvrez-la sur le téléphone, puis
+installez-la comme ci-dessus. Attention : si le dépôt est public, tout le monde peut voir son contenu
+(c'est sans risque ici : la clé Azure n'est jamais dans le dépôt).
+
+### Après une modification
+
+Le service worker sert les fichiers gardés sur l'appareil. Après avoir modifié l'appli ou le
+contenu, mettez à jour la liste des fichiers et leur version :
+
+```bash
+npm run build
+```
+
+`npm test` échoue tant que ce n'est pas fait. (`npm run audio`, `npm run assets` et
+`npm run fonts` le font d'eux-mêmes.) Au prochain passage, l'appli affiche « Une nouvelle version
+de Lanterne est prête » ; le bouton **Mettre à jour** la recharge. Si vous ajoutez des mots avec
+de nouveaux caractères, relancez aussi `npm run fonts` (le test vous le signale) ; en attendant,
+ces caractères s'affichent avec la police du système.
+
+Pendant le développement, pour voir tout de suite chaque modification, cochez dans les outils de
+développement de Chrome **Application → Service workers → Update on reload**.
 
 ## Audio
 
@@ -277,3 +334,11 @@ le signale alors). Pour revenir au son généré, supprimez votre fichier et rel
 
 Pour qu'un mot soit prononcé autrement par la voix de synthèse sans changer son affichage, on peut
 ajouter au mot un champ facultatif `"tts"` (texte à lire) dans son unité, puis relancer le script.
+
+## Licences des ressources
+
+- Polices **Nunito** et **Noto Sans TC** : SIL Open Font License 1.1 (`fonts/OFL-*.txt`).
+- **hanzi-writer** : MIT ; données d'écriture : Arphic Public License (`data/strokes/ARPHICPL.TXT`).
+- Dictionnaire du ministère de l'Éducation de Taïwan, utilisé seulement par les tests :
+  CC BY-ND 3.0 TW (`tools/moe/README.md`).
+- Icône, textes, exercices et contenu pédagogique : créés pour Lanterne.

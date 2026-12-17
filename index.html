@@ -4,10 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lanterne, mandarin de Taïwan</title>
-<meta name="claude:search" content="Application gratuite pour apprendre le mandarin parlé à Taïwan, en caractères traditionnels avec zhuyin (bopomofo) et pinyin, avec explications en français. On suit un parcours d'unités en forme de lanternes et on fait des leçons courtes : nouveaux mots avec audio, QCM, écoute, association de paires et phrases à construire. Inclut un tableau de l'alphabet zhuyin et des tons. Dans l'esprit des applis de langue ludiques type Duolingo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<meta name="description" content="Application gratuite pour apprendre le mandarin parlé à Taïwan, en caractères traditionnels avec zhuyin (bopomofo) et pinyin, avec explications en français : parcours d’unités en lanternes, leçons courtes, audio, écriture des caractères et révisions espacées. Fonctionne sans connexion.">
+<meta name="theme-color" content="#0f7c6c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lanterne">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -59,6 +66,11 @@
       <select id="s-goal"><option value="10">10 XP · tranquille</option><option value="20">20 XP · régulier</option><option value="30">30 XP · sérieux</option><option value="50">50 XP · intensif</option></select>
     </label>
     <p id="vs"></p>
+    <h3>Installer et utiliser hors ligne</h3>
+    <p id="off" class="note"></p>
+    <div class="row"><button id="inst" class="ghost2" hidden>Installer l’appli</button><button id="dlau" class="ghost2" hidden>Garder tous les sons hors ligne</button></div>
+    <p id="inst-ios" class="note" hidden>Sur iPhone ou iPad : dans Safari, touchez le bouton Partager, puis « Sur l’écran d’accueil ».</p>
+    <p id="dlst" class="note" aria-live="polite"></p>
     <h3>Sauvegarde</h3>
     <p class="note">Votre progression est enregistrée dans ce navigateur, sur cet appareil. Exportez-la dans un fichier pour la garder en lieu sûr ou la transférer sur un autre appareil.</p>
     <div class="row"><button id="exp" class="ghost2">Exporter ma progression</button><button id="imp" class="ghost2">Importer un fichier</button><input type="file" id="impf" accept=".json,application/json" hidden></div>
@@ -73,6 +85,7 @@
   <footer id="fb"><div class="in"><div id="msg" aria-live="polite"></div><button id="go" class="gold" disabled>Vérifier</button></div></footer>
 </div>
 <div id="toast" role="status"></div>
+<div id="upd" role="status" hidden><span>Une nouvelle version de Lanterne est prête.</span><button id="upd-go" class="gold">Mettre à jour</button></div>
 
 <script type="module" src="js/app.js"></script>
 </body>

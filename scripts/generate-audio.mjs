@@ -21,6 +21,7 @@ import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { ini, med, fin, tones, toneDrill } from '../js/alphabet.js';
 import { parseSyllable, toneless } from '../js/zhuyin.js';
+import { writeSwFiles } from './build-sw.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const AUDIO = path.join(root, 'audio');
@@ -222,7 +223,7 @@ async function main() {
     return;
   }
   if (!ONLY) writeManifest(m);   // enregistrements et entrées obsolètes, même sans rien à générer
-  if (!todo.length) { if (ONLY) writeManifest(m); console.log('✓ Rien à générer.'); return; }
+  if (!todo.length) { if (ONLY) writeManifest(m); console.log('✓ Rien à générer.'); writeSwFiles(); return; }
 
   const cred = credentials();
   const queue = todo.slice(0, LIMIT);
@@ -259,6 +260,7 @@ async function main() {
     writeReport(check);
     console.log(`\n${check.length} caractères seuls sont à écouter en priorité : voir audio/A-ECOUTER.md`);
   }
+  writeSwFiles();   // audio.json a changé : mettre à jour la liste hors ligne
   if (fatal || failed) process.exitCode = 1;
 }
 

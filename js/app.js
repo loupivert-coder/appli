@@ -8,6 +8,7 @@ import { writeQuiz } from './writer.js';
 import { renderStats } from './stats.js';
 import { ini, med, fin, tones, toneDrill } from './alphabet.js';
 import { loadAudio, play, stopAudio, audioCount } from './audio.js';
+import { initPwa, refreshPwa } from './pwa.js';
 
 const $ = s => document.querySelector(s);
 const sh = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -448,6 +449,7 @@ function bind() {
     document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
     ['path', 'abc', 'stats', 'set'].forEach(v => { $('#v-' + v).hidden = v !== b.dataset.v; });
     if (b.dataset.v === 'stats') renderStatsView();
+    if (b.dataset.v === 'set') refreshPwa();
   });
   $('#abc').addEventListener('click', e => { if (e.target.closest('#tdrill')) return toneTraining(); const b = e.target.closest('[data-c]'); if (b) say(b.dataset.c); });
   $('#stats').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (b) say(b.dataset.c); });
@@ -487,7 +489,7 @@ async function init() {
   }
   U = C.units; WL = C.words; S = load(C);
   bind(); renderHome(); renderAbc(); voiceInfo();
-  loadAudio().then(voiceInfo);
+  loadAudio().then(() => { voiceInfo(); initPwa(); });
   // retour sur l'onglet : la date a pu changer (série, révisions du jour)
   document.addEventListener('visibilitychange', () => { if (!document.hidden && $('#L').hidden) renderHome(); });
 }
