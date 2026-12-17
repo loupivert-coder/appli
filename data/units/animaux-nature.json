@@ -1,0 +1,55 @@
+{
+  "id": "animaux-nature",
+  "title": "Animaux et nature",
+  "icon": "狗",
+  "level": "A2",
+  "grammar": [
+    {"title": "隻 et 養", "text": "隻 est le classificateur de la plupart des animaux. 養 signifie « avoir, élever » un animal de compagnie.", "examples": [["我養了一隻貓。", "J'ai un chat."],["你家有養狗嗎？", "Vous avez un chien chez vous ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "dong4wu4", "hanzi": "動物", "zhuyin": "ㄉㄨㄥˋ ㄨˋ", "pinyin": "dòngwù", "fr": "animal"},
+      {"id": "gou3", "hanzi": "狗", "zhuyin": "ㄍㄡˇ", "pinyin": "gǒu", "fr": "chien"},
+      {"id": "mao1", "hanzi": "貓", "zhuyin": "ㄇㄠ", "pinyin": "māo", "fr": "chat"},
+      {"id": "niao3", "hanzi": "鳥", "zhuyin": "ㄋㄧㄠˇ", "pinyin": "niǎo", "fr": "oiseau"},
+      {"id": "zhi1", "hanzi": "隻", "zhuyin": "ㄓ", "pinyin": "zhī", "fr": "(classificateur : animaux)"},
+      {"id": "yang3", "hanzi": "養", "zhuyin": "ㄧㄤˇ", "pinyin": "yǎng", "fr": "élever, avoir (un animal)"}
+    ]},
+    {"words": [
+      {"id": "dong4wu4yuan2", "hanzi": "動物園", "zhuyin": "ㄉㄨㄥˋ ㄨˋ ㄩㄢˊ", "pinyin": "dòngwùyuán", "fr": "zoo"},
+      {"id": "xiong2mao1", "hanzi": "熊貓", "zhuyin": "ㄒㄩㄥˊ ㄇㄠ", "pinyin": "xióngmāo", "fr": "panda"},
+      {"id": "hou2zi5", "hanzi": "猴子", "zhuyin": "ㄏㄡˊ ˙ㄗ", "pinyin": "hóuzi", "fr": "singe"},
+      {"id": "zi4ran2", "hanzi": "自然", "zhuyin": "ㄗˋ ㄖㄢˊ", "pinyin": "zìrán", "fr": "nature ; naturel"},
+      {"id": "hua1", "hanzi": "花", "zhuyin": "ㄏㄨㄚ", "pinyin": "huā", "fr": "fleur"},
+      {"id": "shu4", "hanzi": "樹", "zhuyin": "ㄕㄨˋ", "pinyin": "shù", "fr": "arbre"}
+    ]},
+    {"words": [
+      {"id": "hai3", "hanzi": "海", "zhuyin": "ㄏㄞˇ", "pinyin": "hǎi", "fr": "mer"},
+      {"id": "he2", "hanzi": "河", "zhuyin": "ㄏㄜˊ", "pinyin": "hé", "fr": "rivière"},
+      {"id": "tian1kong1", "hanzi": "天空", "zhuyin": "ㄊㄧㄢ ㄎㄨㄥ", "pinyin": "tiānkōng", "fr": "ciel"},
+      {"id": "cao3", "hanzi": "草", "zhuyin": "ㄘㄠˇ", "pinyin": "cǎo", "fr": "herbe"},
+      {"id": "dao3", "hanzi": "島", "zhuyin": "ㄉㄠˇ", "pinyin": "dǎo", "fr": "île"},
+      {"id": "kong1qi4", "hanzi": "空氣", "zhuyin": "ㄎㄨㄥ ㄑㄧˋ", "pinyin": "kōngqì", "fr": "air"}
+    ]},
+    {"words": [
+      {"id": "ke3ai4", "hanzi": "可愛", "zhuyin": "ㄎㄜˇ ㄞˋ", "pinyin": "kě'ài", "fr": "mignon"},
+      {"id": "an1jing4", "hanzi": "安靜", "zhuyin": "ㄢ ㄐㄧㄥˋ", "pinyin": "ānjìng", "fr": "calme, silencieux"},
+      {"id": "bao3hu4", "hanzi": "保護", "zhuyin": "ㄅㄠˇ ㄏㄨˋ", "pinyin": "bǎohù", "fr": "protéger"},
+      {"id": "huan2jing4", "hanzi": "環境", "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ", "pinyin": "huánjìng", "fr": "environnement"},
+      {"id": "pa4", "hanzi": "怕", "zhuyin": "ㄆㄚˋ", "pinyin": "pà", "fr": "craindre, avoir peur de"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-animaux-nature-1", "tokens": ["我", "養", "了", "一", "隻", "貓"], "fr": "J'ai un chat."},
+    {"id": "s-animaux-nature-2", "tokens": ["熊貓", "很", "可愛"], "fr": "Les pandas sont très mignons."},
+    {"id": "s-animaux-nature-3", "tokens": ["臺灣", "是", "一", "個", "島"], "fr": "Taïwan est une île."},
+    {"id": "s-animaux-nature-4", "tokens": ["我們", "要", "保護", "環境"], "fr": "Nous devons protéger l'environnement."}
+  ],
+  "dialogue": {"context": "Les animaux de compagnie", "lines": [
+    {"id": "d-animaux-nature-1", "who": "A", "tokens": ["你", "家", "有", "養", "動物", "嗎", "？"], "fr": "Vous avez des animaux chez toi ?"},
+    {"id": "d-animaux-nature-2", "who": "B", "tokens": ["有", "，", "我", "養", "了", "兩", "隻", "狗", "。", "你", "呢", "？"], "fr": "Oui, j'ai deux chiens. Et toi ?"},
+    {"id": "d-animaux-nature-3", "who": "A", "tokens": ["我", "養", "一", "隻", "貓", "。"], "fr": "J'ai un chat."},
+    {"id": "d-animaux-nature-4", "who": "B", "tokens": ["貓", "很", "可愛", "！", "週末", "我們", "去", "動物園", "吧", "！"], "fr": "Les chats sont mignons ! Allons au zoo ce week-end !"},
+    {"id": "d-animaux-nature-5", "who": "A", "tokens": ["好", "啊", "！", "我", "想", "看", "熊貓", "。"], "fr": "Avec plaisir ! Je veux voir les pandas."}
+  ]}
+}

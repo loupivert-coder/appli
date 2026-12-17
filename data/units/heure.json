@@ -1,0 +1,58 @@
+{
+  "id": "heure",
+  "title": "L'heure",
+  "icon": "點",
+  "level": "A1",
+  "grammar": [
+    {"title": "Dire l'heure", "text": "L'heure se dit nombre + 點, puis les minutes avec 分. 半 signifie « et demie ». Pour l'heure, on dit 兩點 (pas 二點).", "examples": [["現在三點半。", "Il est trois heures et demie."],["十點十五分", "dix heures quinze"]]},
+    {"title": "La place du temps", "text": "Le moment (heure, jour) se place avant le verbe, juste après le sujet ou en tête de phrase.", "examples": [["我七點起床。", "Je me lève à sept heures."],["晚上你幾點睡覺？", "Le soir, à quelle heure dors-tu ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "dian3", "hanzi": "點", "zhuyin": "ㄉㄧㄢˇ", "pinyin": "diǎn", "fr": "heure (à l'horloge)"},
+      {"id": "fen1", "hanzi": "分", "zhuyin": "ㄈㄣ", "pinyin": "fēn", "fr": "minute (à l'horloge)"},
+      {"id": "ban4", "hanzi": "半", "zhuyin": "ㄅㄢˋ", "pinyin": "bàn", "fr": "demi(e)"},
+      {"id": "xian4zai4", "hanzi": "現在", "zhuyin": "ㄒㄧㄢˋ ㄗㄞˋ", "pinyin": "xiànzài", "fr": "maintenant"},
+      {"id": "shi2jian1", "hanzi": "時間", "zhuyin": "ㄕˊ ㄐㄧㄢ", "pinyin": "shíjiān", "fr": "temps, moment"},
+      {"id": "xiao3shi2", "hanzi": "小時", "zhuyin": "ㄒㄧㄠˇ ㄕˊ", "pinyin": "xiǎoshí", "fr": "heure (durée)"}
+    ]},
+    {"words": [
+      {"id": "zao3shang5", "hanzi": "早上", "zhuyin": "ㄗㄠˇ ˙ㄕㄤ", "pinyin": "zǎoshang", "fr": "matin"},
+      {"id": "shang4wu3", "hanzi": "上午", "zhuyin": "ㄕㄤˋ ㄨˇ", "pinyin": "shàngwǔ", "fr": "matinée"},
+      {"id": "zhong1wu3", "hanzi": "中午", "zhuyin": "ㄓㄨㄥ ㄨˇ", "pinyin": "zhōngwǔ", "fr": "midi"},
+      {"id": "xia4wu3", "hanzi": "下午", "zhuyin": "ㄒㄧㄚˋ ㄨˇ", "pinyin": "xiàwǔ", "fr": "après-midi"},
+      {"id": "wan3shang5", "hanzi": "晚上", "zhuyin": "ㄨㄢˇ ˙ㄕㄤ", "pinyin": "wǎnshang", "fr": "soir"},
+      {"id": "jin1tian1", "hanzi": "今天", "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ", "pinyin": "jīntiān", "fr": "aujourd'hui"}
+    ]},
+    {"words": [
+      {"id": "qi3chuang2", "hanzi": "起床", "zhuyin": "ㄑㄧˇ ㄔㄨㄤˊ", "pinyin": "qǐchuáng", "fr": "se lever"},
+      {"id": "shui4jiao4", "hanzi": "睡覺", "zhuyin": "ㄕㄨㄟˋ ㄐㄧㄠˋ", "pinyin": "shuìjiào", "fr": "dormir, aller se coucher"},
+      {"id": "shang4ban1", "hanzi": "上班", "zhuyin": "ㄕㄤˋ ㄅㄢ", "pinyin": "shàngbān", "fr": "aller au travail"},
+      {"id": "xia4ban1", "hanzi": "下班", "zhuyin": "ㄒㄧㄚˋ ㄅㄢ", "pinyin": "xiàbān", "fr": "finir le travail"},
+      {"id": "shang4ke4", "hanzi": "上課", "zhuyin": "ㄕㄤˋ ㄎㄜˋ", "pinyin": "shàngkè", "fr": "aller en cours"},
+      {"id": "xia4ke4", "hanzi": "下課", "zhuyin": "ㄒㄧㄚˋ ㄎㄜˋ", "pinyin": "xiàkè", "fr": "finir les cours"}
+    ]},
+    {"words": [
+      {"id": "ke4", "hanzi": "刻", "zhuyin": "ㄎㄜˋ", "pinyin": "kè", "fr": "quart d'heure"},
+      {"id": "deng3", "hanzi": "等", "zhuyin": "ㄉㄥˇ", "pinyin": "děng", "fr": "attendre"},
+      {"id": "mei3tian1", "hanzi": "每天", "zhuyin": "ㄇㄟˇ ㄊㄧㄢ", "pinyin": "měitiān", "fr": "tous les jours"},
+      {"id": "zao3", "hanzi": "早", "zhuyin": "ㄗㄠˇ", "pinyin": "zǎo", "fr": "tôt"},
+      {"id": "wan3", "hanzi": "晚", "zhuyin": "ㄨㄢˇ", "pinyin": "wǎn", "fr": "tard"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-heure-1", "tokens": ["現在", "幾", "點"], "fr": "Quelle heure est-il ?"},
+    {"id": "s-heure-2", "tokens": ["現在", "三", "點", "半"], "fr": "Il est trois heures et demie."},
+    {"id": "s-heure-3", "tokens": ["我", "每天", "七", "點", "起床"], "fr": "Je me lève tous les jours à sept heures."},
+    {"id": "s-heure-4", "tokens": ["你", "幾", "點", "下班"], "fr": "À quelle heure finis-tu le travail ?"}
+  ],
+  "dialogue": {"context": "Avant le cours", "lines": [
+    {"id": "d-heure-1", "who": "A", "tokens": ["請問", "，", "現在", "幾", "點", "？"], "fr": "Excusez-moi, quelle heure est-il ?"},
+    {"id": "d-heure-2", "who": "B", "tokens": ["現在", "十", "點", "十", "五", "分", "。"], "fr": "Il est dix heures quinze."},
+    {"id": "d-heure-3", "who": "A", "tokens": ["我", "十", "點", "半", "上課", "。"], "fr": "J'ai cours à dix heures et demie."},
+    {"id": "d-heure-4", "who": "B", "tokens": ["你", "每天", "都", "上課", "嗎", "？"], "fr": "Tu as cours tous les jours ?"},
+    {"id": "d-heure-5", "who": "A", "tokens": ["對", "，", "我", "每天", "早上", "都", "上課", "。"], "fr": "Oui, j'ai cours tous les matins."},
+    {"id": "d-heure-6", "who": "B", "tokens": ["你", "晚上", "幾", "點", "睡覺", "？"], "fr": "À quelle heure te couches-tu le soir ?"},
+    {"id": "d-heure-7", "who": "A", "tokens": ["十", "二", "點", "。", "我", "很", "累", "！"], "fr": "À minuit. Je suis très fatigué(e) !"}
+  ]}
+}

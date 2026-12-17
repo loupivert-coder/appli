@@ -1,0 +1,58 @@
+{
+  "id": "marche-nuit",
+  "title": "Marché de nuit",
+  "icon": "夜",
+  "level": "A1",
+  "grammar": [
+    {"title": "太…了", "text": "太 + adjectif + 了 exprime l'excès (« trop ») ou l'enthousiasme (« vraiment »). Sans 了, avec 不要 : 不要太辣 « pas trop épicé ».", "examples": [["太好吃了！", "C'est trop bon !"],["不要太辣。", "Pas trop épicé."]]},
+    {"title": "Commander : 份", "text": "份 est le classificateur d'une portion de nourriture. Au marché de nuit, on précise souvent : 內用 (sur place) ou 外帶 (à emporter).", "examples": [["我要一份雞排。", "Je voudrais une escalope de poulet frite."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "xiao3chi1", "hanzi": "小吃", "zhuyin": "ㄒㄧㄠˇ ㄔ", "pinyin": "xiǎochī", "fr": "en-cas, spécialité de rue"},
+      {"id": "ji1pai2", "hanzi": "雞排", "zhuyin": "ㄐㄧ ㄆㄞˊ", "pinyin": "jīpái", "fr": "escalope de poulet frite"},
+      {"id": "chou4dou4fu3", "hanzi": "臭豆腐", "zhuyin": "ㄔㄡˋ ㄉㄡˋ ˙ㄈㄨ", "pinyin": "chòudòufu", "fr": "tofu puant"},
+      {"id": "lu3rou4fan4", "hanzi": "滷肉飯", "zhuyin": "ㄌㄨˇ ㄖㄡˋ ㄈㄢˋ", "pinyin": "lǔròufàn", "fr": "riz au porc braisé"},
+      {"id": "mang2guo3bing1", "hanzi": "芒果冰", "zhuyin": "ㄇㄤˊ ㄍㄨㄛˇ ㄅㄧㄥ", "pinyin": "mángguǒbīng", "fr": "glace pilée à la mangue"},
+      {"id": "yan2su1ji1", "hanzi": "鹽酥雞", "zhuyin": "ㄧㄢˊ ㄙㄨ ㄐㄧ", "pinyin": "yánsūjī", "fr": "poulet frit au sel et poivre", "note": "On dit aussi 鹹酥雞."}
+    ]},
+    {"words": [
+      {"id": "la4", "hanzi": "辣", "zhuyin": "ㄌㄚˋ", "pinyin": "là", "fr": "épicé"},
+      {"id": "tian2", "hanzi": "甜", "zhuyin": "ㄊㄧㄢˊ", "pinyin": "tián", "fr": "sucré"},
+      {"id": "xian2", "hanzi": "鹹", "zhuyin": "ㄒㄧㄢˊ", "pinyin": "xián", "fr": "salé"},
+      {"id": "xiang1", "hanzi": "香", "zhuyin": "ㄒㄧㄤ", "pinyin": "xiāng", "fr": "parfumé, qui sent bon"},
+      {"id": "re4", "hanzi": "熱", "zhuyin": "ㄖㄜˋ", "pinyin": "rè", "fr": "chaud"},
+      {"id": "bing1", "hanzi": "冰", "zhuyin": "ㄅㄧㄥ", "pinyin": "bīng", "fr": "glacé ; glace"}
+    ]},
+    {"words": [
+      {"id": "fen4", "hanzi": "份", "zhuyin": "ㄈㄣˋ", "pinyin": "fèn", "fr": "(classificateur : portion)"},
+      {"id": "kan4", "hanzi": "看", "zhuyin": "ㄎㄢˋ", "pinyin": "kàn", "fr": "regarder"},
+      {"id": "pai2dui4", "hanzi": "排隊", "zhuyin": "ㄆㄞˊ ㄉㄨㄟˋ", "pinyin": "páiduì", "fr": "faire la queue"},
+      {"id": "wai4dai4", "hanzi": "外帶", "zhuyin": "ㄨㄞˋ ㄉㄞˋ", "pinyin": "wàidài", "fr": "à emporter"},
+      {"id": "nei4yong4", "hanzi": "內用", "zhuyin": "ㄋㄟˋ ㄩㄥˋ", "pinyin": "nèiyòng", "fr": "sur place"},
+      {"id": "dai4", "hanzi": "帶", "zhuyin": "ㄉㄞˋ", "pinyin": "dài", "fr": "emporter, apporter"}
+    ]},
+    {"words": [
+      {"id": "you3ming2", "hanzi": "有名", "zhuyin": "ㄧㄡˇ ㄇㄧㄥˊ", "pinyin": "yǒumíng", "fr": "célèbre"},
+      {"id": "duo1", "hanzi": "多", "zhuyin": "ㄉㄨㄛ", "pinyin": "duō", "fr": "beaucoup, nombreux"},
+      {"id": "shao3", "hanzi": "少", "zhuyin": "ㄕㄠˇ", "pinyin": "shǎo", "fr": "peu"},
+      {"id": "tai4", "hanzi": "太", "zhuyin": "ㄊㄞˋ", "pinyin": "tài", "fr": "trop"},
+      {"id": "le5", "hanzi": "了", "zhuyin": "˙ㄌㄜ", "pinyin": "le", "fr": "(particule : changement, action accomplie)"},
+      {"id": "re4nao5", "hanzi": "熱鬧", "zhuyin": "ㄖㄜˋ ˙ㄋㄠ", "pinyin": "rènao", "fr": "animé"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-marche-nuit-1", "tokens": ["我", "要", "一", "份", "雞排"], "fr": "Je voudrais une escalope de poulet frite."},
+    {"id": "s-marche-nuit-2", "tokens": ["夜市", "人", "很", "多"], "fr": "Il y a beaucoup de monde au marché de nuit."},
+    {"id": "s-marche-nuit-3", "tokens": ["芒果冰", "太", "好吃", "了"], "fr": "La glace à la mangue est trop bonne !"},
+    {"id": "s-marche-nuit-4", "tokens": ["不", "要", "太", "辣"], "fr": "Pas trop épicé."}
+  ],
+  "dialogue": {"context": "Au stand d'escalopes de poulet", "lines": [
+    {"id": "d-marche-nuit-1", "who": "A", "tokens": ["歡迎光臨", "！", "你", "要", "什麼", "？"], "fr": "Bienvenue ! Qu'est-ce que vous voulez ?"},
+    {"id": "d-marche-nuit-2", "who": "B", "tokens": ["老闆", "，", "我", "要", "一", "份", "雞排", "。"], "fr": "Une escalope de poulet frite, s'il vous plaît."},
+    {"id": "d-marche-nuit-3", "who": "A", "tokens": ["要", "辣", "嗎", "？"], "fr": "Épicée ?"},
+    {"id": "d-marche-nuit-4", "who": "B", "tokens": ["一點", "辣", "，", "不", "要", "太", "辣", "。"], "fr": "Un peu épicée, pas trop."},
+    {"id": "d-marche-nuit-5", "who": "A", "tokens": ["好", "！", "內用", "嗎", "？"], "fr": "D'accord ! C'est pour manger sur place ?"},
+    {"id": "d-marche-nuit-6", "who": "B", "tokens": ["外帶", "，", "謝謝", "。"], "fr": "À emporter, merci."}
+  ]}
+}

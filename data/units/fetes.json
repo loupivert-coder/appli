@@ -1,0 +1,57 @@
+{
+  "id": "fetes",
+  "title": "Fêtes taïwanaises",
+  "icon": "節",
+  "level": "A2",
+  "grammar": [
+    {"title": "的時候 : quand…", "text": "Proposition + 的時候 : « au moment où…, quand… ».", "examples": [["過年的時候，我們回家。", "Au Nouvel An, on rentre à la maison."]]},
+    {"title": "Les vœux", "text": "Pour souhaiter quelque chose : 祝你 + vœu. Au Nouvel An, on dit 新年快樂 ou 恭喜發財 « que la fortune soit avec vous ».", "examples": [["祝你生日快樂！", "Joyeux anniversaire !"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "guo4nian2", "hanzi": "過年", "zhuyin": "ㄍㄨㄛˋ ㄋㄧㄢˊ", "pinyin": "guònián", "fr": "fêter le Nouvel An (lunaire)"},
+      {"id": "chun1jie2", "hanzi": "春節", "zhuyin": "ㄔㄨㄣ ㄐㄧㄝˊ", "pinyin": "chūnjié", "fr": "fête du Printemps (Nouvel An lunaire)"},
+      {"id": "hong2bao1", "hanzi": "紅包", "zhuyin": "ㄏㄨㄥˊ ㄅㄠ", "pinyin": "hóngbāo", "fr": "enveloppe rouge (argent offert)"},
+      {"id": "xin1nian2", "hanzi": "新年", "zhuyin": "ㄒㄧㄣ ㄋㄧㄢˊ", "pinyin": "xīnnián", "fr": "nouvel an"},
+      {"id": "gong1xi3", "hanzi": "恭喜", "zhuyin": "ㄍㄨㄥ ㄒㄧˇ", "pinyin": "gōngxǐ", "fr": "félicitations"},
+      {"id": "fa1cai2", "hanzi": "發財", "zhuyin": "ㄈㄚ ㄘㄞˊ", "pinyin": "fācái", "fr": "faire fortune"}
+    ]},
+    {"words": [
+      {"id": "deng1long2", "hanzi": "燈籠", "zhuyin": "ㄉㄥ ㄌㄨㄥˊ", "pinyin": "dēnglóng", "fr": "lanterne"},
+      {"id": "yuan2xiao1jie2", "hanzi": "元宵節", "zhuyin": "ㄩㄢˊ ㄒㄧㄠ ㄐㄧㄝˊ", "pinyin": "yuánxiāojié", "fr": "fête des Lanternes"},
+      {"id": "duan1wu3jie2", "hanzi": "端午節", "zhuyin": "ㄉㄨㄢ ㄨˇ ㄐㄧㄝˊ", "pinyin": "duānwǔjié", "fr": "fête des Bateaux-Dragons"},
+      {"id": "zong4zi5", "hanzi": "粽子", "zhuyin": "ㄗㄨㄥˋ ˙ㄗ", "pinyin": "zòngzi", "fr": "zongzi (riz gluant en feuilles)"},
+      {"id": "zhong1qiu1jie2", "hanzi": "中秋節", "zhuyin": "ㄓㄨㄥ ㄑㄧㄡ ㄐㄧㄝˊ", "pinyin": "zhōngqiūjié", "fr": "fête de la Mi-Automne"},
+      {"id": "yue4bing3", "hanzi": "月餅", "zhuyin": "ㄩㄝˋ ㄅㄧㄥˇ", "pinyin": "yuèbǐng", "fr": "gâteau de lune"}
+    ]},
+    {"words": [
+      {"id": "kao3rou4", "hanzi": "烤肉", "zhuyin": "ㄎㄠˇ ㄖㄡˋ", "pinyin": "kǎoròu", "fr": "barbecue (tradition de la Mi-Automne à Taïwan)"},
+      {"id": "you4zi5", "hanzi": "柚子", "zhuyin": "ㄧㄡˋ ˙ㄗ", "pinyin": "yòuzi", "fr": "pomelo"},
+      {"id": "yue4liang4", "hanzi": "月亮", "zhuyin": "ㄩㄝˋ ㄌㄧㄤˋ", "pinyin": "yuèliàng", "fr": "lune"},
+      {"id": "fang4", "hanzi": "放", "zhuyin": "ㄈㄤˋ", "pinyin": "fàng", "fr": "lâcher ; mettre"},
+      {"id": "tian1deng1", "hanzi": "天燈", "zhuyin": "ㄊㄧㄢ ㄉㄥ", "pinyin": "tiāndēng", "fr": "lanterne céleste (Pingxi)"},
+      {"id": "bai4bai5", "hanzi": "拜拜", "zhuyin": "ㄅㄞˋ ˙ㄅㄞ", "pinyin": "bàibai", "fr": "faire des offrandes (au temple)", "note": "Sert aussi, familièrement, à dire « bye-bye »."}
+    ]},
+    {"words": [
+      {"id": "miao4", "hanzi": "廟", "zhuyin": "ㄇㄧㄠˋ", "pinyin": "miào", "fr": "temple"},
+      {"id": "jie2ri4", "hanzi": "節日", "zhuyin": "ㄐㄧㄝˊ ㄖˋ", "pinyin": "jiérì", "fr": "fête, jour férié"},
+      {"id": "chuan2tong3", "hanzi": "傳統", "zhuyin": "ㄔㄨㄢˊ ㄊㄨㄥˇ", "pinyin": "chuántǒng", "fr": "tradition ; traditionnel"},
+      {"id": "tuan2yuan2", "hanzi": "團圓", "zhuyin": "ㄊㄨㄢˊ ㄩㄢˊ", "pinyin": "tuányuán", "fr": "se réunir en famille"},
+      {"id": "zhu4-souhaiter", "hanzi": "祝", "zhuyin": "ㄓㄨˋ", "pinyin": "zhù", "fr": "souhaiter"},
+      {"id": "shi2hou4", "hanzi": "時候", "zhuyin": "ㄕˊ ㄏㄡˋ", "pinyin": "shíhòu", "fr": "moment"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-fetes-1", "tokens": ["新年", "快樂"], "fr": "Bonne année !"},
+    {"id": "s-fetes-2", "tokens": ["恭喜", "發財"], "fr": "Bonne et prospère année !"},
+    {"id": "s-fetes-3", "tokens": ["中秋節", "我們", "一起", "烤肉"], "fr": "À la Mi-Automne, on fait un barbecue ensemble."},
+    {"id": "s-fetes-4", "tokens": ["過年", "的", "時候", "，", "我們", "回家"], "fr": "Au Nouvel An, on rentre à la maison."}
+  ],
+  "dialogue": {"context": "Bonne année !", "lines": [
+    {"id": "d-fetes-1", "who": "A", "tokens": ["新年", "快樂", "！", "恭喜", "發財", "！"], "fr": "Bonne année ! Bonne fortune !"},
+    {"id": "d-fetes-2", "who": "B", "tokens": ["恭喜", "發財", "！", "你們", "過年", "都", "做", "什麼", "？"], "fr": "Bonne fortune ! Que faites-vous pour le Nouvel An ?"},
+    {"id": "d-fetes-3", "who": "A", "tokens": ["我們", "回家", "和", "爸爸", "媽媽", "一起", "吃", "飯", "。"], "fr": "On rentre manger avec nos parents."},
+    {"id": "d-fetes-4", "who": "A", "tokens": ["小孩", "都", "有", "紅包", "。"], "fr": "Les enfants reçoivent tous une enveloppe rouge."},
+    {"id": "d-fetes-5", "who": "B", "tokens": ["太", "好", "了", "！", "我", "也", "想", "要", "紅包", "！"], "fr": "Génial ! Moi aussi, je veux une enveloppe rouge !"}
+  ]}
+}

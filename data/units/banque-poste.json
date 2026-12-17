@@ -1,0 +1,56 @@
+{
+  "id": "banque-poste",
+  "title": "Banque et poste",
+  "icon": "郵",
+  "level": "A2",
+  "grammar": [
+    {"title": "幫 : faire pour quelqu'un", "text": "幫 + personne + verbe : « aider quelqu'un à…, faire… pour quelqu'un ».", "examples": [["請幫我填表格。", "Aidez-moi à remplir le formulaire, s'il vous plaît."]]},
+    {"title": "寄到 / 寄給", "text": "寄 + objet + 到 + lieu : « envoyer… à (un lieu) ». 寄給 + personne : « envoyer à quelqu'un ».", "examples": [["我要寄一個包裹到法國。", "Je veux envoyer un colis en France."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "ji4", "hanzi": "寄", "zhuyin": "ㄐㄧˋ", "pinyin": "jì", "fr": "envoyer (par la poste)"},
+      {"id": "xin4", "hanzi": "信", "zhuyin": "ㄒㄧㄣˋ", "pinyin": "xìn", "fr": "lettre"},
+      {"id": "bao1guo3", "hanzi": "包裹", "zhuyin": "ㄅㄠ ㄍㄨㄛˇ", "pinyin": "bāoguǒ", "fr": "colis"},
+      {"id": "you2piao4", "hanzi": "郵票", "zhuyin": "ㄧㄡˊ ㄆㄧㄠˋ", "pinyin": "yóupiào", "fr": "timbre"},
+      {"id": "ming2xin4pian4", "hanzi": "明信片", "zhuyin": "ㄇㄧㄥˊ ㄒㄧㄣˋ ㄆㄧㄢˋ", "pinyin": "míngxìnpiàn", "fr": "carte postale"},
+      {"id": "di4zhi3", "hanzi": "地址", "zhuyin": "ㄉㄧˋ ㄓˇ", "pinyin": "dìzhǐ", "fr": "adresse"}
+    ]},
+    {"words": [
+      {"id": "huan4qian2", "hanzi": "換錢", "zhuyin": "ㄏㄨㄢˋ ㄑㄧㄢˊ", "pinyin": "huànqián", "fr": "changer de l'argent"},
+      {"id": "ti2kuan3ji1", "hanzi": "提款機", "zhuyin": "ㄊㄧˊ ㄎㄨㄢˇ ㄐㄧ", "pinyin": "tíkuǎnjī", "fr": "distributeur de billets"},
+      {"id": "ling3qian2", "hanzi": "領錢", "zhuyin": "ㄌㄧㄥˇ ㄑㄧㄢˊ", "pinyin": "lǐngqián", "fr": "retirer de l'argent"},
+      {"id": "cun2qian2", "hanzi": "存錢", "zhuyin": "ㄘㄨㄣˊ ㄑㄧㄢˊ", "pinyin": "cúnqián", "fr": "épargner ; déposer de l'argent"},
+      {"id": "zhang4hu4", "hanzi": "帳戶", "zhuyin": "ㄓㄤˋ ㄏㄨˋ", "pinyin": "zhànghù", "fr": "compte (bancaire)"},
+      {"id": "mei3jin1", "hanzi": "美金", "zhuyin": "ㄇㄟˇ ㄐㄧㄣ", "pinyin": "měijīn", "fr": "dollar américain"}
+    ]},
+    {"words": [
+      {"id": "bang1", "hanzi": "幫", "zhuyin": "ㄅㄤ", "pinyin": "bāng", "fr": "aider ; pour (quelqu'un)"},
+      {"id": "tian2-remplir", "hanzi": "填", "zhuyin": "ㄊㄧㄢˊ", "pinyin": "tián", "fr": "remplir (un formulaire)"},
+      {"id": "biao3ge2", "hanzi": "表格", "zhuyin": "ㄅㄧㄠˇ ㄍㄜˊ", "pinyin": "biǎogé", "fr": "formulaire"},
+      {"id": "qian1ming2", "hanzi": "簽名", "zhuyin": "ㄑㄧㄢ ㄇㄧㄥˊ", "pinyin": "qiānmíng", "fr": "signer ; signature"},
+      {"id": "hao4ma3pai2", "hanzi": "號碼牌", "zhuyin": "ㄏㄠˋ ㄇㄚˇ ㄆㄞˊ", "pinyin": "hàomǎpái", "fr": "ticket numéroté (file d'attente)"},
+      {"id": "gui4tai2", "hanzi": "櫃檯", "zhuyin": "ㄍㄨㄟˋ ㄊㄞˊ", "pinyin": "guìtái", "fr": "guichet, comptoir"}
+    ]},
+    {"words": [
+      {"id": "shou1", "hanzi": "收", "zhuyin": "ㄕㄡ", "pinyin": "shōu", "fr": "recevoir"},
+      {"id": "wai4guo2", "hanzi": "外國", "zhuyin": "ㄨㄞˋ ㄍㄨㄛˊ", "pinyin": "wàiguó", "fr": "pays étranger"},
+      {"id": "shou3xu4fei4", "hanzi": "手續費", "zhuyin": "ㄕㄡˇ ㄒㄩˋ ㄈㄟˋ", "pinyin": "shǒuxùfèi", "fr": "frais de service"},
+      {"id": "jiao3fei4", "hanzi": "繳費", "zhuyin": "ㄐㄧㄠˇ ㄈㄟˋ", "pinyin": "jiǎofèi", "fr": "payer (une facture)"},
+      {"id": "zhang4dan1", "hanzi": "帳單", "zhuyin": "ㄓㄤˋ ㄉㄢ", "pinyin": "zhàngdān", "fr": "facture"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-banque-poste-1", "tokens": ["我", "要", "寄", "一", "個", "包裹", "到", "法國"], "fr": "Je veux envoyer un colis en France."},
+    {"id": "s-banque-poste-2", "tokens": ["附近", "有", "提款機", "嗎"], "fr": "Y a-t-il un distributeur près d'ici ?"},
+    {"id": "s-banque-poste-3", "tokens": ["請", "幫", "我", "填", "表格"], "fr": "Aidez-moi à remplir le formulaire, s'il vous plaît."},
+    {"id": "s-banque-poste-4", "tokens": ["我", "想", "換錢"], "fr": "Je voudrais changer de l'argent."}
+  ],
+  "dialogue": {"context": "Au bureau de poste", "lines": [
+    {"id": "d-banque-poste-1", "who": "A", "tokens": ["你好", "，", "你", "要", "寄", "什麼", "？"], "fr": "Bonjour, qu'est-ce que vous voulez envoyer ?"},
+    {"id": "d-banque-poste-2", "who": "B", "tokens": ["我", "要", "寄", "這", "張", "明信片", "到", "法國", "。", "多少錢", "？"], "fr": "Je voudrais envoyer cette carte postale en France. C'est combien ?"},
+    {"id": "d-banque-poste-3", "who": "A", "tokens": ["十", "二", "塊", "。", "你", "要", "郵票", "嗎", "？"], "fr": "Douze dollars. Il vous faut des timbres ?"},
+    {"id": "d-banque-poste-4", "who": "B", "tokens": ["要", "，", "謝謝", "。", "請問", "這裡", "可以", "換錢", "嗎", "？"], "fr": "Oui, merci. Est-ce qu'on peut changer de l'argent ici ?"},
+    {"id": "d-banque-poste-5", "who": "A", "tokens": ["不", "可以", "，", "你", "要", "去", "銀行", "。"], "fr": "Non, il faut aller à la banque."}
+  ]}
+}

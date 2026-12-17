@@ -1,0 +1,57 @@
+{
+  "id": "argent",
+  "title": "Argent et achats",
+  "icon": "錢",
+  "level": "A1",
+  "grammar": [
+    {"title": "Les classificateurs", "text": "Entre un nombre (ou 這, 那, 哪) et un nom, le chinois place un classificateur. 個 est le plus courant ; 杯 pour une tasse ou un verre, 張 pour un objet plat (billet, ticket, photo), 本 pour un livre.", "examples": [["兩杯咖啡", "deux cafés"],["這本書", "ce livre"]]},
+    {"title": "Le prix", "text": "À l'oral, on compte l'argent en 塊 ; à l'écrit, on voit 元. La monnaie de Taïwan est le nouveau dollar taïwanais, 新臺幣 (NT$).", "examples": [["這個多少錢？", "Combien ça coûte ?"],["一百塊。", "Cent dollars."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "qian2", "hanzi": "錢", "zhuyin": "ㄑㄧㄢˊ", "pinyin": "qián", "fr": "argent"},
+      {"id": "kuai4", "hanzi": "塊", "zhuyin": "ㄎㄨㄞˋ", "pinyin": "kuài", "fr": "dollar (à l'oral)"},
+      {"id": "yuan2", "hanzi": "元", "zhuyin": "ㄩㄢˊ", "pinyin": "yuán", "fr": "dollar (à l'écrit)"},
+      {"id": "duo1shao3qian2", "hanzi": "多少錢", "zhuyin": "ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ", "pinyin": "duōshǎo qián", "fr": "combien ça coûte ?"},
+      {"id": "mai3", "hanzi": "買", "zhuyin": "ㄇㄞˇ", "pinyin": "mǎi", "fr": "acheter"},
+      {"id": "mai4", "hanzi": "賣", "zhuyin": "ㄇㄞˋ", "pinyin": "mài", "fr": "vendre"}
+    ]},
+    {"words": [
+      {"id": "gui4", "hanzi": "貴", "zhuyin": "ㄍㄨㄟˋ", "pinyin": "guì", "fr": "cher"},
+      {"id": "pian2yi5", "hanzi": "便宜", "zhuyin": "ㄆㄧㄢˊ ˙ㄧ", "pinyin": "piányi", "fr": "bon marché", "incertain": "Dictionnaire : ton neutre (piányi) ; à Taïwan on entend souvent piányí."},
+      {"id": "bei1", "hanzi": "杯", "zhuyin": "ㄅㄟ", "pinyin": "bēi", "fr": "(classificateur : tasse, verre)"},
+      {"id": "zhang1", "hanzi": "張", "zhuyin": "ㄓㄤ", "pinyin": "zhāng", "fr": "(classificateur : objet plat)"},
+      {"id": "ben3", "hanzi": "本", "zhuyin": "ㄅㄣˇ", "pinyin": "běn", "fr": "(classificateur : livre)"},
+      {"id": "shu1", "hanzi": "書", "zhuyin": "ㄕㄨ", "pinyin": "shū", "fr": "livre"}
+    ]},
+    {"words": [
+      {"id": "zhe4ge5", "hanzi": "這個", "zhuyin": "ㄓㄜˋ ˙ㄍㄜ", "pinyin": "zhège", "fr": "ceci, celui-ci", "incertain": "Dictionnaire : ㄓㄜˋ ˙ㄍㄜ ; à l’oral, on entend très souvent ㄓㄟˋ ˙ㄍㄜ (zhèige)."},
+      {"id": "na4ge5", "hanzi": "那個", "zhuyin": "ㄋㄚˋ ˙ㄍㄜ", "pinyin": "nàge", "fr": "cela, celui-là", "note": "À l’oral, souvent ㄋㄟˋ ˙ㄍㄜ (nèige)."},
+      {"id": "na3ge5", "hanzi": "哪個", "zhuyin": "ㄋㄚˇ ˙ㄍㄜ", "pinyin": "nǎge", "fr": "lequel ?"},
+      {"id": "yi2gong4", "hanzi": "一共", "zhuyin": "ㄧˊ ㄍㄨㄥˋ", "pinyin": "yígòng", "fr": "en tout"},
+      {"id": "gei3", "hanzi": "給", "zhuyin": "ㄍㄟˇ", "pinyin": "gěi", "fr": "donner"},
+      {"id": "ke3yi3", "hanzi": "可以", "zhuyin": "ㄎㄜˇ ㄧˇ", "pinyin": "kěyǐ", "fr": "pouvoir (avoir le droit)"}
+    ]},
+    {"words": [
+      {"id": "shang1dian4", "hanzi": "商店", "zhuyin": "ㄕㄤ ㄉㄧㄢˋ", "pinyin": "shāngdiàn", "fr": "magasin"},
+      {"id": "lao3ban3", "hanzi": "老闆", "zhuyin": "ㄌㄠˇ ㄅㄢˇ", "pinyin": "lǎobǎn", "fr": "patron(ne), commerçant(e)"},
+      {"id": "xin1tai2bi4", "hanzi": "新臺幣", "zhuyin": "ㄒㄧㄣ ㄊㄞˊ ㄅㄧˋ", "pinyin": "xīn táibì", "fr": "nouveau dollar taïwanais (NT$)"},
+      {"id": "zhao3qian2", "hanzi": "找錢", "zhuyin": "ㄓㄠˇ ㄑㄧㄢˊ", "pinyin": "zhǎoqián", "fr": "rendre la monnaie"},
+      {"id": "huan1ying2guang1lin2", "hanzi": "歡迎光臨", "zhuyin": "ㄏㄨㄢ ㄧㄥˊ ㄍㄨㄤ ㄌㄧㄣˊ", "pinyin": "huānyíng guānglín", "fr": "bienvenue (en entrant dans un magasin)"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-argent-1", "tokens": ["這個", "多少錢"], "fr": "Combien coûte ceci ?"},
+    {"id": "s-argent-2", "tokens": ["我", "要", "買", "兩", "杯", "咖啡"], "fr": "Je veux acheter deux cafés."},
+    {"id": "s-argent-3", "tokens": ["這", "本", "書", "很", "貴"], "fr": "Ce livre est très cher."},
+    {"id": "s-argent-4", "tokens": ["一共", "一", "百", "塊"], "fr": "Ça fait cent dollars en tout."}
+  ],
+  "dialogue": {"context": "Dans une petite boutique", "lines": [
+    {"id": "d-argent-1", "who": "A", "tokens": ["歡迎光臨", "！"], "fr": "Bienvenue !"},
+    {"id": "d-argent-2", "who": "B", "tokens": ["老闆", "，", "這個", "多少錢", "？"], "fr": "Excusez-moi, combien coûte ceci ?"},
+    {"id": "d-argent-3", "who": "A", "tokens": ["一", "百", "五", "十", "塊", "。"], "fr": "Cent cinquante dollars."},
+    {"id": "d-argent-4", "who": "B", "tokens": ["很", "貴", "！", "那個", "呢", "？"], "fr": "C'est cher ! Et celui-là ?"},
+    {"id": "d-argent-5", "who": "A", "tokens": ["那個", "很", "便宜", "，", "五", "十", "塊", "。"], "fr": "Celui-là est bon marché : cinquante dollars."},
+    {"id": "d-argent-6", "who": "B", "tokens": ["好", "，", "我", "要", "買", "那個", "。"], "fr": "D'accord, je prends celui-là."}
+  ]}
+}

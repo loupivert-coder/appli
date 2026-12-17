@@ -1,0 +1,56 @@
+{
+  "id": "directions",
+  "title": "Directions",
+  "icon": "路",
+  "level": "A2",
+  "grammar": [
+    {"title": "Indiquer le chemin", "text": "往 + direction + verbe : « aller / tourner vers… ». 一直走 « continuer tout droit ». 在第二個路口 « au deuxième carrefour ».", "examples": [["一直走，在第二個路口往右邊轉。", "Continuez tout droit et tournez à droite au deuxième carrefour."]]},
+    {"title": "離 : la distance", "text": "A 離 B + 近 / 遠 : « A est près de / loin de B ».", "examples": [["這裡離捷運站很近。", "C'est tout près de la station de métro."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "lu4", "hanzi": "路", "zhuyin": "ㄌㄨˋ", "pinyin": "lù", "fr": "route, rue"},
+      {"id": "zuo3bian1", "hanzi": "左邊", "zhuyin": "ㄗㄨㄛˇ ㄅㄧㄢ", "pinyin": "zuǒbiān", "fr": "gauche, à gauche"},
+      {"id": "you4bian1", "hanzi": "右邊", "zhuyin": "ㄧㄡˋ ㄅㄧㄢ", "pinyin": "yòubiān", "fr": "droite, à droite"},
+      {"id": "qian2mian4", "hanzi": "前面", "zhuyin": "ㄑㄧㄢˊ ㄇㄧㄢˋ", "pinyin": "qiánmiàn", "fr": "devant"},
+      {"id": "hou4mian4", "hanzi": "後面", "zhuyin": "ㄏㄡˋ ㄇㄧㄢˋ", "pinyin": "hòumiàn", "fr": "derrière"},
+      {"id": "dui4mian4", "hanzi": "對面", "zhuyin": "ㄉㄨㄟˋ ㄇㄧㄢˋ", "pinyin": "duìmiàn", "fr": "en face"}
+    ]},
+    {"words": [
+      {"id": "wang3", "hanzi": "往", "zhuyin": "ㄨㄤˇ", "pinyin": "wǎng", "fr": "vers"},
+      {"id": "zhuan3", "hanzi": "轉", "zhuyin": "ㄓㄨㄢˇ", "pinyin": "zhuǎn", "fr": "tourner"},
+      {"id": "zhi2zou3", "hanzi": "直走", "zhuyin": "ㄓˊ ㄗㄡˇ", "pinyin": "zhízǒu", "fr": "aller tout droit"},
+      {"id": "zou3", "hanzi": "走", "zhuyin": "ㄗㄡˇ", "pinyin": "zǒu", "fr": "marcher ; partir"},
+      {"id": "guo4", "hanzi": "過", "zhuyin": "ㄍㄨㄛˋ", "pinyin": "guò", "fr": "traverser, passer"},
+      {"id": "lu4kou3", "hanzi": "路口", "zhuyin": "ㄌㄨˋ ㄎㄡˇ", "pinyin": "lùkǒu", "fr": "carrefour"}
+    ]},
+    {"words": [
+      {"id": "hong2lv4deng1", "hanzi": "紅綠燈", "zhuyin": "ㄏㄨㄥˊ ㄌㄩˋ ㄉㄥ", "pinyin": "hónglǜdēng", "fr": "feu (de circulation)"},
+      {"id": "zhong1jian1", "hanzi": "中間", "zhuyin": "ㄓㄨㄥ ㄐㄧㄢ", "pinyin": "zhōngjiān", "fr": "au milieu"},
+      {"id": "di4tu2", "hanzi": "地圖", "zhuyin": "ㄉㄧˋ ㄊㄨˊ", "pinyin": "dìtú", "fr": "carte, plan"},
+      {"id": "mi2lu4", "hanzi": "迷路", "zhuyin": "ㄇㄧˊ ㄌㄨˋ", "pinyin": "mílù", "fr": "se perdre"},
+      {"id": "li2", "hanzi": "離", "zhuyin": "ㄌㄧˊ", "pinyin": "lí", "fr": "(être éloigné) de"},
+      {"id": "gong1chi3", "hanzi": "公尺", "zhuyin": "ㄍㄨㄥ ㄔˇ", "pinyin": "gōngchǐ", "fr": "mètre"}
+    ]},
+    {"words": [
+      {"id": "di4", "hanzi": "第", "zhuyin": "ㄉㄧˋ", "pinyin": "dì", "fr": "(marque des ordinaux)"},
+      {"id": "gao4su5", "hanzi": "告訴", "zhuyin": "ㄍㄠˋ ˙ㄙㄨ", "pinyin": "gàosu", "fr": "dire (à quelqu'un)"},
+      {"id": "zhao3dao4", "hanzi": "找到", "zhuyin": "ㄓㄠˇ ㄉㄠˋ", "pinyin": "zhǎodào", "fr": "trouver"},
+      {"id": "yi4zhi2", "hanzi": "一直", "zhuyin": "ㄧˋ ㄓˊ", "pinyin": "yìzhí", "fr": "tout droit ; sans arrêt"},
+      {"id": "cha4bu5duo1", "hanzi": "差不多", "zhuyin": "ㄔㄚˋ ˙ㄅㄨ ㄉㄨㄛ", "pinyin": "chàbuduō", "fr": "à peu près"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-directions-1", "tokens": ["往", "右邊", "轉"], "fr": "Tournez à droite."},
+    {"id": "s-directions-2", "tokens": ["銀行", "在", "郵局", "對面"], "fr": "La banque est en face de la poste."},
+    {"id": "s-directions-3", "tokens": ["這裡", "離", "捷運", "站", "很", "近"], "fr": "C'est tout près de la station de métro."},
+    {"id": "s-directions-4", "tokens": ["我", "迷路", "了"], "fr": "Je suis perdu(e)."}
+  ],
+  "dialogue": {"context": "Perdu(e) dans le quartier", "lines": [
+    {"id": "d-directions-1", "who": "B", "tokens": ["對不起", "，", "我", "迷路", "了", "。", "請問", "，", "郵局", "在哪裡", "？"], "fr": "Excusez-moi, je suis perdu(e). Où est la poste, s'il vous plaît ?"},
+    {"id": "d-directions-2", "who": "A", "tokens": ["一直", "走", "，", "在", "第", "二", "個", "路口", "往", "右邊", "轉", "。"], "fr": "Continuez tout droit et tournez à droite au deuxième carrefour."},
+    {"id": "d-directions-3", "who": "B", "tokens": ["遠", "嗎", "？"], "fr": "C'est loin ?"},
+    {"id": "d-directions-4", "who": "A", "tokens": ["不", "遠", "，", "走路", "五", "分鐘", "。", "郵局", "在", "銀行", "對面", "。"], "fr": "Non, cinq minutes à pied. La poste est en face de la banque."},
+    {"id": "d-directions-5", "who": "B", "tokens": ["謝謝", "你", "！"], "fr": "Merci beaucoup !"}
+  ]}
+}

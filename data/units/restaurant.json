@@ -1,0 +1,58 @@
+{
+  "id": "restaurant",
+  "title": "Au restaurant",
+  "icon": "飯",
+  "level": "A1",
+  "grammar": [
+    {"title": "了 : action accomplie", "text": "Après un verbe, 了 indique que l'action est faite. Pour dire qu'elle n'a pas eu lieu, on met 沒 (ou 沒有) devant le verbe, sans 了.", "examples": [["我吃飽了。", "J'ai bien mangé."],["我還沒點菜。", "Je n'ai pas encore commandé."]]},
+    {"title": "還是 : « ou » dans une question", "text": "Pour proposer un choix dans une question, on relie les deux possibilités par 還是.", "examples": [["你要雞肉還是牛肉？", "Tu veux du poulet ou du bœuf ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "cai4dan1", "hanzi": "菜單", "zhuyin": "ㄘㄞˋ ㄉㄢ", "pinyin": "càidān", "fr": "menu, carte"},
+      {"id": "dian3cai4", "hanzi": "點菜", "zhuyin": "ㄉㄧㄢˇ ㄘㄞˋ", "pinyin": "diǎncài", "fr": "commander (des plats)"},
+      {"id": "fu2wu4sheng1", "hanzi": "服務生", "zhuyin": "ㄈㄨˊ ㄨˋ ㄕㄥ", "pinyin": "fúwùshēng", "fr": "serveur, serveuse"},
+      {"id": "wei4", "hanzi": "位", "zhuyin": "ㄨㄟˋ", "pinyin": "wèi", "fr": "(classificateur poli : personne)"},
+      {"id": "jie2zhang4", "hanzi": "結帳", "zhuyin": "ㄐㄧㄝˊ ㄓㄤˋ", "pinyin": "jiézhàng", "fr": "payer l'addition"},
+      {"id": "cai4", "hanzi": "菜", "zhuyin": "ㄘㄞˋ", "pinyin": "cài", "fr": "plat ; légume"}
+    ]},
+    {"words": [
+      {"id": "ji1rou4", "hanzi": "雞肉", "zhuyin": "ㄐㄧ ㄖㄡˋ", "pinyin": "jīròu", "fr": "poulet (viande)"},
+      {"id": "niu2rou4", "hanzi": "牛肉", "zhuyin": "ㄋㄧㄡˊ ㄖㄡˋ", "pinyin": "niúròu", "fr": "bœuf"},
+      {"id": "zhu1rou4", "hanzi": "豬肉", "zhuyin": "ㄓㄨ ㄖㄡˋ", "pinyin": "zhūròu", "fr": "porc"},
+      {"id": "yu2", "hanzi": "魚", "zhuyin": "ㄩˊ", "pinyin": "yú", "fr": "poisson"},
+      {"id": "qing1cai4", "hanzi": "青菜", "zhuyin": "ㄑㄧㄥ ㄘㄞˋ", "pinyin": "qīngcài", "fr": "légumes verts"},
+      {"id": "tang1", "hanzi": "湯", "zhuyin": "ㄊㄤ", "pinyin": "tāng", "fr": "soupe"}
+    ]},
+    {"words": [
+      {"id": "kuai4zi5", "hanzi": "筷子", "zhuyin": "ㄎㄨㄞˋ ˙ㄗ", "pinyin": "kuàizi", "fr": "baguettes"},
+      {"id": "tang1chi2", "hanzi": "湯匙", "zhuyin": "ㄊㄤ ㄔˊ", "pinyin": "tāngchí", "fr": "cuillère"},
+      {"id": "wan3-bol", "hanzi": "碗", "zhuyin": "ㄨㄢˇ", "pinyin": "wǎn", "fr": "bol"},
+      {"id": "pan2", "hanzi": "盤", "zhuyin": "ㄆㄢˊ", "pinyin": "pán", "fr": "assiette"},
+      {"id": "su4shi2", "hanzi": "素食", "zhuyin": "ㄙㄨˋ ㄕˊ", "pinyin": "sùshí", "fr": "végétarien"},
+      {"id": "hai2shi4", "hanzi": "還是", "zhuyin": "ㄏㄞˊ ㄕˋ", "pinyin": "háishì", "fr": "ou (dans une question)"}
+    ]},
+    {"words": [
+      {"id": "bao3", "hanzi": "飽", "zhuyin": "ㄅㄠˇ", "pinyin": "bǎo", "fr": "rassasié"},
+      {"id": "chi1bao3", "hanzi": "吃飽", "zhuyin": "ㄔ ㄅㄠˇ", "pinyin": "chībǎo", "fr": "avoir assez mangé"},
+      {"id": "mei2", "hanzi": "沒", "zhuyin": "ㄇㄟˊ", "pinyin": "méi", "fr": "ne… pas (action passée)"},
+      {"id": "yi3jing1", "hanzi": "已經", "zhuyin": "ㄧˇ ㄐㄧㄥ", "pinyin": "yǐjīng", "fr": "déjà"},
+      {"id": "qing3ke4", "hanzi": "請客", "zhuyin": "ㄑㄧㄥˇ ㄎㄜˋ", "pinyin": "qǐngkè", "fr": "inviter (payer pour quelqu'un)"},
+      {"id": "zai4-encore", "hanzi": "再", "zhuyin": "ㄗㄞˋ", "pinyin": "zài", "fr": "encore, de nouveau"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-restaurant-1", "tokens": ["請", "給", "我", "菜單"], "fr": "La carte, s'il vous plaît."},
+    {"id": "s-restaurant-2", "tokens": ["你", "要", "雞肉", "還是", "牛肉"], "fr": "Tu veux du poulet ou du bœuf ?"},
+    {"id": "s-restaurant-3", "tokens": ["我", "吃飽", "了"], "fr": "J'ai bien mangé."},
+    {"id": "s-restaurant-4", "tokens": ["今天", "我", "請客"], "fr": "Aujourd'hui, c'est moi qui invite."}
+  ],
+  "dialogue": {"context": "Au restaurant de nouilles au bœuf", "lines": [
+    {"id": "d-restaurant-1", "who": "A", "tokens": ["歡迎光臨", "！", "幾", "位", "？"], "fr": "Bienvenue ! Combien de personnes ?"},
+    {"id": "d-restaurant-2", "who": "B", "tokens": ["兩", "位", "。", "請", "給", "我們", "菜單", "。"], "fr": "Deux. La carte, s'il vous plaît."},
+    {"id": "d-restaurant-3", "who": "A", "tokens": ["好", "。", "你們", "要", "點", "什麼", "？"], "fr": "Bien. Qu'est-ce que vous prenez ?"},
+    {"id": "d-restaurant-4", "who": "B", "tokens": ["我", "要", "一", "碗", "牛肉", "麵", "。"], "fr": "Je voudrais un bol de nouilles au bœuf."},
+    {"id": "d-restaurant-5", "who": "A", "tokens": ["要", "喝", "湯", "嗎", "？"], "fr": "Vous voulez de la soupe ?"},
+    {"id": "d-restaurant-6", "who": "B", "tokens": ["不", "要", "，", "謝謝", "。"], "fr": "Non, merci."}
+  ]}
+}

@@ -94,6 +94,12 @@ scripts/serve.mjs           serveur local (npm start)
 - `incertain` (facultatif) : signale une prononciation ou un usage à vérifier. Ce champ n'apparaît
   pas dans l'appli, mais `npm test` liste toutes ces entrées.
 
+## Contenu
+
+36 unités thématiques (niveaux TOCFL A1 et A2), 841 mots et expressions, 144 phrases à construire,
+un mini-dialogue par unité et des notes de grammaire. Le détail, la méthode de vérification et les
+entrées incertaines sont dans [docs/contenu.md](docs/contenu.md).
+
 ## Tests du contenu
 
 ```bash
@@ -102,7 +108,9 @@ npm test
 
 Le script vérifie que le zhuyin est valide, que le pinyin correspond syllabe par syllabe,
 qu'il y a autant de syllabes que de caractères, que les identifiants sont uniques et que
-tous les mots des phrases existent. Il affiche aussi les entrées incertaines.
+tous les mots des phrases et des dialogues ont déjà été vus. Il compare aussi chaque zhuyin
+au dictionnaire du ministère de l'Éducation de Taïwan (`tools/moe/`) et affiche les entrées
+incertaines.
 
 ## Écriture des caractères
 

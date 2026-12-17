@@ -1,0 +1,57 @@
+{
+  "id": "logement",
+  "title": "Louer un logement",
+  "icon": "租",
+  "level": "A2",
+  "grammar": [
+    {"title": "得 : bien ou mal faire", "text": "Verbe + 得 + adjectif décrit la manière : « faire quelque chose (très) bien, vite… ».", "examples": [["你中文說得很好。", "Tu parles très bien chinois."],["他跑得很快。", "Il court très vite."]]},
+    {"title": "Le camion poubelle", "text": "À Taïwan, on ne laisse pas les ordures dans la rue : le 垃圾車 passe le soir à heure fixe en jouant une musique, et chacun descend 倒垃圾 (jeter ses ordures), triées pour le 回收 (recyclage).", "examples": [["垃圾車晚上八點來。", "Le camion poubelle passe à 20 h."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "zu1", "hanzi": "租", "zhuyin": "ㄗㄨ", "pinyin": "zū", "fr": "louer"},
+      {"id": "fang2zu1", "hanzi": "房租", "zhuyin": "ㄈㄤˊ ㄗㄨ", "pinyin": "fángzū", "fr": "loyer"},
+      {"id": "fang2dong1", "hanzi": "房東", "zhuyin": "ㄈㄤˊ ㄉㄨㄥ", "pinyin": "fángdōng", "fr": "propriétaire (bailleur)"},
+      {"id": "tao4fang2", "hanzi": "套房", "zhuyin": "ㄊㄠˋ ㄈㄤˊ", "pinyin": "tàofáng", "fr": "studio (avec salle de bain)"},
+      {"id": "ban1jia1", "hanzi": "搬家", "zhuyin": "ㄅㄢ ㄐㄧㄚ", "pinyin": "bānjiā", "fr": "déménager"},
+      {"id": "ya1jin1", "hanzi": "押金", "zhuyin": "ㄧㄚ ㄐㄧㄣ", "pinyin": "yājīn", "fr": "caution, dépôt de garantie"}
+    ]},
+    {"words": [
+      {"id": "lin2ju1", "hanzi": "鄰居", "zhuyin": "ㄌㄧㄣˊ ㄐㄩ", "pinyin": "línjū", "fr": "voisin(e)"},
+      {"id": "chao3", "hanzi": "吵", "zhuyin": "ㄔㄠˇ", "pinyin": "chǎo", "fr": "bruyant"},
+      {"id": "lou2", "hanzi": "樓", "zhuyin": "ㄌㄡˊ", "pinyin": "lóu", "fr": "étage"},
+      {"id": "dian4ti1", "hanzi": "電梯", "zhuyin": "ㄉㄧㄢˋ ㄊㄧ", "pinyin": "diàntī", "fr": "ascenseur"},
+      {"id": "lou2ti1", "hanzi": "樓梯", "zhuyin": "ㄌㄡˊ ㄊㄧ", "pinyin": "lóutī", "fr": "escalier"},
+      {"id": "gong1yu4", "hanzi": "公寓", "zhuyin": "ㄍㄨㄥ ㄩˋ", "pinyin": "gōngyù", "fr": "appartement"}
+    ]},
+    {"words": [
+      {"id": "le4se4", "hanzi": "垃圾", "zhuyin": "ㄌㄜˋ ㄙㄜˋ", "pinyin": "lèsè", "fr": "ordures", "note": "À Taïwan : lèsè (le dictionnaire du ministère) ; les jeunes disent aussi lājī."},
+      {"id": "dao4-jeter", "hanzi": "倒", "zhuyin": "ㄉㄠˋ", "pinyin": "dào", "fr": "jeter, vider"},
+      {"id": "le4se4che1", "hanzi": "垃圾車", "zhuyin": "ㄌㄜˋ ㄙㄜˋ ㄔㄜ", "pinyin": "lèsèchē", "fr": "camion poubelle"},
+      {"id": "hui2shou1", "hanzi": "回收", "zhuyin": "ㄏㄨㄟˊ ㄕㄡ", "pinyin": "huíshōu", "fr": "recyclage ; recycler"},
+      {"id": "fen1lei4", "hanzi": "分類", "zhuyin": "ㄈㄣ ㄌㄟˋ", "pinyin": "fēnlèi", "fr": "trier"},
+      {"id": "shui3dian4fei4", "hanzi": "水電費", "zhuyin": "ㄕㄨㄟˇ ㄉㄧㄢˋ ㄈㄟˋ", "pinyin": "shuǐdiànfèi", "fr": "charges (eau et électricité)"}
+    ]},
+    {"words": [
+      {"id": "de5-particule", "hanzi": "得", "zhuyin": "˙ㄉㄜ", "pinyin": "de", "fr": "(particule : manière, degré)"},
+      {"id": "bao1kuo4", "hanzi": "包括", "zhuyin": "ㄅㄠ ㄎㄨㄛˋ", "pinyin": "bāokuò", "fr": "comprendre, inclure"},
+      {"id": "jia1ju4", "hanzi": "家具", "zhuyin": "ㄐㄧㄚ ㄐㄩˋ", "pinyin": "jiājù", "fr": "meubles"},
+      {"id": "he2yue1", "hanzi": "合約", "zhuyin": "ㄏㄜˊ ㄩㄝ", "pinyin": "héyuē", "fr": "contrat"},
+      {"id": "xiu1li3", "hanzi": "修理", "zhuyin": "ㄒㄧㄡ ㄌㄧˇ", "pinyin": "xiūlǐ", "fr": "réparer"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-logement-1", "tokens": ["房租", "一", "個", "月", "多少錢"], "fr": "Combien est le loyer par mois ?"},
+    {"id": "s-logement-2", "tokens": ["我", "的", "鄰居", "很", "吵"], "fr": "Mon voisin est très bruyant."},
+    {"id": "s-logement-3", "tokens": ["垃圾車", "晚上", "八", "點", "來"], "fr": "Le camion poubelle passe à 20 h."},
+    {"id": "s-logement-4", "tokens": ["你", "中文", "說", "得", "很", "好"], "fr": "Tu parles très bien chinois."}
+  ],
+  "dialogue": {"context": "Visite d'un studio", "lines": [
+    {"id": "d-logement-1", "who": "A", "tokens": ["這", "個", "套房", "一", "個", "月", "一", "萬", "二", "。"], "fr": "Ce studio coûte douze mille dollars par mois."},
+    {"id": "d-logement-2", "who": "B", "tokens": ["房租", "包括", "水電費", "嗎", "？"], "fr": "Le loyer comprend l'eau et l'électricité ?"},
+    {"id": "d-logement-3", "who": "A", "tokens": ["不", "包括", "。", "押金", "是", "兩", "個", "月", "。"], "fr": "Non. La caution est de deux mois."},
+    {"id": "d-logement-4", "who": "B", "tokens": ["附近", "吵", "嗎", "？"], "fr": "C'est bruyant autour ?"},
+    {"id": "d-logement-5", "who": "A", "tokens": ["不", "吵", "，", "很", "安靜", "。", "垃圾車", "每天", "晚上", "都", "會", "來", "。"], "fr": "Non, c'est très calme. Le camion poubelle passe tous les soirs."},
+    {"id": "d-logement-6", "who": "B", "tokens": ["好", "，", "我", "要", "租", "！"], "fr": "D'accord, je le prends !"}
+  ]}
+}

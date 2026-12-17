@@ -1,0 +1,58 @@
+{
+  "id": "meteo",
+  "title": "La météo",
+  "icon": "天",
+  "level": "A1",
+  "grammar": [
+    {"title": "會 : ce qui va probablement arriver", "text": "會 + verbe annonce un événement probable : « il va pleuvoir ». 可能 « peut-être » peut s'ajouter devant.", "examples": [["明天會下雨。", "Demain, il va pleuvoir."],["颱風可能不會來。", "Le typhon ne viendra peut-être pas."]]},
+    {"title": "了 : changement de situation", "text": "À la fin d'une phrase, 了 signale un changement : « c'est devenu… ».", "examples": [["天氣冷了。", "Il commence à faire froid."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "tian1qi4", "hanzi": "天氣", "zhuyin": "ㄊㄧㄢ ㄑㄧˋ", "pinyin": "tiānqì", "fr": "temps (météo)"},
+      {"id": "leng3", "hanzi": "冷", "zhuyin": "ㄌㄥˇ", "pinyin": "lěng", "fr": "froid"},
+      {"id": "xia4yu3", "hanzi": "下雨", "zhuyin": "ㄒㄧㄚˋ ㄩˇ", "pinyin": "xiàyǔ", "fr": "pleuvoir"},
+      {"id": "qing2tian1", "hanzi": "晴天", "zhuyin": "ㄑㄧㄥˊ ㄊㄧㄢ", "pinyin": "qíngtiān", "fr": "beau temps"},
+      {"id": "yin1tian1", "hanzi": "陰天", "zhuyin": "ㄧㄣ ㄊㄧㄢ", "pinyin": "yīntiān", "fr": "temps couvert"},
+      {"id": "tai2feng1", "hanzi": "颱風", "zhuyin": "ㄊㄞˊ ㄈㄥ", "pinyin": "táifēng", "fr": "typhon"}
+    ]},
+    {"words": [
+      {"id": "chun1tian1", "hanzi": "春天", "zhuyin": "ㄔㄨㄣ ㄊㄧㄢ", "pinyin": "chūntiān", "fr": "printemps"},
+      {"id": "xia4tian1", "hanzi": "夏天", "zhuyin": "ㄒㄧㄚˋ ㄊㄧㄢ", "pinyin": "xiàtiān", "fr": "été"},
+      {"id": "qiu1tian1", "hanzi": "秋天", "zhuyin": "ㄑㄧㄡ ㄊㄧㄢ", "pinyin": "qiūtiān", "fr": "automne"},
+      {"id": "dong1tian1", "hanzi": "冬天", "zhuyin": "ㄉㄨㄥ ㄊㄧㄢ", "pinyin": "dōngtiān", "fr": "hiver"},
+      {"id": "ji4jie2", "hanzi": "季節", "zhuyin": "ㄐㄧˋ ㄐㄧㄝˊ", "pinyin": "jìjié", "fr": "saison"},
+      {"id": "wen1du4", "hanzi": "溫度", "zhuyin": "ㄨㄣ ㄉㄨˋ", "pinyin": "wēndù", "fr": "température"}
+    ]},
+    {"words": [
+      {"id": "du4", "hanzi": "度", "zhuyin": "ㄉㄨˋ", "pinyin": "dù", "fr": "degré"},
+      {"id": "shu1fu5", "hanzi": "舒服", "zhuyin": "ㄕㄨ ˙ㄈㄨ", "pinyin": "shūfu", "fr": "agréable, confortable"},
+      {"id": "liang2", "hanzi": "涼", "zhuyin": "ㄌㄧㄤˊ", "pinyin": "liáng", "fr": "frais"},
+      {"id": "feng1", "hanzi": "風", "zhuyin": "ㄈㄥ", "pinyin": "fēng", "fr": "vent"},
+      {"id": "yu3san3", "hanzi": "雨傘", "zhuyin": "ㄩˇ ㄙㄢˇ", "pinyin": "yǔsǎn", "fr": "parapluie"},
+      {"id": "shi1", "hanzi": "濕", "zhuyin": "ㄕ", "pinyin": "shī", "fr": "humide"}
+    ]},
+    {"words": [
+      {"id": "yu4bao4", "hanzi": "預報", "zhuyin": "ㄩˋ ㄅㄠˋ", "pinyin": "yùbào", "fr": "prévision"},
+      {"id": "zui4jin4", "hanzi": "最近", "zhuyin": "ㄗㄨㄟˋ ㄐㄧㄣˋ", "pinyin": "zuìjìn", "fr": "ces derniers temps"},
+      {"id": "ke3neng2", "hanzi": "可能", "zhuyin": "ㄎㄜˇ ㄋㄥˊ", "pinyin": "kěnéng", "fr": "peut-être ; possible"},
+      {"id": "tai4yang2", "hanzi": "太陽", "zhuyin": "ㄊㄞˋ ㄧㄤˊ", "pinyin": "tàiyáng", "fr": "soleil"},
+      {"id": "bian4", "hanzi": "變", "zhuyin": "ㄅㄧㄢˋ", "pinyin": "biàn", "fr": "changer, devenir"},
+      {"id": "zen3me5yang4", "hanzi": "怎麼樣", "zhuyin": "ㄗㄣˇ ˙ㄇㄜ ㄧㄤˋ", "pinyin": "zěnmeyàng", "fr": "comment (est-ce) ?"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-meteo-1", "tokens": ["今天", "天氣", "很", "好"], "fr": "Il fait très beau aujourd'hui."},
+    {"id": "s-meteo-2", "tokens": ["明天", "會", "下雨"], "fr": "Demain, il va pleuvoir."},
+    {"id": "s-meteo-3", "tokens": ["臺北", "的", "夏天", "很", "熱"], "fr": "L'été à Taipei est très chaud."},
+    {"id": "s-meteo-4", "tokens": ["天氣", "冷", "了"], "fr": "Il commence à faire froid."}
+  ],
+  "dialogue": {"context": "Quel temps fera-t-il demain ?", "lines": [
+    {"id": "d-meteo-1", "who": "A", "tokens": ["明天", "天氣", "怎麼樣", "？"], "fr": "Quel temps fera-t-il demain ?"},
+    {"id": "d-meteo-2", "who": "B", "tokens": ["預報", "說", "明天", "會", "下雨", "。"], "fr": "La météo dit qu'il va pleuvoir demain."},
+    {"id": "d-meteo-3", "who": "A", "tokens": ["最近", "常常", "下雨", "！"], "fr": "Il pleut souvent ces derniers temps !"},
+    {"id": "d-meteo-4", "who": "B", "tokens": ["對", "，", "你", "要", "帶", "雨傘", "。"], "fr": "Oui, prends un parapluie."},
+    {"id": "d-meteo-5", "who": "A", "tokens": ["好", "。", "颱風", "會", "來", "嗎", "？"], "fr": "D'accord. Le typhon va arriver ?"},
+    {"id": "d-meteo-6", "who": "B", "tokens": ["可能", "不", "會", "。"], "fr": "Peut-être pas."}
+  ]}
+}

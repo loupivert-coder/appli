@@ -3,29 +3,56 @@
   "title": "En ville",
   "icon": "市",
   "level": "A1",
+  "grammar": [
+    {"title": "在 : être quelque part", "text": "X 在 + lieu signifie « X se trouve à… ». Pour une action faite quelque part : sujet + 在 + lieu + verbe.", "examples": [["銀行在那裡。", "La banque est là-bas."],["我在學校吃午餐。", "Je déjeune à l'école."]]},
+    {"title": "有 : il y a", "text": "Lieu + 有 + chose : « il y a… à tel endroit ». Pour demander : 附近有…嗎？", "examples": [["附近有便利商店嗎？", "Y a-t-il une supérette près d'ici ?"]]}
+  ],
   "lessons": [
     {"words": [
-      {"id": "jie2yun4", "hanzi": "捷運", "zhuyin": "ㄐㄧㄝˊ ㄩㄣˋ", "pinyin": "jiéyùn", "fr": "métro"},
-      {"id": "ji4cheng2che1", "hanzi": "計程車", "zhuyin": "ㄐㄧˋ ㄔㄥˊ ㄔㄜ", "pinyin": "jìchéngchē", "fr": "taxi"},
-      {"id": "bian4li4shang1dian4", "hanzi": "便利商店", "zhuyin": "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", "pinyin": "biànlì shāngdiàn", "fr": "supérette"},
-      {"id": "ye4shi4", "hanzi": "夜市", "zhuyin": "ㄧㄝˋ ㄕˋ", "pinyin": "yèshì", "fr": "marché de nuit"}
+      {"id": "ye4shi4", "hanzi": "夜市", "zhuyin": "ㄧㄝˋ ㄕˋ", "pinyin": "yèshì", "fr": "marché de nuit"},
+      {"id": "bian4li4shang1dian4", "hanzi": "便利商店", "zhuyin": "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", "pinyin": "biànlì shāngdiàn", "fr": "supérette (ouverte 24 h/24)"},
+      {"id": "chao1shi4", "hanzi": "超市", "zhuyin": "ㄔㄠ ㄕˋ", "pinyin": "chāoshì", "fr": "supermarché"},
+      {"id": "yin2hang2", "hanzi": "銀行", "zhuyin": "ㄧㄣˊ ㄏㄤˊ", "pinyin": "yínháng", "fr": "banque"},
+      {"id": "you2ju2", "hanzi": "郵局", "zhuyin": "ㄧㄡˊ ㄐㄩˊ", "pinyin": "yóujú", "fr": "bureau de poste"},
+      {"id": "yi1yuan4", "hanzi": "醫院", "zhuyin": "ㄧ ㄩㄢˋ", "pinyin": "yīyuàn", "fr": "hôpital"}
     ]},
     {"words": [
-      {"id": "jiao3ta4che1", "hanzi": "腳踏車", "zhuyin": "ㄐㄧㄠˇ ㄊㄚˋ ㄔㄜ", "pinyin": "jiǎotàchē", "fr": "vélo"},
-      {"id": "zai4na3li3", "hanzi": "在哪裡", "zhuyin": "ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ", "pinyin": "zài nǎlǐ", "fr": "où est… ?", "incertain": "Écrit nǎlǐ, mais le 3e ton change à l’oral : on prononce nálǐ (à Taïwan aussi souvent 在哪 / 在哪邊)."},
-      {"id": "duo1shao3qian2", "hanzi": "多少錢", "zhuyin": "ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ", "pinyin": "duōshǎo qián", "fr": "combien ça coûte ?"},
-      {"id": "zhe4ge5", "hanzi": "這個", "zhuyin": "ㄓㄜˋ ˙ㄍㄜ", "pinyin": "zhège", "fr": "ceci, celui-ci", "incertain": "Taïwan : ㄓㄜˋ ˙ㄍㄜ (dictionnaire) mais on entend très souvent ㄓㄟˋ ˙ㄍㄜ zhèige à l’oral."}
+      {"id": "xue2xiao4", "hanzi": "學校", "zhuyin": "ㄒㄩㄝˊ ㄒㄧㄠˋ", "pinyin": "xuéxiào", "fr": "école"},
+      {"id": "gong1yuan2", "hanzi": "公園", "zhuyin": "ㄍㄨㄥ ㄩㄢˊ", "pinyin": "gōngyuán", "fr": "parc"},
+      {"id": "tu2shu1guan3", "hanzi": "圖書館", "zhuyin": "ㄊㄨˊ ㄕㄨ ㄍㄨㄢˇ", "pinyin": "túshūguǎn", "fr": "bibliothèque"},
+      {"id": "shu1dian4", "hanzi": "書店", "zhuyin": "ㄕㄨ ㄉㄧㄢˋ", "pinyin": "shūdiàn", "fr": "librairie"},
+      {"id": "can1ting1", "hanzi": "餐廳", "zhuyin": "ㄘㄢ ㄊㄧㄥ", "pinyin": "cāntīng", "fr": "restaurant"},
+      {"id": "ka1fei1ting1", "hanzi": "咖啡廳", "zhuyin": "ㄎㄚ ㄈㄟ ㄊㄧㄥ", "pinyin": "kāfēi tīng", "fr": "café (le lieu)"}
+    ]},
+    {"words": [
+      {"id": "zai4na3li3", "hanzi": "在哪裡", "zhuyin": "ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ", "pinyin": "zài nǎlǐ", "fr": "où est… ?", "incertain": "Écrit nǎlǐ, mais deux 3e tons se suivent : on prononce nálǐ (à Taïwan, on dit aussi 在哪邊)."},
+      {"id": "zhe4li3", "hanzi": "這裡", "zhuyin": "ㄓㄜˋ ㄌㄧˇ", "pinyin": "zhèlǐ", "fr": "ici"},
+      {"id": "na4li3", "hanzi": "那裡", "zhuyin": "ㄋㄚˋ ㄌㄧˇ", "pinyin": "nàlǐ", "fr": "là-bas"},
+      {"id": "qu4", "hanzi": "去", "zhuyin": "ㄑㄩˋ", "pinyin": "qù", "fr": "aller"},
+      {"id": "lai2", "hanzi": "來", "zhuyin": "ㄌㄞˊ", "pinyin": "lái", "fr": "venir"},
+      {"id": "di4fang1", "hanzi": "地方", "zhuyin": "ㄉㄧˋ ㄈㄤ", "pinyin": "dìfāng", "fr": "endroit"}
+    ]},
+    {"words": [
+      {"id": "jin4", "hanzi": "近", "zhuyin": "ㄐㄧㄣˋ", "pinyin": "jìn", "fr": "proche"},
+      {"id": "yuan3", "hanzi": "遠", "zhuyin": "ㄩㄢˇ", "pinyin": "yuǎn", "fr": "loin"},
+      {"id": "fu4jin4", "hanzi": "附近", "zhuyin": "ㄈㄨˋ ㄐㄧㄣˋ", "pinyin": "fùjìn", "fr": "aux alentours"},
+      {"id": "cheng2shi4", "hanzi": "城市", "zhuyin": "ㄔㄥˊ ㄕˋ", "pinyin": "chéngshì", "fr": "ville"},
+      {"id": "da4", "hanzi": "大", "zhuyin": "ㄉㄚˋ", "pinyin": "dà", "fr": "grand"},
+      {"id": "xiao3", "hanzi": "小", "zhuyin": "ㄒㄧㄠˇ", "pinyin": "xiǎo", "fr": "petit"}
     ]}
   ],
   "sentences": [
-    {"id": "s-en-ville-1", "tokens": ["捷運", "在哪裡"], "fr": "Où est le métro ?"},
-    {"id": "s-en-ville-2", "tokens": ["這個", "多少錢"], "fr": "Combien coûte ceci ?"}
+    {"id": "s-en-ville-1", "tokens": ["銀行", "在哪裡"], "fr": "Où est la banque ?"},
+    {"id": "s-en-ville-2", "tokens": ["我", "要", "去", "郵局"], "fr": "Je vais à la poste."},
+    {"id": "s-en-ville-3", "tokens": ["夜市", "很", "近"], "fr": "Le marché de nuit est tout près."},
+    {"id": "s-en-ville-4", "tokens": ["附近", "有", "便利商店", "嗎"], "fr": "Y a-t-il une supérette près d'ici ?"}
   ],
-  "dialogue": {"context": "Au marché de nuit", "lines": [
-    {"id": "d-en-ville-1", "who": "A", "tokens": ["你好", "！"], "fr": "Bonjour !"},
-    {"id": "d-en-ville-2", "who": "B", "tokens": ["你好", "！", "這個", "多少錢", "？"], "fr": "Bonjour ! Combien coûte ceci ?"},
-    {"id": "d-en-ville-3", "who": "A", "tokens": ["五", "十", "。"], "fr": "Cinquante."},
-    {"id": "d-en-ville-4", "who": "B", "tokens": ["謝謝", "！"], "fr": "Merci !"},
-    {"id": "d-en-ville-5", "who": "A", "tokens": ["謝謝", "！", "再見", "！"], "fr": "Merci ! Au revoir !"}
+  "dialogue": {"context": "Demander son chemin", "lines": [
+    {"id": "d-en-ville-1", "who": "B", "tokens": ["請問", "，", "附近", "有", "便利商店", "嗎", "？"], "fr": "Excusez-moi, y a-t-il une supérette près d'ici ?"},
+    {"id": "d-en-ville-2", "who": "A", "tokens": ["有", "，", "便利商店", "在", "那裡", "，", "很", "近", "。"], "fr": "Oui, la supérette est là-bas, c'est tout près."},
+    {"id": "d-en-ville-3", "who": "B", "tokens": ["謝謝", "！", "夜市", "呢", "？", "夜市", "遠", "嗎", "？"], "fr": "Merci ! Et le marché de nuit ? C'est loin ?"},
+    {"id": "d-en-ville-4", "who": "A", "tokens": ["夜市", "不", "遠", "，", "在", "公園", "附近", "。"], "fr": "Le marché de nuit n'est pas loin, il est près du parc."},
+    {"id": "d-en-ville-5", "who": "B", "tokens": ["好", "，", "謝謝", "！"], "fr": "D'accord, merci !"},
+    {"id": "d-en-ville-6", "who": "A", "tokens": ["不客氣", "！"], "fr": "De rien !"}
   ]}
 }

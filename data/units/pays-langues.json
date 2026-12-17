@@ -1,0 +1,58 @@
+{
+  "id": "pays-langues",
+  "title": "Pays et langues",
+  "icon": "國",
+  "level": "A1",
+  "grammar": [
+    {"title": "會 : savoir faire", "text": "會 devant un verbe indique une capacité apprise : parler une langue, nager, conduire. La négation est 不會.", "examples": [["我會說中文。", "Je parle chinois."],["他不會說法文。", "Il ne parle pas français."]]},
+    {"title": "哪 : quel ?", "text": "哪 + nom pose la question « quel ? ». Pour demander la nationalité : 你是哪國人？ La réponse reprend la même place : 我是法國人。", "examples": [["你是哪國人？", "De quel pays es-tu ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "tai2wan1", "hanzi": "臺灣", "zhuyin": "ㄊㄞˊ ㄨㄢ", "pinyin": "Táiwān", "fr": "Taïwan"},
+      {"id": "tai2wan1ren2", "hanzi": "臺灣人", "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖㄣˊ", "pinyin": "Táiwān rén", "fr": "Taïwanais(e)"},
+      {"id": "fa3guo2", "hanzi": "法國", "zhuyin": "ㄈㄚˇ ㄍㄨㄛˊ", "pinyin": "Fǎguó", "fr": "France"},
+      {"id": "fa4guo2ren2", "hanzi": "法國人", "zhuyin": "ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ", "pinyin": "Fǎguó rén", "fr": "Français(e)"},
+      {"id": "ri4ben3", "hanzi": "日本", "zhuyin": "ㄖˋ ㄅㄣˇ", "pinyin": "Rìběn", "fr": "Japon"},
+      {"id": "mei3guo2", "hanzi": "美國", "zhuyin": "ㄇㄟˇ ㄍㄨㄛˊ", "pinyin": "Měiguó", "fr": "États-Unis"}
+    ]},
+    {"words": [
+      {"id": "guo2", "hanzi": "國", "zhuyin": "ㄍㄨㄛˊ", "pinyin": "guó", "fr": "pays (dans 哪國人)"},
+      {"id": "guo2jia1", "hanzi": "國家", "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ", "pinyin": "guójiā", "fr": "pays, État"},
+      {"id": "na3", "hanzi": "哪", "zhuyin": "ㄋㄚˇ", "pinyin": "nǎ", "fr": "quel ?"},
+      {"id": "ren2", "hanzi": "人", "zhuyin": "ㄖㄣˊ", "pinyin": "rén", "fr": "personne, gens"},
+      {"id": "zhu4", "hanzi": "住", "zhuyin": "ㄓㄨˋ", "pinyin": "zhù", "fr": "habiter"},
+      {"id": "zai4", "hanzi": "在", "zhuyin": "ㄗㄞˋ", "pinyin": "zài", "fr": "à, dans ; se trouver"}
+    ]},
+    {"words": [
+      {"id": "zhong1wen2", "hanzi": "中文", "zhuyin": "ㄓㄨㄥ ㄨㄣˊ", "pinyin": "zhōngwén", "fr": "chinois (langue)"},
+      {"id": "fa3wen2", "hanzi": "法文", "zhuyin": "ㄈㄚˇ ㄨㄣˊ", "pinyin": "fǎwén", "fr": "français (langue)"},
+      {"id": "ying1wen2", "hanzi": "英文", "zhuyin": "ㄧㄥ ㄨㄣˊ", "pinyin": "yīngwén", "fr": "anglais (langue)"},
+      {"id": "shuo1", "hanzi": "說", "zhuyin": "ㄕㄨㄛ", "pinyin": "shuō", "fr": "parler, dire"},
+      {"id": "hui4", "hanzi": "會", "zhuyin": "ㄏㄨㄟˋ", "pinyin": "huì", "fr": "savoir (faire)"},
+      {"id": "yi4dian3", "hanzi": "一點", "zhuyin": "ㄧˋ ㄉㄧㄢˇ", "pinyin": "yìdiǎn", "fr": "un peu"}
+    ]},
+    {"words": [
+      {"id": "xue2", "hanzi": "學", "zhuyin": "ㄒㄩㄝˊ", "pinyin": "xué", "fr": "apprendre, étudier"},
+      {"id": "dong3", "hanzi": "懂", "zhuyin": "ㄉㄨㄥˇ", "pinyin": "dǒng", "fr": "comprendre"},
+      {"id": "dui4", "hanzi": "對", "zhuyin": "ㄉㄨㄟˋ", "pinyin": "duì", "fr": "juste, correct ; oui, c'est ça"},
+      {"id": "tai2bei3", "hanzi": "臺北", "zhuyin": "ㄊㄞˊ ㄅㄟˇ", "pinyin": "Táiběi", "fr": "Taipei"},
+      {"id": "hua2yu3", "hanzi": "華語", "zhuyin": "ㄏㄨㄚˊ ㄩˇ", "pinyin": "huáyǔ", "fr": "mandarin (langue enseignée à Taïwan)"},
+      {"id": "na3li3", "hanzi": "哪裡", "zhuyin": "ㄋㄚˇ ㄌㄧˇ", "pinyin": "nǎlǐ", "fr": "où ?", "incertain": "Écrit nǎlǐ, mais deux 3e tons se suivent : on prononce nálǐ."}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-pays-langues-1", "tokens": ["我", "是", "法國人"], "fr": "Je suis français(e)."},
+    {"id": "s-pays-langues-2", "tokens": ["他", "是", "臺灣人"], "fr": "Il est taïwanais."},
+    {"id": "s-pays-langues-3", "tokens": ["你", "會", "說", "中文", "嗎"], "fr": "Parles-tu chinois ?"},
+    {"id": "s-pays-langues-4", "tokens": ["我", "住", "在", "臺北"], "fr": "J'habite à Taipei."}
+  ],
+  "dialogue": {"context": "Rencontre dans un café de Taipei", "lines": [
+    {"id": "d-pays-langues-1", "who": "A", "tokens": ["你", "是", "哪", "國", "人", "？"], "fr": "De quel pays es-tu ?"},
+    {"id": "d-pays-langues-2", "who": "B", "tokens": ["我", "是", "法國人", "。", "你", "呢", "？"], "fr": "Je suis français(e). Et toi ?"},
+    {"id": "d-pays-langues-3", "who": "A", "tokens": ["我", "是", "臺灣人", "，", "我", "住", "在", "臺北", "。", "你", "會", "說", "中文", "嗎", "？"], "fr": "Je suis taïwanais(e), j'habite à Taipei. Tu parles chinois ?"},
+    {"id": "d-pays-langues-4", "who": "B", "tokens": ["我", "會", "說", "一點", "中文", "。"], "fr": "Je parle un peu chinois."},
+    {"id": "d-pays-langues-5", "who": "A", "tokens": ["你", "會", "說", "英文", "嗎", "？"], "fr": "Tu parles anglais ?"},
+    {"id": "d-pays-langues-6", "who": "B", "tokens": ["會", "，", "我", "也", "會", "說", "英文", "。"], "fr": "Oui, je parle aussi anglais."}
+  ]}
+}

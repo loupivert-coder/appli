@@ -1,0 +1,58 @@
+{
+  "id": "vetements",
+  "title": "Vêtements et couleurs",
+  "icon": "衣",
+  "level": "A1",
+  "grammar": [
+    {"title": "Classificateurs des vêtements", "text": "件 pour les hauts (chemise, veste), 條 pour ce qui est long (pantalon, jupe), 雙 pour une paire (chaussures, chaussettes).", "examples": [["一件外套", "une veste"],["一雙鞋子", "une paire de chaussures"]]},
+    {"title": "穿 et 戴", "text": "穿 s'emploie pour les vêtements et les chaussures, 戴 pour les accessoires (chapeau, lunettes, montre, masque).", "examples": [["他穿黑色的外套。", "Il porte une veste noire."],["她戴帽子。", "Elle porte un chapeau."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "yi1fu5", "hanzi": "衣服", "zhuyin": "ㄧ ˙ㄈㄨ", "pinyin": "yīfu", "fr": "vêtement(s)"},
+      {"id": "ku4zi5", "hanzi": "褲子", "zhuyin": "ㄎㄨˋ ˙ㄗ", "pinyin": "kùzi", "fr": "pantalon"},
+      {"id": "qun2zi5", "hanzi": "裙子", "zhuyin": "ㄑㄩㄣˊ ˙ㄗ", "pinyin": "qúnzi", "fr": "jupe"},
+      {"id": "xie2zi5", "hanzi": "鞋子", "zhuyin": "ㄒㄧㄝˊ ˙ㄗ", "pinyin": "xiézi", "fr": "chaussures"},
+      {"id": "wai4tao4", "hanzi": "外套", "zhuyin": "ㄨㄞˋ ㄊㄠˋ", "pinyin": "wàitào", "fr": "veste, manteau"},
+      {"id": "mao4zi5", "hanzi": "帽子", "zhuyin": "ㄇㄠˋ ˙ㄗ", "pinyin": "màozi", "fr": "chapeau, casquette"}
+    ]},
+    {"words": [
+      {"id": "chuan1", "hanzi": "穿", "zhuyin": "ㄔㄨㄢ", "pinyin": "chuān", "fr": "porter (vêtements, chaussures)"},
+      {"id": "dai4-porter", "hanzi": "戴", "zhuyin": "ㄉㄞˋ", "pinyin": "dài", "fr": "porter (accessoires)"},
+      {"id": "jian4", "hanzi": "件", "zhuyin": "ㄐㄧㄢˋ", "pinyin": "jiàn", "fr": "(classificateur : haut, veste)"},
+      {"id": "tiao2", "hanzi": "條", "zhuyin": "ㄊㄧㄠˊ", "pinyin": "tiáo", "fr": "(classificateur : objet long)"},
+      {"id": "shuang1", "hanzi": "雙", "zhuyin": "ㄕㄨㄤ", "pinyin": "shuāng", "fr": "paire"},
+      {"id": "wa4zi5", "hanzi": "襪子", "zhuyin": "ㄨㄚˋ ˙ㄗ", "pinyin": "wàzi", "fr": "chaussettes"}
+    ]},
+    {"words": [
+      {"id": "yan2se4", "hanzi": "顏色", "zhuyin": "ㄧㄢˊ ㄙㄜˋ", "pinyin": "yánsè", "fr": "couleur"},
+      {"id": "hong2se4", "hanzi": "紅色", "zhuyin": "ㄏㄨㄥˊ ㄙㄜˋ", "pinyin": "hóngsè", "fr": "rouge"},
+      {"id": "hei1se4", "hanzi": "黑色", "zhuyin": "ㄏㄟ ㄙㄜˋ", "pinyin": "hēisè", "fr": "noir"},
+      {"id": "bai2se4", "hanzi": "白色", "zhuyin": "ㄅㄞˊ ㄙㄜˋ", "pinyin": "báisè", "fr": "blanc"},
+      {"id": "lan2se4", "hanzi": "藍色", "zhuyin": "ㄌㄢˊ ㄙㄜˋ", "pinyin": "lánsè", "fr": "bleu"},
+      {"id": "lv4se4", "hanzi": "綠色", "zhuyin": "ㄌㄩˋ ㄙㄜˋ", "pinyin": "lǜsè", "fr": "vert"}
+    ]},
+    {"words": [
+      {"id": "huang2se4", "hanzi": "黃色", "zhuyin": "ㄏㄨㄤˊ ㄙㄜˋ", "pinyin": "huángsè", "fr": "jaune"},
+      {"id": "piao4liang5", "hanzi": "漂亮", "zhuyin": "ㄆㄧㄠˋ ˙ㄌㄧㄤ", "pinyin": "piàoliang", "fr": "joli(e)"},
+      {"id": "hao3kan4", "hanzi": "好看", "zhuyin": "ㄏㄠˇ ㄎㄢˋ", "pinyin": "hǎokàn", "fr": "beau, joli"},
+      {"id": "shi4chuan1", "hanzi": "試穿", "zhuyin": "ㄕˋ ㄔㄨㄢ", "pinyin": "shìchuān", "fr": "essayer (un vêtement)"},
+      {"id": "da4xiao3", "hanzi": "大小", "zhuyin": "ㄉㄚˋ ㄒㄧㄠˇ", "pinyin": "dàxiǎo", "fr": "taille"},
+      {"id": "xin1", "hanzi": "新", "zhuyin": "ㄒㄧㄣ", "pinyin": "xīn", "fr": "neuf, nouveau"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-vetements-1", "tokens": ["我", "要", "買", "一", "件", "外套"], "fr": "Je veux acheter une veste."},
+    {"id": "s-vetements-2", "tokens": ["這", "雙", "鞋子", "很", "好看"], "fr": "Ces chaussures sont très jolies."},
+    {"id": "s-vetements-3", "tokens": ["你", "穿", "紅色", "很", "漂亮"], "fr": "Le rouge te va très bien."},
+    {"id": "s-vetements-4", "tokens": ["我", "可以", "試穿", "嗎"], "fr": "Je peux l'essayer ?"}
+  ],
+  "dialogue": {"context": "Dans un magasin de vêtements", "lines": [
+    {"id": "d-vetements-1", "who": "A", "tokens": ["歡迎光臨", "！"], "fr": "Bienvenue !"},
+    {"id": "d-vetements-2", "who": "B", "tokens": ["這", "件", "外套", "有", "黑色", "嗎", "？"], "fr": "Cette veste existe en noir ?"},
+    {"id": "d-vetements-3", "who": "A", "tokens": ["有", "。", "你", "要", "試穿", "嗎", "？"], "fr": "Oui. Vous voulez l'essayer ?"},
+    {"id": "d-vetements-4", "who": "B", "tokens": ["好", "，", "謝謝", "。"], "fr": "Oui, merci."},
+    {"id": "d-vetements-5", "who": "B", "tokens": ["太", "小", "了", "。", "有", "大", "一點", "的", "嗎", "？"], "fr": "Elle est trop petite. Vous en avez une un peu plus grande ?"},
+    {"id": "d-vetements-6", "who": "A", "tokens": ["有", "，", "這", "件", "。"], "fr": "Oui, celle-ci."}
+  ]}
+}

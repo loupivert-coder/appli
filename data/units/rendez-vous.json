@@ -1,0 +1,56 @@
+{
+  "id": "rendez-vous",
+  "title": "Inviter et se retrouver",
+  "icon": "約",
+  "level": "A2",
+  "grammar": [
+    {"title": "吧 : faire une proposition", "text": "吧 en fin de phrase transforme une phrase en proposition : « allons…, si on… ».", "examples": [["我們一起去看電影吧！", "Allons voir un film ensemble !"]]},
+    {"title": "要不要 : la question oui / non", "text": "On peut poser une question en juxtaposant forme positive et négative : 要不要 « veux-tu ou non ? », 好不好, 有沒有.", "examples": [["你要不要參加？", "Tu veux venir ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "yue1", "hanzi": "約", "zhuyin": "ㄩㄝ", "pinyin": "yuē", "fr": "donner rendez-vous ; rendez-vous"},
+      {"id": "jian4mian4", "hanzi": "見面", "zhuyin": "ㄐㄧㄢˋ ㄇㄧㄢˋ", "pinyin": "jiànmiàn", "fr": "se voir, se retrouver"},
+      {"id": "yao1qing3", "hanzi": "邀請", "zhuyin": "ㄧㄠ ㄑㄧㄥˇ", "pinyin": "yāoqǐng", "fr": "inviter ; invitation"},
+      {"id": "can1jia1", "hanzi": "參加", "zhuyin": "ㄘㄢ ㄐㄧㄚ", "pinyin": "cānjiā", "fr": "participer"},
+      {"id": "ju4can1", "hanzi": "聚餐", "zhuyin": "ㄐㄩˋ ㄘㄢ", "pinyin": "jùcān", "fr": "repas entre amis"},
+      {"id": "pai4dui4", "hanzi": "派對", "zhuyin": "ㄆㄞˋ ㄉㄨㄟˋ", "pinyin": "pàiduì", "fr": "fête, soirée"}
+    ]},
+    {"words": [
+      {"id": "ba5", "hanzi": "吧", "zhuyin": "˙ㄅㄚ", "pinyin": "ba", "fr": "(particule de proposition)"},
+      {"id": "yao4bu5yao4", "hanzi": "要不要", "zhuyin": "ㄧㄠˋ ˙ㄅㄨ ㄧㄠˋ", "pinyin": "yàobuyào", "fr": "veux-tu… ?"},
+      {"id": "a5", "hanzi": "啊", "zhuyin": "˙ㄚ", "pinyin": "a", "fr": "(particule d'exclamation)"},
+      {"id": "dang1ran2", "hanzi": "當然", "zhuyin": "ㄉㄤ ㄖㄢˊ", "pinyin": "dāngrán", "fr": "bien sûr"},
+      {"id": "gai3tian1", "hanzi": "改天", "zhuyin": "ㄍㄞˇ ㄊㄧㄢ", "pinyin": "gǎitiān", "fr": "un autre jour"},
+      {"id": "jian4-voir", "hanzi": "見", "zhuyin": "ㄐㄧㄢˋ", "pinyin": "jiàn", "fr": "voir"}
+    ]},
+    {"words": [
+      {"id": "chi2dao4", "hanzi": "遲到", "zhuyin": "ㄔˊ ㄉㄠˋ", "pinyin": "chídào", "fr": "être en retard"},
+      {"id": "zhun3shi2", "hanzi": "準時", "zhuyin": "ㄓㄨㄣˇ ㄕˊ", "pinyin": "zhǔnshí", "fr": "à l'heure"},
+      {"id": "men2kou3", "hanzi": "門口", "zhuyin": "ㄇㄣˊ ㄎㄡˇ", "pinyin": "ménkǒu", "fr": "entrée (devant la porte)"},
+      {"id": "bu4hao3yi4si5", "hanzi": "不好意思", "zhuyin": "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ", "pinyin": "bù hǎoyìsi", "fr": "désolé(e), excuse-moi"},
+      {"id": "mei2wen4ti2", "hanzi": "沒問題", "zhuyin": "ㄇㄟˊ ㄨㄣˋ ㄊㄧˊ", "pinyin": "méi wèntí", "fr": "pas de problème"}
+    ]},
+    {"words": [
+      {"id": "da3suan4", "hanzi": "打算", "zhuyin": "ㄉㄚˇ ㄙㄨㄢˋ", "pinyin": "dǎsuàn", "fr": "compter (faire)"},
+      {"id": "jue2ding4", "hanzi": "決定", "zhuyin": "ㄐㄩㄝˊ ㄉㄧㄥˋ", "pinyin": "juédìng", "fr": "décider"},
+      {"id": "di4dian3", "hanzi": "地點", "zhuyin": "ㄉㄧˋ ㄉㄧㄢˇ", "pinyin": "dìdiǎn", "fr": "lieu (de rendez-vous)"},
+      {"id": "yi2ding4", "hanzi": "一定", "zhuyin": "ㄧˊ ㄉㄧㄥˋ", "pinyin": "yídìng", "fr": "sûrement ; absolument"},
+      {"id": "dao4shi2hou4", "hanzi": "到時候", "zhuyin": "ㄉㄠˋ ㄕˊ ㄏㄡˋ", "pinyin": "dào shíhòu", "fr": "le moment venu"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-rendez-vous-1", "tokens": ["我們", "一起", "去", "看", "電影", "吧"], "fr": "Allons voir un film ensemble !"},
+    {"id": "s-rendez-vous-2", "tokens": ["你", "要不要", "參加"], "fr": "Tu veux venir ?"},
+    {"id": "s-rendez-vous-3", "tokens": ["不好意思", "，", "我", "遲到", "了"], "fr": "Désolé(e), je suis en retard."},
+    {"id": "s-rendez-vous-4", "tokens": ["我們", "七", "點", "在", "捷運", "站", "見面"], "fr": "On se retrouve à 7 h à la station de métro."}
+  ],
+  "dialogue": {"context": "Une invitation", "lines": [
+    {"id": "d-rendez-vous-1", "who": "A", "tokens": ["星期", "六", "晚上", "你", "有空", "嗎", "？"], "fr": "Tu es libre samedi soir ?"},
+    {"id": "d-rendez-vous-2", "who": "B", "tokens": ["有空", "。", "怎麼了", "？"], "fr": "Oui. Pourquoi ?"},
+    {"id": "d-rendez-vous-3", "who": "A", "tokens": ["我們", "有", "一", "個", "聚餐", "，", "你", "要不要", "參加", "？"], "fr": "On organise un repas entre amis, tu veux venir ?"},
+    {"id": "d-rendez-vous-4", "who": "B", "tokens": ["好", "啊", "！", "幾", "點", "？", "在哪裡", "？"], "fr": "Avec plaisir ! À quelle heure ? Où ?"},
+    {"id": "d-rendez-vous-5", "who": "A", "tokens": ["七", "點", "，", "在", "捷運", "站", "門口", "見面", "。"], "fr": "À 7 h, on se retrouve à l'entrée de la station de métro."},
+    {"id": "d-rendez-vous-6", "who": "B", "tokens": ["沒問題", "！", "到時候", "見", "！"], "fr": "Pas de problème ! À tout à l'heure !"}
+  ]}
+}

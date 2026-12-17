@@ -3,9 +3,13 @@
   "title": "Les chiffres",
   "icon": "三",
   "level": "A1",
+  "grammar": [
+    {"title": "幾 et 多少 : combien ?", "text": "幾 s'emploie pour une petite quantité (en général moins de 10) et se place devant un classificateur : 幾個人？ 多少 s'emploie pour toute quantité : 多少人？", "examples": [["你幾歲？", "Quel âge as-tu ?"],["電話號碼是多少？", "Quel est le numéro de téléphone ?"]]},
+    {"title": "二 ou 兩 ?", "text": "Pour compter et dans les numéros, on dit 二. Devant un classificateur, on dit 兩 : 兩個人 « deux personnes ».", "examples": [["一、二、三", "un, deux, trois"],["兩個人", "deux personnes"]]}
+  ],
   "lessons": [
     {"words": [
-      {"id": "yi1", "hanzi": "一", "zhuyin": "ㄧ", "pinyin": "yī", "fr": "un"},
+      {"id": "yi1", "hanzi": "一", "zhuyin": "ㄧ", "pinyin": "yī", "fr": "un", "note": "Devient ㄧˊ ou ㄧˋ devant un autre mot (一個 yí ge, 一點 yìdiǎn), mais reste ㄧ quand on compte."},
       {"id": "er4", "hanzi": "二", "zhuyin": "ㄦˋ", "pinyin": "èr", "fr": "deux"},
       {"id": "san1", "hanzi": "三", "zhuyin": "ㄙㄢ", "pinyin": "sān", "fr": "trois"},
       {"id": "si4", "hanzi": "四", "zhuyin": "ㄙˋ", "pinyin": "sì", "fr": "quatre"},
@@ -17,13 +21,34 @@
       {"id": "ba1", "hanzi": "八", "zhuyin": "ㄅㄚ", "pinyin": "bā", "fr": "huit"},
       {"id": "jiu3", "hanzi": "九", "zhuyin": "ㄐㄧㄡˇ", "pinyin": "jiǔ", "fr": "neuf"},
       {"id": "shi2", "hanzi": "十", "zhuyin": "ㄕˊ", "pinyin": "shí", "fr": "dix"}
+    ]},
+    {"words": [
+      {"id": "ling2", "hanzi": "零", "zhuyin": "ㄌㄧㄥˊ", "pinyin": "líng", "fr": "zéro"},
+      {"id": "bai3", "hanzi": "百", "zhuyin": "ㄅㄞˇ", "pinyin": "bǎi", "fr": "cent"},
+      {"id": "qian1", "hanzi": "千", "zhuyin": "ㄑㄧㄢ", "pinyin": "qiān", "fr": "mille"},
+      {"id": "wan4", "hanzi": "萬", "zhuyin": "ㄨㄢˋ", "pinyin": "wàn", "fr": "dix mille"},
+      {"id": "liang3", "hanzi": "兩", "zhuyin": "ㄌㄧㄤˇ", "pinyin": "liǎng", "fr": "deux (devant un classificateur)"}
+    ]},
+    {"words": [
+      {"id": "ji3", "hanzi": "幾", "zhuyin": "ㄐㄧˇ", "pinyin": "jǐ", "fr": "combien ? (petite quantité)"},
+      {"id": "duo1shao3", "hanzi": "多少", "zhuyin": "ㄉㄨㄛ ㄕㄠˇ", "pinyin": "duōshǎo", "fr": "combien ?"},
+      {"id": "ge4", "hanzi": "個", "zhuyin": "ㄍㄜˋ", "pinyin": "gè", "fr": "(classificateur général)", "note": "Souvent léger à l’oral : 一個 yí ge."},
+      {"id": "sui4", "hanzi": "歲", "zhuyin": "ㄙㄨㄟˋ", "pinyin": "suì", "fr": "an (âge)"},
+      {"id": "hao4ma3", "hanzi": "號碼", "zhuyin": "ㄏㄠˋ ㄇㄚˇ", "pinyin": "hàomǎ", "fr": "numéro"},
+      {"id": "dian4hua4", "hanzi": "電話", "zhuyin": "ㄉㄧㄢˋ ㄏㄨㄚˋ", "pinyin": "diànhuà", "fr": "téléphone"}
     ]}
   ],
-  "sentences": [],
-  "dialogue": {"context": "On compte ensemble", "lines": [
-    {"id": "d-chiffres-1", "who": "A", "tokens": ["一", "、", "二", "、", "三", "！"], "fr": "Un, deux, trois !"},
-    {"id": "d-chiffres-2", "who": "B", "tokens": ["四", "、", "五", "、", "六", "！"], "fr": "Quatre, cinq, six !"},
-    {"id": "d-chiffres-3", "who": "A", "tokens": ["七", "、", "八", "、", "九", "！"], "fr": "Sept, huit, neuf !"},
-    {"id": "d-chiffres-4", "who": "B", "tokens": ["十", "！"], "fr": "Dix !"}
+  "sentences": [
+    {"id": "s-chiffres-1", "tokens": ["你", "幾", "歲"], "fr": "Quel âge as-tu ?"},
+    {"id": "s-chiffres-2", "tokens": ["我", "二", "十", "歲"], "fr": "J'ai vingt ans."},
+    {"id": "s-chiffres-3", "tokens": ["電話", "號碼", "是", "多少"], "fr": "Quel est le numéro de téléphone ?"},
+    {"id": "s-chiffres-4", "tokens": ["他", "四", "十", "歲"], "fr": "Il a quarante ans."}
+  ],
+  "dialogue": {"context": "Échanger son numéro", "lines": [
+    {"id": "d-chiffres-1", "who": "A", "tokens": ["你", "幾", "歲", "？"], "fr": "Tu as quel âge ?"},
+    {"id": "d-chiffres-2", "who": "B", "tokens": ["我", "二", "十", "歲", "。", "你", "呢", "？"], "fr": "J'ai vingt ans. Et toi ?"},
+    {"id": "d-chiffres-3", "who": "A", "tokens": ["我", "二", "十", "五", "歲", "。"], "fr": "J'ai vingt-cinq ans."},
+    {"id": "d-chiffres-4", "who": "B", "tokens": ["你", "電話", "號碼", "是", "多少", "？"], "fr": "Quel est ton numéro de téléphone ?"},
+    {"id": "d-chiffres-5", "who": "A", "tokens": ["零", "九", "一", "二", "三", "四", "五", "六", "七", "八", "。"], "fr": "0912 345 678."}
   ]}
 }

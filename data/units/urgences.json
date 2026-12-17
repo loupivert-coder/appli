@@ -1,0 +1,58 @@
+{
+  "id": "urgences",
+  "title": "Imprévus et urgences",
+  "icon": "急",
+  "level": "A2",
+  "grammar": [
+    {"title": "被 : le passif", "text": "Objet + 被 (+ agent) + verbe + 了 : on le réserve surtout aux événements désagréables.", "examples": [["我的錢包被偷了。", "On m'a volé mon portefeuille."]]},
+    {"title": "Numéros utiles à Taïwan", "text": "110 pour la police (警察), 119 pour les pompiers et l'ambulance (救護車). Dans la rue, pour attirer l'attention : 救命！« Au secours ! ».", "examples": [["快叫救護車！", "Appelez vite une ambulance !"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "xiao3xin1", "hanzi": "小心", "zhuyin": "ㄒㄧㄠˇ ㄒㄧㄣ", "pinyin": "xiǎoxīn", "fr": "attention ! ; faire attention"},
+      {"id": "wei2xian3", "hanzi": "危險", "zhuyin": "ㄨㄟˊ ㄒㄧㄢˇ", "pinyin": "wéixiǎn", "fr": "dangereux", "note": "À Taïwan : wéixiǎn (2e ton)."},
+      {"id": "jiu4ming4", "hanzi": "救命", "zhuyin": "ㄐㄧㄡˋ ㄇㄧㄥˋ", "pinyin": "jiùmìng", "fr": "au secours !"},
+      {"id": "bang1mang2", "hanzi": "幫忙", "zhuyin": "ㄅㄤ ㄇㄤˊ", "pinyin": "bāngmáng", "fr": "aider"},
+      {"id": "jing3cha2", "hanzi": "警察", "zhuyin": "ㄐㄧㄥˇ ㄔㄚˊ", "pinyin": "jǐngchá", "fr": "police, policier"},
+      {"id": "bao4jing3", "hanzi": "報警", "zhuyin": "ㄅㄠˋ ㄐㄧㄥˇ", "pinyin": "bàojǐng", "fr": "appeler la police"}
+    ]},
+    {"words": [
+      {"id": "jiu4hu4che1", "hanzi": "救護車", "zhuyin": "ㄐㄧㄡˋ ㄏㄨˋ ㄔㄜ", "pinyin": "jiùhùchē", "fr": "ambulance"},
+      {"id": "shou4shang1", "hanzi": "受傷", "zhuyin": "ㄕㄡˋ ㄕㄤ", "pinyin": "shòushāng", "fr": "être blessé(e)"},
+      {"id": "liu2xie3", "hanzi": "流血", "zhuyin": "ㄌㄧㄡˊ ㄒㄧㄝˇ", "pinyin": "liúxiě", "fr": "saigner"},
+      {"id": "ji2zhen3", "hanzi": "急診", "zhuyin": "ㄐㄧˊ ㄓㄣˇ", "pinyin": "jízhěn", "fr": "urgences (à l'hôpital)"},
+      {"id": "di4zhen4", "hanzi": "地震", "zhuyin": "ㄉㄧˋ ㄓㄣˋ", "pinyin": "dìzhèn", "fr": "tremblement de terre"},
+      {"id": "huo3zai1", "hanzi": "火災", "zhuyin": "ㄏㄨㄛˇ ㄗㄞ", "pinyin": "huǒzāi", "fr": "incendie"}
+    ]},
+    {"words": [
+      {"id": "bei4", "hanzi": "被", "zhuyin": "ㄅㄟˋ", "pinyin": "bèi", "fr": "(marque du passif)"},
+      {"id": "tou1", "hanzi": "偷", "zhuyin": "ㄊㄡ", "pinyin": "tōu", "fr": "voler, dérober"},
+      {"id": "qian2bao1", "hanzi": "錢包", "zhuyin": "ㄑㄧㄢˊ ㄅㄠ", "pinyin": "qiánbāo", "fr": "portefeuille"},
+      {"id": "diao4", "hanzi": "掉", "zhuyin": "ㄉㄧㄠˋ", "pinyin": "diào", "fr": "tomber ; perdre"},
+      {"id": "diu1", "hanzi": "丟", "zhuyin": "ㄉㄧㄡ", "pinyin": "diū", "fr": "perdre (un objet)"},
+      {"id": "zhao3bu5dao4", "hanzi": "找不到", "zhuyin": "ㄓㄠˇ ˙ㄅㄨ ㄉㄠˋ", "pinyin": "zhǎobudào", "fr": "ne pas trouver"}
+    ]},
+    {"words": [
+      {"id": "ji2", "hanzi": "急", "zhuyin": "ㄐㄧˊ", "pinyin": "jí", "fr": "urgent ; pressé"},
+      {"id": "ma3shang4", "hanzi": "馬上", "zhuyin": "ㄇㄚˇ ㄕㄤˋ", "pinyin": "mǎshàng", "fr": "tout de suite"},
+      {"id": "an1quan2", "hanzi": "安全", "zhuyin": "ㄢ ㄑㄩㄢˊ", "pinyin": "ānquán", "fr": "sûr, en sécurité"},
+      {"id": "jin3ji2", "hanzi": "緊急", "zhuyin": "ㄐㄧㄣˇ ㄐㄧˊ", "pinyin": "jǐnjí", "fr": "urgent, d'urgence"},
+      {"id": "zhuang4", "hanzi": "撞", "zhuyin": "ㄓㄨㄤˋ", "pinyin": "zhuàng", "fr": "heurter, percuter"},
+      {"id": "ping2an1", "hanzi": "平安", "zhuyin": "ㄆㄧㄥˊ ㄢ", "pinyin": "píng'ān", "fr": "sain et sauf"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-urgences-1", "tokens": ["小心", "，", "很", "危險"], "fr": "Attention, c'est dangereux."},
+    {"id": "s-urgences-2", "tokens": ["我", "的", "錢包", "被", "偷", "了"], "fr": "On m'a volé mon portefeuille."},
+    {"id": "s-urgences-3", "tokens": ["我", "找不到", "我", "的", "護照"], "fr": "Je ne trouve pas mon passeport."},
+    {"id": "s-urgences-4", "tokens": ["快", "叫", "救護車"], "fr": "Appelez vite une ambulance !"}
+  ],
+  "dialogue": {"context": "Au poste de police", "lines": [
+    {"id": "d-urgences-1", "who": "B", "tokens": ["警察", "先生", "，", "我", "的", "錢包", "被", "偷", "了", "！"], "fr": "Monsieur l'agent, on m'a volé mon portefeuille !"},
+    {"id": "d-urgences-2", "who": "A", "tokens": ["不", "要", "緊張", "。", "你", "在", "哪裡", "掉", "的", "？"], "fr": "Pas de panique. Où l'avez-vous perdu ?"},
+    {"id": "d-urgences-3", "who": "B", "tokens": ["我", "不", "知道", "，", "可能", "在", "捷運", "上", "。"], "fr": "Je ne sais pas, peut-être dans le métro."},
+    {"id": "d-urgences-4", "who": "A", "tokens": ["錢包", "裡面", "有", "什麼", "？"], "fr": "Qu'y avait-il dans le portefeuille ?"},
+    {"id": "d-urgences-5", "who": "B", "tokens": ["有", "錢", "、", "信用卡", "和", "健保卡", "。"], "fr": "De l'argent, une carte de crédit et ma carte d'assurance maladie."},
+    {"id": "d-urgences-6", "who": "A", "tokens": ["好", "，", "請", "填", "這", "張", "表格", "。"], "fr": "Bien, remplissez ce formulaire, s'il vous plaît."}
+  ]}
+}

@@ -1,0 +1,55 @@
+{
+  "id": "taiwan-quotidien",
+  "title": "Taïwan au quotidien",
+  "icon": "島",
+  "level": "A2",
+  "grammar": [
+    {"title": "Commander une boisson", "text": "Dans les boutiques de boissons, on précise le sucre (甜度) : 全糖 sucré, 半糖 à moitié sucré, 微糖 peu sucré, 無糖 sans sucre ; et la glace (冰塊) : 少冰 peu de glaçons, 去冰 sans glaçons.", "examples": [["我要一杯珍奶，半糖去冰。", "Un thé aux perles à moitié sucré, sans glaçons."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "bao3dao3", "hanzi": "寶島", "zhuyin": "ㄅㄠˇ ㄉㄠˇ", "pinyin": "Bǎodǎo", "fr": "l'île au trésor (surnom de Taïwan)"},
+      {"id": "tai2yu3", "hanzi": "臺語", "zhuyin": "ㄊㄞˊ ㄩˇ", "pinyin": "táiyǔ", "fr": "taïwanais (langue)"},
+      {"id": "ke4jia1", "hanzi": "客家", "zhuyin": "ㄎㄜˋ ㄐㄧㄚ", "pinyin": "kèjiā", "fr": "Hakka"},
+      {"id": "yuan2zhu4min2", "hanzi": "原住民", "zhuyin": "ㄩㄢˊ ㄓㄨˋ ㄇㄧㄣˊ", "pinyin": "yuánzhùmín", "fr": "peuples autochtones"},
+      {"id": "xiao3que4xing4", "hanzi": "小確幸", "zhuyin": "ㄒㄧㄠˇ ㄑㄩㄝˋ ㄒㄧㄥˋ", "pinyin": "xiǎoquèxìng", "fr": "petit bonheur du quotidien (mot de Taïwan)"},
+      {"id": "ren2qing2wei4", "hanzi": "人情味", "zhuyin": "ㄖㄣˊ ㄑㄧㄥˊ ㄨㄟˋ", "pinyin": "rénqíngwèi", "fr": "chaleur humaine"}
+    ]},
+    {"words": [
+      {"id": "zao3can1dian4", "hanzi": "早餐店", "zhuyin": "ㄗㄠˇ ㄘㄢ ㄉㄧㄢˋ", "pinyin": "zǎocāndiàn", "fr": "boutique de petit-déjeuner"},
+      {"id": "dan4bing3", "hanzi": "蛋餅", "zhuyin": "ㄉㄢˋ ㄅㄧㄥˇ", "pinyin": "dànbǐng", "fr": "crêpe à l'œuf (danbing)"},
+      {"id": "fan4tuan2", "hanzi": "飯糰", "zhuyin": "ㄈㄢˋ ㄊㄨㄢˊ", "pinyin": "fàntuán", "fr": "boulette de riz"},
+      {"id": "shao1bing3", "hanzi": "燒餅", "zhuyin": "ㄕㄠ ㄅㄧㄥˇ", "pinyin": "shāobǐng", "fr": "galette de sésame"},
+      {"id": "you2tiao2", "hanzi": "油條", "zhuyin": "ㄧㄡˊ ㄊㄧㄠˊ", "pinyin": "yóutiáo", "fr": "beignet frit"}
+    ]},
+    {"words": [
+      {"id": "zhen1nai3", "hanzi": "珍奶", "zhuyin": "ㄓㄣ ㄋㄞˇ", "pinyin": "zhēnnǎi", "fr": "thé aux perles (abréviation)"},
+      {"id": "shou3yao2yin3", "hanzi": "手搖飲", "zhuyin": "ㄕㄡˇ ㄧㄠˊ ㄧㄣˇ", "pinyin": "shǒuyáo yǐn", "fr": "boisson préparée à la commande"},
+      {"id": "tian2du4", "hanzi": "甜度", "zhuyin": "ㄊㄧㄢˊ ㄉㄨˋ", "pinyin": "tiándù", "fr": "niveau de sucre"},
+      {"id": "bing1kuai4", "hanzi": "冰塊", "zhuyin": "ㄅㄧㄥ ㄎㄨㄞˋ", "pinyin": "bīngkuài", "fr": "glaçons"},
+      {"id": "ban4tang2", "hanzi": "半糖", "zhuyin": "ㄅㄢˋ ㄊㄤˊ", "pinyin": "bàntáng", "fr": "à moitié sucré"},
+      {"id": "qu4bing1", "hanzi": "去冰", "zhuyin": "ㄑㄩˋ ㄅㄧㄥ", "pinyin": "qùbīng", "fr": "sans glaçons"}
+    ]},
+    {"words": [
+      {"id": "an1quan2mao4", "hanzi": "安全帽", "zhuyin": "ㄢ ㄑㄩㄢˊ ㄇㄠˋ", "pinyin": "ānquánmào", "fr": "casque (de scooter)"},
+      {"id": "qi2lou2", "hanzi": "騎樓", "zhuyin": "ㄑㄧˊ ㄌㄡˊ", "pinyin": "qílóu", "fr": "arcades (trottoir couvert)"},
+      {"id": "re4qing2", "hanzi": "熱情", "zhuyin": "ㄖㄜˋ ㄑㄧㄥˊ", "pinyin": "rèqíng", "fr": "chaleureux"},
+      {"id": "you3shan4", "hanzi": "友善", "zhuyin": "ㄧㄡˇ ㄕㄢˋ", "pinyin": "yǒushàn", "fr": "aimable, bienveillant"},
+      {"id": "you3li3mao4", "hanzi": "有禮貌", "zhuyin": "ㄧㄡˇ ㄌㄧˇ ㄇㄠˋ", "pinyin": "yǒu lǐmào", "fr": "poli"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-taiwan-quotidien-1", "tokens": ["我", "要", "一", "杯", "珍奶", "，", "半糖", "去冰"], "fr": "Un thé aux perles à moitié sucré, sans glaçons."},
+    {"id": "s-taiwan-quotidien-2", "tokens": ["臺灣", "人", "很", "熱情"], "fr": "Les Taïwanais sont très chaleureux."},
+    {"id": "s-taiwan-quotidien-3", "tokens": ["騎", "機車", "要", "戴", "安全帽"], "fr": "En scooter, il faut porter un casque."},
+    {"id": "s-taiwan-quotidien-4", "tokens": ["臺灣", "有", "很", "多", "早餐店"], "fr": "Il y a beaucoup de boutiques de petit-déjeuner à Taïwan."}
+  ],
+  "dialogue": {"context": "Commander un thé aux perles", "lines": [
+    {"id": "d-taiwan-quotidien-1", "who": "A", "tokens": ["歡迎光臨", "！", "你", "要", "喝", "什麼", "？"], "fr": "Bienvenue ! Qu'est-ce que vous voulez boire ?"},
+    {"id": "d-taiwan-quotidien-2", "who": "B", "tokens": ["我", "要", "一", "杯", "珍奶", "。"], "fr": "Un thé aux perles, s'il vous plaît."},
+    {"id": "d-taiwan-quotidien-3", "who": "A", "tokens": ["甜度", "冰塊", "呢", "？"], "fr": "Pour le sucre et la glace ?"},
+    {"id": "d-taiwan-quotidien-4", "who": "B", "tokens": ["半糖", "去冰", "。"], "fr": "À moitié sucré, sans glaçons."},
+    {"id": "d-taiwan-quotidien-5", "who": "A", "tokens": ["好", "，", "一共", "六", "十", "塊", "。"], "fr": "D'accord, ça fait soixante dollars."},
+    {"id": "d-taiwan-quotidien-6", "who": "B", "tokens": ["謝謝", "！"], "fr": "Merci !"}
+  ]}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "projets",
+  "title": "Projets et souhaits",
+  "icon": "想",
+  "level": "A2",
+  "grammar": [
+    {"title": "如果…就…", "text": "如果 « si » introduit la condition, 就 (placé avant le verbe) la conséquence.", "examples": [["如果明天下雨，我就不去。", "S'il pleut demain, je n'y vais pas."]]},
+    {"title": "應該 et 必須", "text": "應該 + verbe : « devoir » au sens de conseil (« il faudrait »). 必須 + verbe : obligation forte.", "examples": [["你應該繼續學中文。", "Tu devrais continuer à apprendre le chinois."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "jiang1lai2", "hanzi": "將來", "zhuyin": "ㄐㄧㄤ ㄌㄞˊ", "pinyin": "jiānglái", "fr": "à l'avenir, plus tard"},
+      {"id": "meng4xiang3", "hanzi": "夢想", "zhuyin": "ㄇㄥˋ ㄒㄧㄤˇ", "pinyin": "mèngxiǎng", "fr": "rêve"},
+      {"id": "bi4ye4", "hanzi": "畢業", "zhuyin": "ㄅㄧˋ ㄧㄝˋ", "pinyin": "bìyè", "fr": "obtenir son diplôme"},
+      {"id": "jie2hun1", "hanzi": "結婚", "zhuyin": "ㄐㄧㄝˊ ㄏㄨㄣ", "pinyin": "jiéhūn", "fr": "se marier"},
+      {"id": "chu1guo2", "hanzi": "出國", "zhuyin": "ㄔㄨ ㄍㄨㄛˊ", "pinyin": "chūguó", "fr": "partir à l'étranger"},
+      {"id": "liu2xue2", "hanzi": "留學", "zhuyin": "ㄌㄧㄡˊ ㄒㄩㄝˊ", "pinyin": "liúxué", "fr": "étudier à l'étranger"}
+    ]},
+    {"words": [
+      {"id": "ru2guo3", "hanzi": "如果", "zhuyin": "ㄖㄨˊ ㄍㄨㄛˇ", "pinyin": "rúguǒ", "fr": "si"},
+      {"id": "cheng2wei2", "hanzi": "成為", "zhuyin": "ㄔㄥˊ ㄨㄟˊ", "pinyin": "chéngwéi", "fr": "devenir"},
+      {"id": "nu3li4", "hanzi": "努力", "zhuyin": "ㄋㄨˇ ㄌㄧˋ", "pinyin": "nǔlì", "fr": "faire des efforts"},
+      {"id": "ji1hui4", "hanzi": "機會", "zhuyin": "ㄐㄧ ㄏㄨㄟˋ", "pinyin": "jīhuì", "fr": "occasion, chance"},
+      {"id": "jing1yan4", "hanzi": "經驗", "zhuyin": "ㄐㄧㄥ ㄧㄢˋ", "pinyin": "jīngyàn", "fr": "expérience"},
+      {"id": "neng2", "hanzi": "能", "zhuyin": "ㄋㄥˊ", "pinyin": "néng", "fr": "pouvoir (être capable)"}
+    ]},
+    {"words": [
+      {"id": "kai1", "hanzi": "開", "zhuyin": "ㄎㄞ", "pinyin": "kāi", "fr": "ouvrir"},
+      {"id": "dian4", "hanzi": "店", "zhuyin": "ㄉㄧㄢˋ", "pinyin": "diàn", "fr": "boutique"},
+      {"id": "zi4ji3", "hanzi": "自己", "zhuyin": "ㄗˋ ㄐㄧˇ", "pinyin": "zìjǐ", "fr": "soi-même"},
+      {"id": "shi4jie4", "hanzi": "世界", "zhuyin": "ㄕˋ ㄐㄧㄝˋ", "pinyin": "shìjiè", "fr": "monde"},
+      {"id": "yu3yan2", "hanzi": "語言", "zhuyin": "ㄩˇ ㄧㄢˊ", "pinyin": "yǔyán", "fr": "langue"},
+      {"id": "wen2hua4", "hanzi": "文化", "zhuyin": "ㄨㄣˊ ㄏㄨㄚˋ", "pinyin": "wénhuà", "fr": "culture"}
+    ]},
+    {"words": [
+      {"id": "ying1gai1", "hanzi": "應該", "zhuyin": "ㄧㄥ ㄍㄞ", "pinyin": "yīnggāi", "fr": "devoir (il faudrait)"},
+      {"id": "bi4xu1", "hanzi": "必須", "zhuyin": "ㄅㄧˋ ㄒㄩ", "pinyin": "bìxū", "fr": "devoir (obligation)"},
+      {"id": "cheng2gong1", "hanzi": "成功", "zhuyin": "ㄔㄥˊ ㄍㄨㄥ", "pinyin": "chénggōng", "fr": "réussir ; réussite"},
+      {"id": "shi1bai4", "hanzi": "失敗", "zhuyin": "ㄕ ㄅㄞˋ", "pinyin": "shībài", "fr": "échouer ; échec"},
+      {"id": "ji4xu4", "hanzi": "繼續", "zhuyin": "ㄐㄧˋ ㄒㄩˋ", "pinyin": "jìxù", "fr": "continuer"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-projets-1", "tokens": ["我", "將來", "想", "去", "臺灣", "留學"], "fr": "Plus tard, je voudrais étudier à Taïwan."},
+    {"id": "s-projets-2", "tokens": ["如果", "明天", "下雨", "，", "我", "就", "不", "去"], "fr": "S'il pleut demain, je n'y vais pas."},
+    {"id": "s-projets-3", "tokens": ["我", "想", "開", "一", "家", "咖啡廳"], "fr": "Je voudrais ouvrir un café."},
+    {"id": "s-projets-4", "tokens": ["你", "應該", "繼續", "學", "中文"], "fr": "Tu devrais continuer à apprendre le chinois."}
+  ],
+  "dialogue": {"context": "Après le diplôme", "lines": [
+    {"id": "d-projets-1", "who": "A", "tokens": ["你", "畢業", "以後", "打算", "做", "什麼", "？"], "fr": "Que comptes-tu faire après ton diplôme ?"},
+    {"id": "d-projets-2", "who": "B", "tokens": ["我", "想", "去", "臺灣", "工作", "。", "你", "呢", "？"], "fr": "Je voudrais travailler à Taïwan. Et toi ?"},
+    {"id": "d-projets-3", "who": "A", "tokens": ["我", "的", "夢想", "是", "開", "一", "家", "咖啡廳", "。"], "fr": "Mon rêve, c'est d'ouvrir un café."},
+    {"id": "d-projets-4", "who": "B", "tokens": ["太", "好", "了", "！", "你", "一定", "會", "成功", "。"], "fr": "Génial ! Tu vas sûrement réussir."},
+    {"id": "d-projets-5", "who": "A", "tokens": ["謝謝", "！", "你", "也", "要", "加油", "！"], "fr": "Merci ! Bon courage à toi aussi !"}
+  ]}
+}

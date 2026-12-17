@@ -1,0 +1,56 @@
+{
+  "id": "voyage",
+  "title": "Voyager à Taïwan",
+  "icon": "旅",
+  "level": "A2",
+  "grammar": [
+    {"title": "過 : l'expérience", "text": "Verbe + 過 : « avoir déjà fait » quelque chose au moins une fois. Négation : 沒 + verbe + 過 « n'avoir jamais fait ».", "examples": [["你去過日月潭嗎？", "Es-tu déjà allé(e) au lac du Soleil et de la Lune ?"],["我沒去過太魯閣。", "Je ne suis jamais allé(e) à Taroko."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "lv3xing2", "hanzi": "旅行", "zhuyin": "ㄌㄩˇ ㄒㄧㄥˊ", "pinyin": "lǚxíng", "fr": "voyager ; voyage"},
+      {"id": "lv3guan3", "hanzi": "旅館", "zhuyin": "ㄌㄩˇ ㄍㄨㄢˇ", "pinyin": "lǚguǎn", "fr": "hôtel"},
+      {"id": "fan4dian4", "hanzi": "飯店", "zhuyin": "ㄈㄢˋ ㄉㄧㄢˋ", "pinyin": "fàndiàn", "fr": "hôtel (grand hôtel)"},
+      {"id": "hu4zhao4", "hanzi": "護照", "zhuyin": "ㄏㄨˋ ㄓㄠˋ", "pinyin": "hùzhào", "fr": "passeport"},
+      {"id": "xing2li3", "hanzi": "行李", "zhuyin": "ㄒㄧㄥˊ ㄌㄧˇ", "pinyin": "xínglǐ", "fr": "bagages"},
+      {"id": "ji1chang2", "hanzi": "機場", "zhuyin": "ㄐㄧ ㄔㄤˊ", "pinyin": "jīcháng", "fr": "aéroport"}
+    ]},
+    {"words": [
+      {"id": "ding4", "hanzi": "訂", "zhuyin": "ㄉㄧㄥˋ", "pinyin": "dìng", "fr": "réserver"},
+      {"id": "jing3dian3", "hanzi": "景點", "zhuyin": "ㄐㄧㄥˇ ㄉㄧㄢˇ", "pinyin": "jǐngdiǎn", "fr": "site touristique"},
+      {"id": "feng1jing3", "hanzi": "風景", "zhuyin": "ㄈㄥ ㄐㄧㄥˇ", "pinyin": "fēngjǐng", "fr": "paysage"},
+      {"id": "hai3bian1", "hanzi": "海邊", "zhuyin": "ㄏㄞˇ ㄅㄧㄢ", "pinyin": "hǎibiān", "fr": "bord de mer"},
+      {"id": "shan1", "hanzi": "山", "zhuyin": "ㄕㄢ", "pinyin": "shān", "fr": "montagne"},
+      {"id": "pai1zhao4", "hanzi": "拍照", "zhuyin": "ㄆㄞ ㄓㄠˋ", "pinyin": "pāizhào", "fr": "prendre en photo"}
+    ]},
+    {"words": [
+      {"id": "ri4yue4tan2", "hanzi": "日月潭", "zhuyin": "ㄖˋ ㄩㄝˋ ㄊㄢˊ", "pinyin": "Rìyuètán", "fr": "lac du Soleil et de la Lune"},
+      {"id": "a1li3shan1", "hanzi": "阿里山", "zhuyin": "ㄚ ㄌㄧˇ ㄕㄢ", "pinyin": "Ālǐshān", "fr": "mont Ali (Alishan)"},
+      {"id": "jiu3fen4", "hanzi": "九份", "zhuyin": "ㄐㄧㄡˇ ㄈㄣˋ", "pinyin": "Jiǔfèn", "fr": "Jiufen (village de montagne)"},
+      {"id": "tai4lu3ge2", "hanzi": "太魯閣", "zhuyin": "ㄊㄞˋ ㄌㄨˇ ㄍㄜˊ", "pinyin": "Tàilǔgé", "fr": "Taroko (gorges)"},
+      {"id": "gao1xiong2", "hanzi": "高雄", "zhuyin": "ㄍㄠ ㄒㄩㄥˊ", "pinyin": "Gāoxióng", "fr": "Kaohsiung (grande ville du sud)"},
+      {"id": "tai2nan2", "hanzi": "臺南", "zhuyin": "ㄊㄞˊ ㄋㄢˊ", "pinyin": "Táinán", "fr": "Tainan (ancienne capitale)"}
+    ]},
+    {"words": [
+      {"id": "mei3", "hanzi": "美", "zhuyin": "ㄇㄟˇ", "pinyin": "měi", "fr": "beau"},
+      {"id": "ji4hua4", "hanzi": "計畫", "zhuyin": "ㄐㄧˋ ㄏㄨㄚˋ", "pinyin": "jìhuà", "fr": "projet, programme"},
+      {"id": "chu1fa1", "hanzi": "出發", "zhuyin": "ㄔㄨ ㄈㄚ", "pinyin": "chūfā", "fr": "partir, se mettre en route"},
+      {"id": "hui2lai2", "hanzi": "回來", "zhuyin": "ㄏㄨㄟˊ ˙ㄌㄞ", "pinyin": "huílai", "fr": "revenir"},
+      {"id": "di4yi1ci4", "hanzi": "第一次", "zhuyin": "ㄉㄧˋ ㄧ ㄘˋ", "pinyin": "dìyīcì", "fr": "la première fois"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-voyage-1", "tokens": ["你", "去", "過", "日月潭", "嗎"], "fr": "Es-tu déjà allé(e) au lac du Soleil et de la Lune ?"},
+    {"id": "s-voyage-2", "tokens": ["我", "沒", "去", "過", "太魯閣"], "fr": "Je ne suis jamais allé(e) à Taroko."},
+    {"id": "s-voyage-3", "tokens": ["我", "想", "訂", "兩", "個", "房間"], "fr": "Je voudrais réserver deux chambres."},
+    {"id": "s-voyage-4", "tokens": ["九份", "的", "風景", "很", "美"], "fr": "Les paysages de Jiufen sont très beaux."}
+  ],
+  "dialogue": {"context": "Premier voyage à Taïwan", "lines": [
+    {"id": "d-voyage-1", "who": "A", "tokens": ["這", "是", "你", "第一次", "來", "臺灣", "嗎", "？"], "fr": "C'est la première fois que tu viens à Taïwan ?"},
+    {"id": "d-voyage-2", "who": "B", "tokens": ["對", "！", "我", "想", "去", "很", "多", "地方", "。"], "fr": "Oui ! Je veux visiter beaucoup d'endroits."},
+    {"id": "d-voyage-3", "who": "A", "tokens": ["你", "去", "過", "九份", "嗎", "？"], "fr": "Tu es déjà allé(e) à Jiufen ?"},
+    {"id": "d-voyage-4", "who": "B", "tokens": ["還沒", "。", "九份", "好玩", "嗎", "？"], "fr": "Pas encore. C'est bien, Jiufen ?"},
+    {"id": "d-voyage-5", "who": "A", "tokens": ["很", "好玩", "，", "風景", "很", "美", "！"], "fr": "Très bien, les paysages sont magnifiques !"},
+    {"id": "d-voyage-6", "who": "B", "tokens": ["好", "，", "我", "要", "去", "！"], "fr": "D'accord, j'y vais !"}
+  ]}
+}

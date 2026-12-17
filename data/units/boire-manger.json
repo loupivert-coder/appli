@@ -4,7 +4,7 @@
   "icon": "茶",
   "level": "A1",
   "grammar": [
-    {"title": "很 + adjectif", "text": "En chinois, un adjectif s’emploie directement après le sujet, sans 是. On ajoute presque toujours 很 « très », qui sert souvent juste de lien et se traduit à peine.", "examples": [["便當很好吃。", "Le bento est (très) bon."]]}
+    {"title": "要 et 想", "text": "要 + nom : « vouloir, prendre » (pour commander). 要 ou 想 + verbe : « vouloir faire ». 想 est plus doux, comme « avoir envie de ».", "examples": [["我要一杯茶。", "Je voudrais un thé."],["我想吃便當。", "J'ai envie de manger un bento."]]}
   ],
   "lessons": [
     {"words": [
@@ -12,23 +12,45 @@
       {"id": "he1", "hanzi": "喝", "zhuyin": "ㄏㄜ", "pinyin": "hē", "fr": "boire"},
       {"id": "shui3", "hanzi": "水", "zhuyin": "ㄕㄨㄟˇ", "pinyin": "shuǐ", "fr": "eau"},
       {"id": "cha2", "hanzi": "茶", "zhuyin": "ㄔㄚˊ", "pinyin": "chá", "fr": "thé"},
+      {"id": "ka1fei1", "hanzi": "咖啡", "zhuyin": "ㄎㄚ ㄈㄟ", "pinyin": "kāfēi", "fr": "café"},
       {"id": "zhen1zhu1nai3cha2", "hanzi": "珍珠奶茶", "zhuyin": "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ", "pinyin": "zhēnzhū nǎichá", "fr": "thé aux perles (bubble tea)"}
     ]},
     {"words": [
-      {"id": "hao3chi1", "hanzi": "好吃", "zhuyin": "ㄏㄠˇ ㄔ", "pinyin": "hǎochī", "fr": "délicieux"},
+      {"id": "hao3chi1", "hanzi": "好吃", "zhuyin": "ㄏㄠˇ ㄔ", "pinyin": "hǎochī", "fr": "délicieux (à manger)"},
+      {"id": "hao3he1", "hanzi": "好喝", "zhuyin": "ㄏㄠˇ ㄏㄜ", "pinyin": "hǎohē", "fr": "bon (à boire)"},
       {"id": "bian4dang1", "hanzi": "便當", "zhuyin": "ㄅㄧㄢˋ ㄉㄤ", "pinyin": "biàndāng", "fr": "bento, plat à emporter"},
-      {"id": "yao4", "hanzi": "要", "zhuyin": "ㄧㄠˋ", "pinyin": "yào", "fr": "vouloir"},
-      {"id": "hen3", "hanzi": "很", "zhuyin": "ㄏㄣˇ", "pinyin": "hěn", "fr": "très"}
+      {"id": "yao4", "hanzi": "要", "zhuyin": "ㄧㄠˋ", "pinyin": "yào", "fr": "vouloir ; prendre"},
+      {"id": "xiang3", "hanzi": "想", "zhuyin": "ㄒㄧㄤˇ", "pinyin": "xiǎng", "fr": "avoir envie de ; penser à"},
+      {"id": "e4", "hanzi": "餓", "zhuyin": "ㄜˋ", "pinyin": "è", "fr": "avoir faim"}
+    ]},
+    {"words": [
+      {"id": "ke3", "hanzi": "渴", "zhuyin": "ㄎㄜˇ", "pinyin": "kě", "fr": "avoir soif"},
+      {"id": "zao3can1", "hanzi": "早餐", "zhuyin": "ㄗㄠˇ ㄘㄢ", "pinyin": "zǎocān", "fr": "petit-déjeuner"},
+      {"id": "wu3can1", "hanzi": "午餐", "zhuyin": "ㄨˇ ㄘㄢ", "pinyin": "wǔcān", "fr": "déjeuner"},
+      {"id": "wan3can1", "hanzi": "晚餐", "zhuyin": "ㄨㄢˇ ㄘㄢ", "pinyin": "wǎncān", "fr": "dîner"},
+      {"id": "fan4", "hanzi": "飯", "zhuyin": "ㄈㄢˋ", "pinyin": "fàn", "fr": "riz ; repas"},
+      {"id": "mian4", "hanzi": "麵", "zhuyin": "ㄇㄧㄢˋ", "pinyin": "miàn", "fr": "nouilles"}
+    ]},
+    {"words": [
+      {"id": "niu2nai3", "hanzi": "牛奶", "zhuyin": "ㄋㄧㄡˊ ㄋㄞˇ", "pinyin": "niúnǎi", "fr": "lait"},
+      {"id": "guo3zhi1", "hanzi": "果汁", "zhuyin": "ㄍㄨㄛˇ ㄓ", "pinyin": "guǒzhī", "fr": "jus de fruits"},
+      {"id": "dou4jiang1", "hanzi": "豆漿", "zhuyin": "ㄉㄡˋ ㄐㄧㄤ", "pinyin": "dòujiāng", "fr": "lait de soja"},
+      {"id": "dan4", "hanzi": "蛋", "zhuyin": "ㄉㄢˋ", "pinyin": "dàn", "fr": "œuf"},
+      {"id": "mian4bao1", "hanzi": "麵包", "zhuyin": "ㄇㄧㄢˋ ㄅㄠ", "pinyin": "miànbāo", "fr": "pain"},
+      {"id": "dong1xi5", "hanzi": "東西", "zhuyin": "ㄉㄨㄥ ˙ㄒㄧ", "pinyin": "dōngxi", "fr": "chose, truc"}
     ]}
   ],
   "sentences": [
     {"id": "s-boire-manger-1", "tokens": ["我", "要", "喝", "珍珠奶茶"], "fr": "Je veux boire un thé aux perles."},
-    {"id": "s-boire-manger-2", "tokens": ["便當", "很", "好吃"], "fr": "Le bento est très bon."}
+    {"id": "s-boire-manger-2", "tokens": ["便當", "很", "好吃"], "fr": "Le bento est très bon."},
+    {"id": "s-boire-manger-3", "tokens": ["你", "要", "吃", "什麼"], "fr": "Qu'est-ce que tu veux manger ?"},
+    {"id": "s-boire-manger-4", "tokens": ["我", "不", "要", "喝", "咖啡"], "fr": "Je ne veux pas de café."}
   ],
-  "dialogue": {"context": "À l’heure du déjeuner", "lines": [
-    {"id": "d-boire-manger-1", "who": "A", "tokens": ["我", "要", "吃", "便當", "。"], "fr": "Je veux manger un bento."},
-    {"id": "d-boire-manger-2", "who": "B", "tokens": ["我", "要", "喝", "珍珠奶茶", "。"], "fr": "Moi, je veux boire un thé aux perles."},
-    {"id": "d-boire-manger-3", "who": "A", "tokens": ["便當", "很", "好吃", "！"], "fr": "Le bento est très bon !"},
-    {"id": "d-boire-manger-4", "who": "B", "tokens": ["很", "好吃", "！"], "fr": "Très bon !"}
+  "dialogue": {"context": "À l'heure du déjeuner", "lines": [
+    {"id": "d-boire-manger-1", "who": "A", "tokens": ["你", "餓", "嗎", "？"], "fr": "Tu as faim ?"},
+    {"id": "d-boire-manger-2", "who": "B", "tokens": ["很", "餓", "！", "我", "想", "吃", "便當", "。"], "fr": "Très faim ! J'ai envie d'un bento."},
+    {"id": "d-boire-manger-3", "who": "A", "tokens": ["你", "要", "喝", "什麼", "？"], "fr": "Qu'est-ce que tu veux boire ?"},
+    {"id": "d-boire-manger-4", "who": "B", "tokens": ["我", "要", "喝", "珍珠奶茶", "。", "你", "呢", "？"], "fr": "Je veux un thé aux perles. Et toi ?"},
+    {"id": "d-boire-manger-5", "who": "A", "tokens": ["我", "要", "喝", "豆漿", "。"], "fr": "Je prends un lait de soja."}
   ]}
 }

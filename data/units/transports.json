@@ -1,0 +1,57 @@
+{
+  "id": "transports",
+  "title": "Transports",
+  "icon": "車",
+  "level": "A1",
+  "grammar": [
+    {"title": "坐 / 搭 / 騎", "text": "On « s'assoit » dans un transport : 坐 ou 搭 + bus, métro, train. On « monte à cheval » sur un deux-roues : 騎 + vélo, scooter. Ordre : sujet + moyen de transport + 去 + lieu.", "examples": [["我坐捷運去學校。", "Je vais à l'école en métro."],["他騎機車上班。", "Il va au travail en scooter."]]},
+    {"title": "從…到…", "text": "從 A 到 B : « de A à B », pour un trajet ou une durée.", "examples": [["從這裡到夜市要多久？", "Combien de temps faut-il d'ici au marché de nuit ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "jie2yun4", "hanzi": "捷運", "zhuyin": "ㄐㄧㄝˊ ㄩㄣˋ", "pinyin": "jiéyùn", "fr": "métro"},
+      {"id": "gong1che1", "hanzi": "公車", "zhuyin": "ㄍㄨㄥ ㄔㄜ", "pinyin": "gōngchē", "fr": "bus"},
+      {"id": "gao1tie3", "hanzi": "高鐵", "zhuyin": "ㄍㄠ ㄊㄧㄝˇ", "pinyin": "gāotiě", "fr": "train à grande vitesse (THSR)"},
+      {"id": "huo3che1", "hanzi": "火車", "zhuyin": "ㄏㄨㄛˇ ㄔㄜ", "pinyin": "huǒchē", "fr": "train"},
+      {"id": "fei1ji1", "hanzi": "飛機", "zhuyin": "ㄈㄟ ㄐㄧ", "pinyin": "fēijī", "fr": "avion"},
+      {"id": "ji4cheng2che1", "hanzi": "計程車", "zhuyin": "ㄐㄧˋ ㄔㄥˊ ㄔㄜ", "pinyin": "jìchéngchē", "fr": "taxi"}
+    ]},
+    {"words": [
+      {"id": "jiao3ta4che1", "hanzi": "腳踏車", "zhuyin": "ㄐㄧㄠˇ ㄊㄚˋ ㄔㄜ", "pinyin": "jiǎotàchē", "fr": "vélo"},
+      {"id": "ji1che1", "hanzi": "機車", "zhuyin": "ㄐㄧ ㄔㄜ", "pinyin": "jīchē", "fr": "scooter, moto"},
+      {"id": "zuo4", "hanzi": "坐", "zhuyin": "ㄗㄨㄛˋ", "pinyin": "zuò", "fr": "s'asseoir ; prendre (un transport)"},
+      {"id": "da1", "hanzi": "搭", "zhuyin": "ㄉㄚ", "pinyin": "dā", "fr": "prendre (un transport)"},
+      {"id": "qi2", "hanzi": "騎", "zhuyin": "ㄑㄧˊ", "pinyin": "qí", "fr": "aller à (vélo, scooter)"},
+      {"id": "kai1che1", "hanzi": "開車", "zhuyin": "ㄎㄞ ㄔㄜ", "pinyin": "kāichē", "fr": "conduire"}
+    ]},
+    {"words": [
+      {"id": "you1you2ka3", "hanzi": "悠遊卡", "zhuyin": "ㄧㄡ ㄧㄡˊ ㄎㄚˇ", "pinyin": "yōuyóukǎ", "fr": "carte EasyCard (transports de Taipei)"},
+      {"id": "zhan4", "hanzi": "站", "zhuyin": "ㄓㄢˋ", "pinyin": "zhàn", "fr": "station, arrêt"},
+      {"id": "piao4", "hanzi": "票", "zhuyin": "ㄆㄧㄠˋ", "pinyin": "piào", "fr": "billet, ticket"},
+      {"id": "cong2", "hanzi": "從", "zhuyin": "ㄘㄨㄥˊ", "pinyin": "cóng", "fr": "de, depuis"},
+      {"id": "dao4", "hanzi": "到", "zhuyin": "ㄉㄠˋ", "pinyin": "dào", "fr": "jusqu'à ; arriver"},
+      {"id": "zou3lu4", "hanzi": "走路", "zhuyin": "ㄗㄡˇ ㄌㄨˋ", "pinyin": "zǒulù", "fr": "marcher, aller à pied"}
+    ]},
+    {"words": [
+      {"id": "fen1zhong1", "hanzi": "分鐘", "zhuyin": "ㄈㄣ ㄓㄨㄥ", "pinyin": "fēnzhōng", "fr": "minute (durée)"},
+      {"id": "duo1jiu3", "hanzi": "多久", "zhuyin": "ㄉㄨㄛ ㄐㄧㄡˇ", "pinyin": "duōjiǔ", "fr": "combien de temps ?"},
+      {"id": "fang1bian4", "hanzi": "方便", "zhuyin": "ㄈㄤ ㄅㄧㄢˋ", "pinyin": "fāngbiàn", "fr": "pratique"},
+      {"id": "zen3me5", "hanzi": "怎麼", "zhuyin": "ㄗㄣˇ ˙ㄇㄜ", "pinyin": "zěnme", "fr": "comment ?"},
+      {"id": "huan4", "hanzi": "換", "zhuyin": "ㄏㄨㄢˋ", "pinyin": "huàn", "fr": "changer (de ligne)"},
+      {"id": "xia4che1", "hanzi": "下車", "zhuyin": "ㄒㄧㄚˋ ㄔㄜ", "pinyin": "xiàchē", "fr": "descendre (d'un véhicule)"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-transports-1", "tokens": ["捷運", "在哪裡"], "fr": "Où est le métro ?"},
+    {"id": "s-transports-2", "tokens": ["我", "坐", "捷運", "去", "學校"], "fr": "Je vais à l'école en métro."},
+    {"id": "s-transports-3", "tokens": ["從", "這裡", "到", "夜市", "要", "多久"], "fr": "Combien de temps faut-il d'ici au marché de nuit ?"},
+    {"id": "s-transports-4", "tokens": ["我", "騎", "機車", "上班"], "fr": "Je vais au travail en scooter."}
+  ],
+  "dialogue": {"context": "Comment aller à l'école ?", "lines": [
+    {"id": "d-transports-1", "who": "A", "tokens": ["你", "每天", "怎麼", "去", "學校", "？"], "fr": "Comment vas-tu à l'école tous les jours ?"},
+    {"id": "d-transports-2", "who": "B", "tokens": ["我", "坐", "捷運", "。", "很", "方便", "！", "你", "呢", "？"], "fr": "Je prends le métro. C'est très pratique ! Et toi ?"},
+    {"id": "d-transports-3", "who": "A", "tokens": ["我", "騎", "機車", "。"], "fr": "Moi, j'y vais en scooter."},
+    {"id": "d-transports-4", "who": "B", "tokens": ["從", "你", "家", "到", "學校", "要", "多久", "？"], "fr": "Il faut combien de temps de chez toi à l'école ?"},
+    {"id": "d-transports-5", "who": "A", "tokens": ["騎", "機車", "十", "五", "分鐘", "。"], "fr": "Quinze minutes en scooter."}
+  ]}
+}

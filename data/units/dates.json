@@ -1,0 +1,57 @@
+{
+  "id": "dates",
+  "title": "Jours et dates",
+  "icon": "日",
+  "level": "A1",
+  "grammar": [
+    {"title": "L'ordre des dates", "text": "On va du plus grand au plus petit : année, mois, jour, jour de la semaine. Les jours de la semaine se disent 星期 + chiffre (星期一 lundi… 星期六 samedi), sauf dimanche : 星期天 ou 星期日.", "examples": [["今天三月八號，星期五。", "Aujourd'hui, c'est vendredi 8 mars."],["今天幾月幾號？", "Quel jour sommes-nous ?"]]},
+    {"title": "上 et 下", "text": "上 « précédent » et 下 « suivant » s'emploient avec 個月 « mois » et 星期 « semaine ». Mais on dit 去年 et 明年 pour l'année.", "examples": [["上個月", "le mois dernier"],["下星期", "la semaine prochaine"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "xing1qi2", "hanzi": "星期", "zhuyin": "ㄒㄧㄥ ㄑㄧˊ", "pinyin": "xīngqí", "fr": "semaine ; jour de la semaine", "note": "À Taïwan : xīngqí (2e ton)."},
+      {"id": "xing1qi2tian1", "hanzi": "星期天", "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄊㄧㄢ", "pinyin": "xīngqítiān", "fr": "dimanche"},
+      {"id": "li3bai4", "hanzi": "禮拜", "zhuyin": "ㄌㄧˇ ㄅㄞˋ", "pinyin": "lǐbài", "fr": "semaine (à l'oral)"},
+      {"id": "zhou1mo4", "hanzi": "週末", "zhuyin": "ㄓㄡ ㄇㄛˋ", "pinyin": "zhōumò", "fr": "week-end"},
+      {"id": "tian1", "hanzi": "天", "zhuyin": "ㄊㄧㄢ", "pinyin": "tiān", "fr": "jour"},
+      {"id": "ri4", "hanzi": "日", "zhuyin": "ㄖˋ", "pinyin": "rì", "fr": "jour, date (à l'écrit)"}
+    ]},
+    {"words": [
+      {"id": "nian2", "hanzi": "年", "zhuyin": "ㄋㄧㄢˊ", "pinyin": "nián", "fr": "année"},
+      {"id": "yue4", "hanzi": "月", "zhuyin": "ㄩㄝˋ", "pinyin": "yuè", "fr": "mois"},
+      {"id": "hao4", "hanzi": "號", "zhuyin": "ㄏㄠˋ", "pinyin": "hào", "fr": "jour du mois (à l'oral)"},
+      {"id": "jin1nian2", "hanzi": "今年", "zhuyin": "ㄐㄧㄣ ㄋㄧㄢˊ", "pinyin": "jīnnián", "fr": "cette année"},
+      {"id": "qu4nian5", "hanzi": "去年", "zhuyin": "ㄑㄩˋ ˙ㄋㄧㄢ", "pinyin": "qùnian", "fr": "l'année dernière"},
+      {"id": "ming2nian2", "hanzi": "明年", "zhuyin": "ㄇㄧㄥˊ ㄋㄧㄢˊ", "pinyin": "míngnián", "fr": "l'année prochaine"}
+    ]},
+    {"words": [
+      {"id": "zuo2tian1", "hanzi": "昨天", "zhuyin": "ㄗㄨㄛˊ ㄊㄧㄢ", "pinyin": "zuótiān", "fr": "hier"},
+      {"id": "ming2tian1", "hanzi": "明天", "zhuyin": "ㄇㄧㄥˊ ㄊㄧㄢ", "pinyin": "míngtiān", "fr": "demain"},
+      {"id": "hou4tian1", "hanzi": "後天", "zhuyin": "ㄏㄡˋ ㄊㄧㄢ", "pinyin": "hòutiān", "fr": "après-demain"},
+      {"id": "qian2tian1", "hanzi": "前天", "zhuyin": "ㄑㄧㄢˊ ㄊㄧㄢ", "pinyin": "qiántiān", "fr": "avant-hier"},
+      {"id": "sheng1ri4", "hanzi": "生日", "zhuyin": "ㄕㄥ ㄖˋ", "pinyin": "shēngrì", "fr": "anniversaire"},
+      {"id": "kuai4le4", "hanzi": "快樂", "zhuyin": "ㄎㄨㄞˋ ㄌㄜˋ", "pinyin": "kuàilè", "fr": "joyeux, heureux"}
+    ]},
+    {"words": [
+      {"id": "shang4", "hanzi": "上", "zhuyin": "ㄕㄤˋ", "pinyin": "shàng", "fr": "précédent, dernier"},
+      {"id": "xia4", "hanzi": "下", "zhuyin": "ㄒㄧㄚˋ", "pinyin": "xià", "fr": "suivant, prochain"},
+      {"id": "fang4jia4", "hanzi": "放假", "zhuyin": "ㄈㄤˋ ㄐㄧㄚˋ", "pinyin": "fàngjià", "fr": "être en vacances, en congé"},
+      {"id": "you3kong4", "hanzi": "有空", "zhuyin": "ㄧㄡˇ ㄎㄨㄥˋ", "pinyin": "yǒukòng", "fr": "être libre, avoir le temps"},
+      {"id": "shen2me5shi2hou4", "hanzi": "什麼時候", "zhuyin": "ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ", "pinyin": "shénme shíhòu", "fr": "quand ?"},
+      {"id": "yi4qi3", "hanzi": "一起", "zhuyin": "ㄧˋ ㄑㄧˇ", "pinyin": "yìqǐ", "fr": "ensemble"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-dates-1", "tokens": ["今天", "幾", "月", "幾", "號"], "fr": "Quel jour sommes-nous ?"},
+    {"id": "s-dates-2", "tokens": ["今天", "星期", "五"], "fr": "Aujourd'hui, c'est vendredi."},
+    {"id": "s-dates-3", "tokens": ["生日", "快樂"], "fr": "Joyeux anniversaire !"},
+    {"id": "s-dates-4", "tokens": ["你", "的", "生日", "是", "什麼時候"], "fr": "Quand est ton anniversaire ?"}
+  ],
+  "dialogue": {"context": "Un anniversaire à fêter", "lines": [
+    {"id": "d-dates-1", "who": "A", "tokens": ["明天", "是", "我", "的", "生日", "！"], "fr": "Demain, c'est mon anniversaire !"},
+    {"id": "d-dates-2", "who": "B", "tokens": ["生日", "快樂", "！", "你", "明天", "有空", "嗎", "？"], "fr": "Joyeux anniversaire ! Tu es libre demain ?"},
+    {"id": "d-dates-3", "who": "A", "tokens": ["有空", "，", "明天", "是", "星期", "六", "。"], "fr": "Oui, demain c'est samedi."},
+    {"id": "d-dates-4", "who": "B", "tokens": ["我們", "一起", "吃", "晚餐", "，", "好", "嗎", "？"], "fr": "On dîne ensemble, d'accord ?"},
+    {"id": "d-dates-5", "who": "A", "tokens": ["好", "！", "謝謝", "你", "！"], "fr": "D'accord ! Merci !"}
+  ]}
+}

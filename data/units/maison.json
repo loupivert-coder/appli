@@ -1,0 +1,56 @@
+{
+  "id": "maison",
+  "title": "La maison",
+  "icon": "房",
+  "level": "A1",
+  "grammar": [
+    {"title": "Situer un objet", "text": "Pour dire où se trouve un objet : objet + 在 + repère + 的 + 上面 / 下面 / 裡面 / 外面 / 旁邊. Le 的 est souvent omis.", "examples": [["鑰匙在桌子上面。", "Les clés sont sur la table."],["冰箱裡面有牛奶。", "Il y a du lait dans le frigo."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "fang2zi5", "hanzi": "房子", "zhuyin": "ㄈㄤˊ ˙ㄗ", "pinyin": "fángzi", "fr": "maison, logement"},
+      {"id": "fang2jian1", "hanzi": "房間", "zhuyin": "ㄈㄤˊ ㄐㄧㄢ", "pinyin": "fángjiān", "fr": "chambre, pièce"},
+      {"id": "ke4ting1", "hanzi": "客廳", "zhuyin": "ㄎㄜˋ ㄊㄧㄥ", "pinyin": "kètīng", "fr": "salon"},
+      {"id": "chu2fang2", "hanzi": "廚房", "zhuyin": "ㄔㄨˊ ㄈㄤˊ", "pinyin": "chúfáng", "fr": "cuisine (la pièce)"},
+      {"id": "yu4shi4", "hanzi": "浴室", "zhuyin": "ㄩˋ ㄕˋ", "pinyin": "yùshì", "fr": "salle de bain"},
+      {"id": "ce4suo3", "hanzi": "廁所", "zhuyin": "ㄘㄜˋ ㄙㄨㄛˇ", "pinyin": "cèsuǒ", "fr": "toilettes"}
+    ]},
+    {"words": [
+      {"id": "zhuo1zi5", "hanzi": "桌子", "zhuyin": "ㄓㄨㄛ ˙ㄗ", "pinyin": "zhuōzi", "fr": "table, bureau"},
+      {"id": "yi3zi5", "hanzi": "椅子", "zhuyin": "ㄧˇ ˙ㄗ", "pinyin": "yǐzi", "fr": "chaise"},
+      {"id": "chuang2", "hanzi": "床", "zhuyin": "ㄔㄨㄤˊ", "pinyin": "chuáng", "fr": "lit"},
+      {"id": "men2", "hanzi": "門", "zhuyin": "ㄇㄣˊ", "pinyin": "mén", "fr": "porte"},
+      {"id": "chuang1hu5", "hanzi": "窗戶", "zhuyin": "ㄔㄨㄤ ˙ㄏㄨ", "pinyin": "chuānghu", "fr": "fenêtre"},
+      {"id": "sha1fa1", "hanzi": "沙發", "zhuyin": "ㄕㄚ ㄈㄚ", "pinyin": "shāfā", "fr": "canapé"}
+    ]},
+    {"words": [
+      {"id": "bing1xiang1", "hanzi": "冰箱", "zhuyin": "ㄅㄧㄥ ㄒㄧㄤ", "pinyin": "bīngxiāng", "fr": "réfrigérateur"},
+      {"id": "leng3qi4", "hanzi": "冷氣", "zhuyin": "ㄌㄥˇ ㄑㄧˋ", "pinyin": "lěngqì", "fr": "climatisation"},
+      {"id": "dian4nao3", "hanzi": "電腦", "zhuyin": "ㄉㄧㄢˋ ㄋㄠˇ", "pinyin": "diànnǎo", "fr": "ordinateur"},
+      {"id": "deng1", "hanzi": "燈", "zhuyin": "ㄉㄥ", "pinyin": "dēng", "fr": "lampe"},
+      {"id": "xi3yi1ji1", "hanzi": "洗衣機", "zhuyin": "ㄒㄧˇ ㄧ ㄐㄧ", "pinyin": "xǐyījī", "fr": "machine à laver"},
+      {"id": "yao4shi5", "hanzi": "鑰匙", "zhuyin": "ㄧㄠˋ ˙ㄕ", "pinyin": "yàoshi", "fr": "clé"}
+    ]},
+    {"words": [
+      {"id": "shang4mian5", "hanzi": "上面", "zhuyin": "ㄕㄤˋ ˙ㄇㄧㄢ", "pinyin": "shàngmian", "fr": "dessus"},
+      {"id": "xia4mian5", "hanzi": "下面", "zhuyin": "ㄒㄧㄚˋ ㄇㄧㄢˋ", "pinyin": "xiàmiàn", "fr": "dessous"},
+      {"id": "li3mian5", "hanzi": "裡面", "zhuyin": "ㄌㄧˇ ㄇㄧㄢˋ", "pinyin": "lǐmiàn", "fr": "dedans"},
+      {"id": "wai4mian5", "hanzi": "外面", "zhuyin": "ㄨㄞˋ ㄇㄧㄢˋ", "pinyin": "wàimiàn", "fr": "dehors"},
+      {"id": "pang2bian1", "hanzi": "旁邊", "zhuyin": "ㄆㄤˊ ㄅㄧㄢ", "pinyin": "pángbiān", "fr": "à côté"},
+      {"id": "gan1jing4", "hanzi": "乾淨", "zhuyin": "ㄍㄢ ㄐㄧㄥˋ", "pinyin": "gānjìng", "fr": "propre"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-maison-1", "tokens": ["我", "的", "房間", "很", "小"], "fr": "Ma chambre est très petite."},
+    {"id": "s-maison-2", "tokens": ["冰箱", "裡面", "有", "牛奶"], "fr": "Il y a du lait dans le frigo."},
+    {"id": "s-maison-3", "tokens": ["我", "家", "有", "冷氣"], "fr": "Il y a la climatisation chez moi."},
+    {"id": "s-maison-4", "tokens": ["鑰匙", "在", "桌子", "上面"], "fr": "Les clés sont sur la table."}
+  ],
+  "dialogue": {"context": "Visite d'un appartement", "lines": [
+    {"id": "d-maison-1", "who": "A", "tokens": ["你", "的", "房子", "大", "嗎", "？"], "fr": "Ton logement est grand ?"},
+    {"id": "d-maison-2", "who": "B", "tokens": ["不", "大", "。", "有", "一", "個", "客廳", "、", "一", "個", "房間", "和", "一", "個", "廚房", "。"], "fr": "Pas grand. Il y a un salon, une chambre et une cuisine."},
+    {"id": "d-maison-3", "who": "A", "tokens": ["有", "冷氣", "嗎", "？"], "fr": "Il y a la climatisation ?"},
+    {"id": "d-maison-4", "who": "B", "tokens": ["有", "，", "房間", "裡面", "有", "冷氣", "。"], "fr": "Oui, il y a la climatisation dans la chambre."},
+    {"id": "d-maison-5", "who": "A", "tokens": ["太", "好", "了", "！"], "fr": "Super !"}
+  ]}
+}

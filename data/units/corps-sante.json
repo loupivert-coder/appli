@@ -1,0 +1,58 @@
+{
+  "id": "corps-sante",
+  "title": "Corps et santé",
+  "icon": "醫",
+  "level": "A1",
+  "grammar": [
+    {"title": "Dire où l'on a mal", "text": "Partie du corps + 痛 : « avoir mal à… ». Le médecin demande : 你哪裡不舒服？ « Où avez-vous mal ? ». 有點 + adjectif exprime une gêne légère.", "examples": [["我頭痛。", "J'ai mal à la tête."],["我有點發燒。", "J'ai un peu de fièvre."]]},
+    {"title": "多 + verbe", "text": "多 devant un verbe : « faire davantage de… », typique des conseils.", "examples": [["你要多喝水，多休息。", "Bois beaucoup d'eau et repose-toi bien."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "tou2", "hanzi": "頭", "zhuyin": "ㄊㄡˊ", "pinyin": "tóu", "fr": "tête"},
+      {"id": "yan3jing1", "hanzi": "眼睛", "zhuyin": "ㄧㄢˇ ㄐㄧㄥ", "pinyin": "yǎnjīng", "fr": "yeux"},
+      {"id": "er3duo5", "hanzi": "耳朵", "zhuyin": "ㄦˇ ˙ㄉㄨㄛ", "pinyin": "ěrduo", "fr": "oreille"},
+      {"id": "bi2zi5", "hanzi": "鼻子", "zhuyin": "ㄅㄧˊ ˙ㄗ", "pinyin": "bízi", "fr": "nez"},
+      {"id": "zui3ba5", "hanzi": "嘴巴", "zhuyin": "ㄗㄨㄟˇ ˙ㄅㄚ", "pinyin": "zuǐba", "fr": "bouche"},
+      {"id": "ya2chi3", "hanzi": "牙齒", "zhuyin": "ㄧㄚˊ ㄔˇ", "pinyin": "yáchǐ", "fr": "dents"}
+    ]},
+    {"words": [
+      {"id": "shou3", "hanzi": "手", "zhuyin": "ㄕㄡˇ", "pinyin": "shǒu", "fr": "main"},
+      {"id": "jiao3", "hanzi": "腳", "zhuyin": "ㄐㄧㄠˇ", "pinyin": "jiǎo", "fr": "pied"},
+      {"id": "du4zi5", "hanzi": "肚子", "zhuyin": "ㄉㄨˋ ˙ㄗ", "pinyin": "dùzi", "fr": "ventre"},
+      {"id": "shen1ti3", "hanzi": "身體", "zhuyin": "ㄕㄣ ㄊㄧˇ", "pinyin": "shēntǐ", "fr": "corps ; santé"},
+      {"id": "tou2fa3", "hanzi": "頭髮", "zhuyin": "ㄊㄡˊ ㄈㄚˇ", "pinyin": "tóufǎ", "fr": "cheveux", "note": "À Taïwan : tóufǎ (3e ton)."},
+      {"id": "lian3", "hanzi": "臉", "zhuyin": "ㄌㄧㄢˇ", "pinyin": "liǎn", "fr": "visage"}
+    ]},
+    {"words": [
+      {"id": "tong4", "hanzi": "痛", "zhuyin": "ㄊㄨㄥˋ", "pinyin": "tòng", "fr": "avoir mal ; douleur"},
+      {"id": "sheng1bing4", "hanzi": "生病", "zhuyin": "ㄕㄥ ㄅㄧㄥˋ", "pinyin": "shēngbìng", "fr": "tomber malade"},
+      {"id": "gan3mao4", "hanzi": "感冒", "zhuyin": "ㄍㄢˇ ㄇㄠˋ", "pinyin": "gǎnmào", "fr": "rhume ; s'enrhumer"},
+      {"id": "fa1shao1", "hanzi": "發燒", "zhuyin": "ㄈㄚ ㄕㄠ", "pinyin": "fāshāo", "fr": "avoir de la fièvre"},
+      {"id": "ke2sou4", "hanzi": "咳嗽", "zhuyin": "ㄎㄜˊ ㄙㄡˋ", "pinyin": "késòu", "fr": "tousser"},
+      {"id": "bu4shu1fu5", "hanzi": "不舒服", "zhuyin": "ㄅㄨˋ ㄕㄨ ˙ㄈㄨ", "pinyin": "bù shūfu", "fr": "ne pas se sentir bien"}
+    ]},
+    {"words": [
+      {"id": "yao4-medicament", "hanzi": "藥", "zhuyin": "ㄧㄠˋ", "pinyin": "yào", "fr": "médicament"},
+      {"id": "chi1yao4", "hanzi": "吃藥", "zhuyin": "ㄔ ㄧㄠˋ", "pinyin": "chīyào", "fr": "prendre un médicament"},
+      {"id": "kan4bing4", "hanzi": "看病", "zhuyin": "ㄎㄢˋ ㄅㄧㄥˋ", "pinyin": "kànbìng", "fr": "consulter (un médecin)"},
+      {"id": "jian4bao3ka3", "hanzi": "健保卡", "zhuyin": "ㄐㄧㄢˋ ㄅㄠˇ ㄎㄚˇ", "pinyin": "jiànbǎokǎ", "fr": "carte d'assurance maladie (Taïwan)"},
+      {"id": "you3dian3", "hanzi": "有點", "zhuyin": "ㄧㄡˇ ㄉㄧㄢˇ", "pinyin": "yǒudiǎn", "fr": "un peu (gêne)"},
+      {"id": "jian4kang1", "hanzi": "健康", "zhuyin": "ㄐㄧㄢˋ ㄎㄤ", "pinyin": "jiànkāng", "fr": "en bonne santé"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-corps-sante-1", "tokens": ["我", "頭", "痛"], "fr": "J'ai mal à la tête."},
+    {"id": "s-corps-sante-2", "tokens": ["你", "哪裡", "不舒服"], "fr": "Où avez-vous mal ?"},
+    {"id": "s-corps-sante-3", "tokens": ["我", "感冒", "了"], "fr": "J'ai attrapé un rhume."},
+    {"id": "s-corps-sante-4", "tokens": ["你", "要", "多", "喝", "水"], "fr": "Il faut boire beaucoup d'eau."}
+  ],
+  "dialogue": {"context": "Chez le médecin", "lines": [
+    {"id": "d-corps-sante-1", "who": "A", "tokens": ["你", "哪裡", "不舒服", "？"], "fr": "Qu'est-ce qui ne va pas ?"},
+    {"id": "d-corps-sante-2", "who": "B", "tokens": ["我", "頭", "痛", "，", "也", "有點", "發燒", "。"], "fr": "J'ai mal à la tête, et un peu de fièvre."},
+    {"id": "d-corps-sante-3", "who": "A", "tokens": ["你", "感冒", "了", "。", "有", "咳嗽", "嗎", "？"], "fr": "Vous avez un rhume. Vous toussez ?"},
+    {"id": "d-corps-sante-4", "who": "B", "tokens": ["有", "一點", "。"], "fr": "Un peu."},
+    {"id": "d-corps-sante-5", "who": "A", "tokens": ["你", "要", "吃藥", "，", "多", "喝", "水", "，", "多", "休息", "。"], "fr": "Prenez ce médicament, buvez beaucoup d'eau et reposez-vous."},
+    {"id": "d-corps-sante-6", "who": "B", "tokens": ["好", "，", "謝謝", "醫生", "。"], "fr": "D'accord, merci docteur."}
+  ]}
+}

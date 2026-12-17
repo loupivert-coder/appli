@@ -3,26 +3,54 @@
   "title": "Salutations",
   "icon": "好",
   "level": "A1",
+  "grammar": [
+    {"title": "很 + adjectif", "text": "En chinois, un adjectif suit directement le sujet, sans verbe « être ». On ajoute presque toujours 很 « très », qui sert souvent juste de lien et se traduit à peine.", "examples": [["我很好。", "Je vais bien."],["我很忙。", "Je suis (très) occupé(e)."]]},
+    {"title": "嗎 : la question fermée", "text": "Pour poser une question à laquelle on répond par oui ou non, on garde l'ordre de la phrase et on ajoute 嗎 à la fin. 呢 après un mot signifie « et… ? ».", "examples": [["你好嗎？", "Comment vas-tu ?"],["我很好，你呢？", "Je vais bien, et toi ?"]]}
+  ],
   "lessons": [
     {"words": [
-      {"id": "ni3hao3", "hanzi": "你好", "zhuyin": "ㄋㄧˇ ㄏㄠˇ", "pinyin": "nǐ hǎo", "fr": "bonjour"},
-      {"id": "zao3an1", "hanzi": "早安", "zhuyin": "ㄗㄠˇ ㄢ", "pinyin": "zǎo ān", "fr": "bon matin"},
-      {"id": "xie4xie5", "hanzi": "謝謝", "zhuyin": "ㄒㄧㄝˋ ˙ㄒㄧㄝ", "pinyin": "xièxie", "fr": "merci"},
-      {"id": "bu2ke4qi4", "hanzi": "不客氣", "zhuyin": "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ", "pinyin": "bú kèqì", "fr": "de rien"}
+      {"id": "ni3hao3", "hanzi": "你好", "zhuyin": "ㄋㄧˇ ㄏㄠˇ", "pinyin": "nǐhǎo", "fr": "bonjour"},
+      {"id": "nin2hao3", "hanzi": "您好", "zhuyin": "ㄋㄧㄣˊ ㄏㄠˇ", "pinyin": "nínhǎo", "fr": "bonjour (poli)"},
+      {"id": "zao3an1", "hanzi": "早安", "zhuyin": "ㄗㄠˇ ㄢ", "pinyin": "zǎo'ān", "fr": "bonjour (le matin)"},
+      {"id": "wan3an1", "hanzi": "晚安", "zhuyin": "ㄨㄢˇ ㄢ", "pinyin": "wǎn'ān", "fr": "bonne nuit, bonsoir"},
+      {"id": "zai4jian4", "hanzi": "再見", "zhuyin": "ㄗㄞˋ ㄐㄧㄢˋ", "pinyin": "zàijiàn", "fr": "au revoir"}
     ]},
     {"words": [
+      {"id": "xie4xie5", "hanzi": "謝謝", "zhuyin": "ㄒㄧㄝˋ ˙ㄒㄧㄝ", "pinyin": "xièxie", "fr": "merci"},
+      {"id": "bu2ke4qi4", "hanzi": "不客氣", "zhuyin": "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ", "pinyin": "búkèqì", "fr": "de rien"},
       {"id": "dui4bu4qi3", "hanzi": "對不起", "zhuyin": "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "pinyin": "duìbùqǐ", "fr": "pardon, désolé(e)", "incertain": "Dictionnaire du ministère : ㄅㄨˋ ; à l’oral le 不 est souvent léger (duìbuqǐ)."},
-      {"id": "mei2guan1xi4", "hanzi": "沒關係", "zhuyin": "ㄇㄟˊ ㄍㄨㄢ ㄒㄧˋ", "pinyin": "méi guānxì", "fr": "ce n'est pas grave"},
-      {"id": "zai4jian4", "hanzi": "再見", "zhuyin": "ㄗㄞˋ ㄐㄧㄢˋ", "pinyin": "zàijiàn", "fr": "au revoir"}
+      {"id": "mei2guan1xi4", "hanzi": "沒關係", "zhuyin": "ㄇㄟˊ ㄍㄨㄢ ˙ㄒㄧ", "pinyin": "méiguānxi", "fr": "ce n'est pas grave"},
+      {"id": "qing3", "hanzi": "請", "zhuyin": "ㄑㄧㄥˇ", "pinyin": "qǐng", "fr": "s'il vous plaît ; inviter"},
+      {"id": "qing3wen4", "hanzi": "請問", "zhuyin": "ㄑㄧㄥˇ ㄨㄣˋ", "pinyin": "qǐngwèn", "fr": "excusez-moi (pour poser une question)"}
+    ]},
+    {"words": [
+      {"id": "wo3", "hanzi": "我", "zhuyin": "ㄨㄛˇ", "pinyin": "wǒ", "fr": "je, moi"},
+      {"id": "ni3", "hanzi": "你", "zhuyin": "ㄋㄧˇ", "pinyin": "nǐ", "fr": "tu, toi"},
+      {"id": "hao3", "hanzi": "好", "zhuyin": "ㄏㄠˇ", "pinyin": "hǎo", "fr": "bien, bon"},
+      {"id": "hen3", "hanzi": "很", "zhuyin": "ㄏㄣˇ", "pinyin": "hěn", "fr": "très"},
+      {"id": "ma5", "hanzi": "嗎", "zhuyin": "˙ㄇㄚ", "pinyin": "ma", "fr": "(particule de question)"},
+      {"id": "ne5", "hanzi": "呢", "zhuyin": "˙ㄋㄜ", "pinyin": "ne", "fr": "et… ? (particule)"}
+    ]},
+    {"words": [
+      {"id": "ye3", "hanzi": "也", "zhuyin": "ㄧㄝˇ", "pinyin": "yě", "fr": "aussi"},
+      {"id": "bu4", "hanzi": "不", "zhuyin": "ㄅㄨˋ", "pinyin": "bù", "fr": "ne… pas", "note": "Devient ㄅㄨˊ (bú) devant un 4e ton : 不是 búshì."},
+      {"id": "mang2", "hanzi": "忙", "zhuyin": "ㄇㄤˊ", "pinyin": "máng", "fr": "occupé(e)"},
+      {"id": "lei4", "hanzi": "累", "zhuyin": "ㄌㄟˋ", "pinyin": "lèi", "fr": "fatigué(e)"},
+      {"id": "hai2hao3", "hanzi": "還好", "zhuyin": "ㄏㄞˊ ㄏㄠˇ", "pinyin": "háihǎo", "fr": "ça va, pas mal"}
     ]}
   ],
-  "sentences": [],
-  "dialogue": {"context": "Dans la rue, le matin", "lines": [
-    {"id": "d-salutations-1", "who": "A", "tokens": ["早安", "！"], "fr": "Bonjour !"},
-    {"id": "d-salutations-2", "who": "B", "tokens": ["早安", "！"], "fr": "Bonjour !"},
-    {"id": "d-salutations-3", "who": "A", "tokens": ["對不起", "！"], "fr": "Pardon !"},
-    {"id": "d-salutations-4", "who": "B", "tokens": ["沒關係", "。"], "fr": "Ce n’est pas grave."},
-    {"id": "d-salutations-5", "who": "A", "tokens": ["謝謝", "！", "再見", "！"], "fr": "Merci ! Au revoir !"},
+  "sentences": [
+    {"id": "s-salutations-1", "tokens": ["我", "很", "好"], "fr": "Je vais bien."},
+    {"id": "s-salutations-2", "tokens": ["你", "好", "嗎"], "fr": "Comment vas-tu ?"},
+    {"id": "s-salutations-3", "tokens": ["我", "也", "很", "忙"], "fr": "Moi aussi, je suis très occupé(e)."},
+    {"id": "s-salutations-4", "tokens": ["我", "不", "累"], "fr": "Je ne suis pas fatigué(e)."}
+  ],
+  "dialogue": {"context": "Deux voisins se croisent le matin", "lines": [
+    {"id": "d-salutations-1", "who": "A", "tokens": ["早安", "！", "你", "好", "嗎", "？"], "fr": "Bonjour ! Comment vas-tu ?"},
+    {"id": "d-salutations-2", "who": "B", "tokens": ["我", "很", "好", "，", "謝謝", "。", "你", "呢", "？"], "fr": "Je vais bien, merci. Et toi ?"},
+    {"id": "d-salutations-3", "who": "A", "tokens": ["還好", "。", "我", "很", "忙", "。"], "fr": "Ça va. Je suis très occupé(e)."},
+    {"id": "d-salutations-4", "who": "B", "tokens": ["你", "累", "嗎", "？"], "fr": "Tu es fatigué(e) ?"},
+    {"id": "d-salutations-5", "who": "A", "tokens": ["不", "累", "。", "再見", "！"], "fr": "Pas fatigué(e). Au revoir !"},
     {"id": "d-salutations-6", "who": "B", "tokens": ["再見", "！"], "fr": "Au revoir !"}
   ]}
 }

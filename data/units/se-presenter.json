@@ -4,31 +4,54 @@
   "icon": "我",
   "level": "A1",
   "grammar": [
-    {"title": "是 shì : « être » entre deux noms", "text": "是 relie deux noms ou pronoms : A 是 B. Il ne se conjugue pas : 我是, 你是, 他是 restent identiques.", "examples": [["我是法國人。", "Je suis français(e)."]]},
-    {"title": "叫 jiào : s’appeler", "text": "Pour dire son prénom, on utilise 叫 : 我叫 + prénom.", "examples": [["我叫 Marie。", "Je m’appelle Marie."]]}
+    {"title": "是 : « être » entre deux noms", "text": "是 relie deux noms ou pronoms : A 是 B. Il ne se conjugue pas : 我是, 你是, 他是 restent identiques. À la forme négative : 不是.", "examples": [["我是學生。", "Je suis étudiant(e)."],["他不是老師。", "Il n'est pas professeur."]]},
+    {"title": "叫 et 姓 : dire son nom", "text": "叫 introduit le nom complet ou le prénom ; 姓 introduit seulement le nom de famille. Pour demander poliment le nom de famille de quelqu'un : 您貴姓？", "examples": [["我姓林，叫林小文。", "Mon nom de famille est Lin, je m'appelle Lin Xiaowen."],["你叫什麼名字？", "Comment t'appelles-tu ?"]]}
   ],
   "lessons": [
     {"words": [
-      {"id": "wo3", "hanzi": "我", "zhuyin": "ㄨㄛˇ", "pinyin": "wǒ", "fr": "je, moi"},
-      {"id": "ni3", "hanzi": "你", "zhuyin": "ㄋㄧˇ", "pinyin": "nǐ", "fr": "tu, toi"},
       {"id": "ta1", "hanzi": "他", "zhuyin": "ㄊㄚ", "pinyin": "tā", "fr": "il, lui"},
-      {"id": "shi4", "hanzi": "是", "zhuyin": "ㄕˋ", "pinyin": "shì", "fr": "être"}
+      {"id": "ta1-elle", "hanzi": "她", "zhuyin": "ㄊㄚ", "pinyin": "tā", "fr": "elle"},
+      {"id": "shi4", "hanzi": "是", "zhuyin": "ㄕˋ", "pinyin": "shì", "fr": "être"},
+      {"id": "jiao4", "hanzi": "叫", "zhuyin": "ㄐㄧㄠˋ", "pinyin": "jiào", "fr": "s'appeler"},
+      {"id": "ming2zi5", "hanzi": "名字", "zhuyin": "ㄇㄧㄥˊ ˙ㄗ", "pinyin": "míngzi", "fr": "nom, prénom"},
+      {"id": "shen2me5", "hanzi": "什麼", "zhuyin": "ㄕㄣˊ ˙ㄇㄜ", "pinyin": "shénme", "fr": "quoi ? quel ?"}
     ]},
     {"words": [
-      {"id": "jiao4", "hanzi": "叫", "zhuyin": "ㄐㄧㄠˋ", "pinyin": "jiào", "fr": "s'appeler"},
-      {"id": "fa4guo2ren2", "hanzi": "法國人", "zhuyin": "ㄈㄚˋ ㄍㄨㄛˊ ㄖㄣˊ", "pinyin": "Fàguó rén", "fr": "Français(e)"},
-      {"id": "tai2wan1ren2", "hanzi": "臺灣人", "zhuyin": "ㄊㄞˊ ㄨㄢ ㄖㄣˊ", "pinyin": "Táiwān rén", "fr": "Taïwanais(e)"},
-      {"id": "lao3shi1", "hanzi": "老師", "zhuyin": "ㄌㄠˇ ㄕ", "pinyin": "lǎoshī", "fr": "professeur"}
+      {"id": "lao3shi1", "hanzi": "老師", "zhuyin": "ㄌㄠˇ ㄕ", "pinyin": "lǎoshī", "fr": "professeur"},
+      {"id": "xue2sheng1", "hanzi": "學生", "zhuyin": "ㄒㄩㄝˊ ㄕㄥ", "pinyin": "xuéshēng", "fr": "étudiant(e), élève"},
+      {"id": "xian1sheng1", "hanzi": "先生", "zhuyin": "ㄒㄧㄢ ㄕㄥ", "pinyin": "xiānshēng", "fr": "monsieur"},
+      {"id": "xiao3jie3", "hanzi": "小姐", "zhuyin": "ㄒㄧㄠˇ ㄐㄧㄝˇ", "pinyin": "xiǎojiě", "fr": "mademoiselle, madame"},
+      {"id": "tong2xue2", "hanzi": "同學", "zhuyin": "ㄊㄨㄥˊ ㄒㄩㄝˊ", "pinyin": "tóngxué", "fr": "camarade de classe"},
+      {"id": "peng2you3", "hanzi": "朋友", "zhuyin": "ㄆㄥˊ ㄧㄡˇ", "pinyin": "péngyǒu", "fr": "ami(e)"}
+    ]},
+    {"words": [
+      {"id": "wo3men5", "hanzi": "我們", "zhuyin": "ㄨㄛˇ ˙ㄇㄣ", "pinyin": "wǒmen", "fr": "nous"},
+      {"id": "ni3men5", "hanzi": "你們", "zhuyin": "ㄋㄧˇ ˙ㄇㄣ", "pinyin": "nǐmen", "fr": "vous (pluriel)"},
+      {"id": "ta1men5", "hanzi": "他們", "zhuyin": "ㄊㄚ ˙ㄇㄣ", "pinyin": "tāmen", "fr": "ils, eux"},
+      {"id": "nin2", "hanzi": "您", "zhuyin": "ㄋㄧㄣˊ", "pinyin": "nín", "fr": "vous (poli)"},
+      {"id": "shei2", "hanzi": "誰", "zhuyin": "ㄕㄟˊ", "pinyin": "shéi", "fr": "qui ?", "note": "On entend aussi ㄕㄨㄟˊ (shuí)."},
+      {"id": "ren4shi5", "hanzi": "認識", "zhuyin": "ㄖㄣˋ ˙ㄕ", "pinyin": "rènshi", "fr": "connaître (quelqu'un)"}
+    ]},
+    {"words": [
+      {"id": "xing4", "hanzi": "姓", "zhuyin": "ㄒㄧㄥˋ", "pinyin": "xìng", "fr": "avoir pour nom de famille"},
+      {"id": "gui4xing4", "hanzi": "貴姓", "zhuyin": "ㄍㄨㄟˋ ㄒㄧㄥˋ", "pinyin": "guìxìng", "fr": "votre nom de famille ? (poli)"},
+      {"id": "gao1xing4", "hanzi": "高興", "zhuyin": "ㄍㄠ ㄒㄧㄥˋ", "pinyin": "gāoxìng", "fr": "content(e), ravi(e)"},
+      {"id": "zhe4", "hanzi": "這", "zhuyin": "ㄓㄜˋ", "pinyin": "zhè", "fr": "ce, ceci", "note": "À l’oral, souvent ㄓㄟˋ (zhèi)."},
+      {"id": "na4", "hanzi": "那", "zhuyin": "ㄋㄚˋ", "pinyin": "nà", "fr": "cela, ce…-là", "note": "À l’oral, souvent ㄋㄟˋ (nèi)."},
+      {"id": "huan1ying2", "hanzi": "歡迎", "zhuyin": "ㄏㄨㄢ ㄧㄥˊ", "pinyin": "huānyíng", "fr": "bienvenue"}
     ]}
   ],
   "sentences": [
-    {"id": "s-se-presenter-1", "tokens": ["我", "是", "法國人"], "fr": "Je suis français(e)."},
-    {"id": "s-se-presenter-2", "tokens": ["他", "是", "臺灣人"], "fr": "Il est taïwanais."}
+    {"id": "s-se-presenter-1", "tokens": ["他", "是", "老師"], "fr": "Il est professeur."},
+    {"id": "s-se-presenter-2", "tokens": ["我們", "是", "同學"], "fr": "Nous sommes camarades de classe."},
+    {"id": "s-se-presenter-3", "tokens": ["你", "叫", "什麼", "名字"], "fr": "Comment t'appelles-tu ?"},
+    {"id": "s-se-presenter-4", "tokens": ["很", "高興", "認識", "你"], "fr": "Ravi(e) de te connaître."}
   ],
-  "dialogue": {"context": "Premier cours de chinois", "lines": [
-    {"id": "d-se-presenter-1", "who": "A", "tokens": ["你好", "！", "我", "是", "老師", "。"], "fr": "Bonjour ! Je suis le professeur."},
-    {"id": "d-se-presenter-2", "who": "B", "tokens": ["你好", "！", "我", "是", "法國人", "。"], "fr": "Bonjour ! Je suis français(e)."},
-    {"id": "d-se-presenter-3", "who": "A", "tokens": ["他", "是", "臺灣人", "。"], "fr": "Lui, il est taïwanais."},
-    {"id": "d-se-presenter-4", "who": "B", "tokens": ["你好", "！"], "fr": "Bonjour !"}
+  "dialogue": {"context": "Premier jour au cours de chinois", "lines": [
+    {"id": "d-se-presenter-1", "who": "A", "tokens": ["你好", "！", "你", "是", "學生", "嗎", "？"], "fr": "Bonjour ! Tu es étudiant(e) ?"},
+    {"id": "d-se-presenter-2", "who": "B", "tokens": ["是", "，", "我", "是", "學生", "。", "請問", "，", "您", "是", "老師", "嗎", "？"], "fr": "Oui, je suis étudiant(e). Excusez-moi, vous êtes le professeur ?"},
+    {"id": "d-se-presenter-3", "who": "A", "tokens": ["是", "，", "我", "是", "老師", "。"], "fr": "Oui, je suis le professeur."},
+    {"id": "d-se-presenter-4", "who": "B", "tokens": ["老師", "好", "！", "很", "高興", "認識", "您", "。"], "fr": "Bonjour professeur ! Ravi(e) de vous connaître."},
+    {"id": "d-se-presenter-5", "who": "A", "tokens": ["歡迎", "！"], "fr": "Bienvenue !"}
   ]}
 }

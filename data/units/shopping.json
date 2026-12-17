@@ -1,0 +1,57 @@
+{
+  "id": "shopping",
+  "title": "Faire du shopping",
+  "icon": "買",
+  "level": "A2",
+  "grammar": [
+    {"title": "Les réductions : 打折", "text": "À Taïwan, une réduction s'exprime par ce qu'on paie : 打八折 = on paie 80 % du prix, donc 20 % de remise. 打五折 = moitié prix.", "examples": [["這件衣服打八折。", "Ce vêtement est à -20 %."]]},
+    {"title": "還 : encore, en plus", "text": "還 + verbe : « encore, en plus ». Le vendeur demande souvent : 還需要別的嗎？", "examples": [["你還需要別的嗎？", "Vous avez besoin d'autre chose ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "bai3huo4gong1si1", "hanzi": "百貨公司", "zhuyin": "ㄅㄞˇ ㄏㄨㄛˋ ㄍㄨㄥ ㄙ", "pinyin": "bǎihuò gōngsī", "fr": "grand magasin"},
+      {"id": "guang4jie1", "hanzi": "逛街", "zhuyin": "ㄍㄨㄤˋ ㄐㄧㄝ", "pinyin": "guàngjiē", "fr": "faire les boutiques"},
+      {"id": "da3zhe2", "hanzi": "打折", "zhuyin": "ㄉㄚˇ ㄓㄜˊ", "pinyin": "dǎzhé", "fr": "faire une réduction"},
+      {"id": "te4jia4", "hanzi": "特價", "zhuyin": "ㄊㄜˋ ㄐㄧㄚˋ", "pinyin": "tèjià", "fr": "prix promotionnel"},
+      {"id": "shi4-essayer", "hanzi": "試", "zhuyin": "ㄕˋ", "pinyin": "shì", "fr": "essayer"},
+      {"id": "wang3gou4", "hanzi": "網購", "zhuyin": "ㄨㄤˇ ㄍㄡˋ", "pinyin": "wǎnggòu", "fr": "achats en ligne"}
+    ]},
+    {"words": [
+      {"id": "shua1ka3", "hanzi": "刷卡", "zhuyin": "ㄕㄨㄚ ㄎㄚˇ", "pinyin": "shuākǎ", "fr": "payer par carte"},
+      {"id": "fu4qian2", "hanzi": "付錢", "zhuyin": "ㄈㄨˋ ㄑㄧㄢˊ", "pinyin": "fùqián", "fr": "payer"},
+      {"id": "xian4jin1", "hanzi": "現金", "zhuyin": "ㄒㄧㄢˋ ㄐㄧㄣ", "pinyin": "xiànjīn", "fr": "espèces, liquide"},
+      {"id": "xin4yong4ka3", "hanzi": "信用卡", "zhuyin": "ㄒㄧㄣˋ ㄩㄥˋ ㄎㄚˇ", "pinyin": "xìnyòngkǎ", "fr": "carte de crédit"},
+      {"id": "fa1piao4", "hanzi": "發票", "zhuyin": "ㄈㄚ ㄆㄧㄠˋ", "pinyin": "fāpiào", "fr": "facture, reçu (loterie des reçus à Taïwan)"},
+      {"id": "dai4zi5", "hanzi": "袋子", "zhuyin": "ㄉㄞˋ ˙ㄗ", "pinyin": "dàizi", "fr": "sac"}
+    ]},
+    {"words": [
+      {"id": "xu1yao4", "hanzi": "需要", "zhuyin": "ㄒㄩ ㄧㄠˋ", "pinyin": "xūyào", "fr": "avoir besoin de"},
+      {"id": "xuan3", "hanzi": "選", "zhuyin": "ㄒㄩㄢˇ", "pinyin": "xuǎn", "fr": "choisir"},
+      {"id": "song4", "hanzi": "送", "zhuyin": "ㄙㄨㄥˋ", "pinyin": "sòng", "fr": "offrir ; livrer"},
+      {"id": "li3wu4", "hanzi": "禮物", "zhuyin": "ㄌㄧˇ ㄨˋ", "pinyin": "lǐwù", "fr": "cadeau"},
+      {"id": "bao1", "hanzi": "包", "zhuyin": "ㄅㄠ", "pinyin": "bāo", "fr": "emballer"},
+      {"id": "tui4huo4", "hanzi": "退貨", "zhuyin": "ㄊㄨㄟˋ ㄏㄨㄛˋ", "pinyin": "tuìhuò", "fr": "rendre un article"}
+    ]},
+    {"words": [
+      {"id": "gou4", "hanzi": "夠", "zhuyin": "ㄍㄡˋ", "pinyin": "gòu", "fr": "suffisant ; assez"},
+      {"id": "hai2", "hanzi": "還", "zhuyin": "ㄏㄞˊ", "pinyin": "hái", "fr": "encore, en plus"},
+      {"id": "bie2de5", "hanzi": "別的", "zhuyin": "ㄅㄧㄝˊ ˙ㄉㄜ", "pinyin": "biéde", "fr": "autre chose"},
+      {"id": "he2shi4", "hanzi": "合適", "zhuyin": "ㄏㄜˊ ㄕˋ", "pinyin": "héshì", "fr": "qui convient"},
+      {"id": "yi4xie1", "hanzi": "一些", "zhuyin": "ㄧˋ ㄒㄧㄝ", "pinyin": "yìxiē", "fr": "quelques, un peu de"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-shopping-1", "tokens": ["這", "件", "衣服", "打折"], "fr": "Ce vêtement est en promotion."},
+    {"id": "s-shopping-2", "tokens": ["可以", "刷卡", "嗎"], "fr": "Je peux payer par carte ?"},
+    {"id": "s-shopping-3", "tokens": ["我", "要", "送", "媽媽", "一", "個", "禮物"], "fr": "Je veux offrir un cadeau à maman."},
+    {"id": "s-shopping-4", "tokens": ["你", "還", "需要", "別的", "嗎"], "fr": "Vous avez besoin d'autre chose ?"}
+  ],
+  "dialogue": {"context": "Les soldes au grand magasin", "lines": [
+    {"id": "d-shopping-1", "who": "A", "tokens": ["歡迎光臨", "！", "今天", "外套", "都", "打折", "。"], "fr": "Bienvenue ! Aujourd'hui, toutes les vestes sont en promotion."},
+    {"id": "d-shopping-2", "who": "B", "tokens": ["真", "的", "嗎", "？", "這", "件", "多少錢", "？"], "fr": "C'est vrai ? Combien coûte celle-ci ?"},
+    {"id": "d-shopping-3", "who": "A", "tokens": ["這", "件", "特價", "九", "百", "九", "十", "九", "塊", "。"], "fr": "Celle-ci est à 999 dollars en promotion."},
+    {"id": "d-shopping-4", "who": "B", "tokens": ["好", "，", "我", "要", "這", "件", "。", "可以", "刷卡", "嗎", "？"], "fr": "D'accord, je la prends. Je peux payer par carte ?"},
+    {"id": "d-shopping-5", "who": "A", "tokens": ["可以", "。", "需要", "袋子", "嗎", "？"], "fr": "Oui. Vous voulez un sac ?"},
+    {"id": "d-shopping-6", "who": "B", "tokens": ["不", "用", "，", "謝謝", "。"], "fr": "Pas besoin, merci."}
+  ]}
+}

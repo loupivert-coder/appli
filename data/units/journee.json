@@ -1,0 +1,58 @@
+{
+  "id": "journee",
+  "title": "Raconter sa journée",
+  "icon": "了",
+  "level": "A2",
+  "grammar": [
+    {"title": "先…然後…最後", "text": "Pour enchaîner des actions : 先 « d'abord », 然後 « ensuite », 最後 « enfin ».", "examples": [["我先刷牙，然後洗臉。", "Je me brosse d'abord les dents, puis je me lave le visage."]]},
+    {"title": "才 et 就", "text": "才 souligne que c'est tard ou difficile (« seulement à… »), 就 que c'est tôt ou facile (« dès… »).", "examples": [["他十二點才睡覺。", "Il ne se couche qu'à minuit."],["我六點就起床了。", "Je me suis levé(e) dès six heures."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "shua1ya2", "hanzi": "刷牙", "zhuyin": "ㄕㄨㄚ ㄧㄚˊ", "pinyin": "shuāyá", "fr": "se brosser les dents"},
+      {"id": "xi3zao3", "hanzi": "洗澡", "zhuyin": "ㄒㄧˇ ㄗㄠˇ", "pinyin": "xǐzǎo", "fr": "se doucher, prendre un bain"},
+      {"id": "xi3lian3", "hanzi": "洗臉", "zhuyin": "ㄒㄧˇ ㄌㄧㄢˇ", "pinyin": "xǐliǎn", "fr": "se laver le visage"},
+      {"id": "chu1men2", "hanzi": "出門", "zhuyin": "ㄔㄨ ㄇㄣˊ", "pinyin": "chūmén", "fr": "sortir (de chez soi)"},
+      {"id": "hui2jia1", "hanzi": "回家", "zhuyin": "ㄏㄨㄟˊ ㄐㄧㄚ", "pinyin": "huíjiā", "fr": "rentrer à la maison"},
+      {"id": "zhun3bei4", "hanzi": "準備", "zhuyin": "ㄓㄨㄣˇ ㄅㄟˋ", "pinyin": "zhǔnbèi", "fr": "préparer"}
+    ]},
+    {"words": [
+      {"id": "xian1", "hanzi": "先", "zhuyin": "ㄒㄧㄢ", "pinyin": "xiān", "fr": "d'abord"},
+      {"id": "ran2hou4", "hanzi": "然後", "zhuyin": "ㄖㄢˊ ㄏㄡˋ", "pinyin": "ránhòu", "fr": "ensuite"},
+      {"id": "zui4hou4", "hanzi": "最後", "zhuyin": "ㄗㄨㄟˋ ㄏㄡˋ", "pinyin": "zuìhòu", "fr": "enfin, finalement"},
+      {"id": "yi3qian2", "hanzi": "以前", "zhuyin": "ㄧˇ ㄑㄧㄢˊ", "pinyin": "yǐqián", "fr": "avant"},
+      {"id": "yi3hou4", "hanzi": "以後", "zhuyin": "ㄧˇ ㄏㄡˋ", "pinyin": "yǐhòu", "fr": "après"},
+      {"id": "gang1cai2", "hanzi": "剛才", "zhuyin": "ㄍㄤ ㄘㄞˊ", "pinyin": "gāngcái", "fr": "tout à l'heure"}
+    ]},
+    {"words": [
+      {"id": "hai2mei2", "hanzi": "還沒", "zhuyin": "ㄏㄞˊ ㄇㄟˊ", "pinyin": "háiméi", "fr": "pas encore"},
+      {"id": "cai2", "hanzi": "才", "zhuyin": "ㄘㄞˊ", "pinyin": "cái", "fr": "seulement (si tard) ; ne… que"},
+      {"id": "jiu4", "hanzi": "就", "zhuyin": "ㄐㄧㄡˋ", "pinyin": "jiù", "fr": "dès, tout de suite"},
+      {"id": "wang4ji4", "hanzi": "忘記", "zhuyin": "ㄨㄤˋ ㄐㄧˋ", "pinyin": "wàngjì", "fr": "oublier"},
+      {"id": "ji4de5", "hanzi": "記得", "zhuyin": "ㄐㄧˋ ˙ㄉㄜ", "pinyin": "jìde", "fr": "se souvenir de"},
+      {"id": "xi2guan4", "hanzi": "習慣", "zhuyin": "ㄒㄧˊ ㄍㄨㄢˋ", "pinyin": "xíguàn", "fr": "habitude ; s'habituer"}
+    ]},
+    {"words": [
+      {"id": "da3sao3", "hanzi": "打掃", "zhuyin": "ㄉㄚˇ ㄙㄠˇ", "pinyin": "dǎsǎo", "fr": "faire le ménage"},
+      {"id": "xi3yi1fu5", "hanzi": "洗衣服", "zhuyin": "ㄒㄧˇ ㄧ ˙ㄈㄨ", "pinyin": "xǐ yīfu", "fr": "faire la lessive"},
+      {"id": "zhu3fan4", "hanzi": "煮飯", "zhuyin": "ㄓㄨˇ ㄈㄢˋ", "pinyin": "zhǔfàn", "fr": "faire à manger"},
+      {"id": "san4bu4", "hanzi": "散步", "zhuyin": "ㄙㄢˋ ㄅㄨˋ", "pinyin": "sànbù", "fr": "se promener"},
+      {"id": "xiao1ye4", "hanzi": "宵夜", "zhuyin": "ㄒㄧㄠ ㄧㄝˋ", "pinyin": "xiāoyè", "fr": "en-cas de fin de soirée"},
+      {"id": "yi4zheng3tian1", "hanzi": "一整天", "zhuyin": "ㄧˋ ㄓㄥˇ ㄊㄧㄢ", "pinyin": "yìzhěngtiān", "fr": "toute la journée"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-journee-1", "tokens": ["我", "先", "刷牙", "，", "然後", "洗臉"], "fr": "Je me brosse d'abord les dents, puis je me lave le visage."},
+    {"id": "s-journee-2", "tokens": ["我", "還沒", "吃", "早餐"], "fr": "Je n'ai pas encore pris de petit-déjeuner."},
+    {"id": "s-journee-3", "tokens": ["他", "十", "二", "點", "才", "睡覺"], "fr": "Il ne se couche qu'à minuit."},
+    {"id": "s-journee-4", "tokens": ["下班", "以後", "我", "去", "散步"], "fr": "Après le travail, je vais me promener."}
+  ],
+  "dialogue": {"context": "Une journée chargée", "lines": [
+    {"id": "d-journee-1", "who": "A", "tokens": ["你", "今天", "做", "了", "什麼", "？"], "fr": "Qu'est-ce que tu as fait aujourd'hui ?"},
+    {"id": "d-journee-2", "who": "B", "tokens": ["我", "早上", "先", "去", "上課", "，", "然後", "去", "打工", "。"], "fr": "Le matin, je suis d'abord allé(e) en cours, puis à mon petit boulot."},
+    {"id": "d-journee-3", "who": "A", "tokens": ["晚上", "呢", "？"], "fr": "Et le soir ?"},
+    {"id": "d-journee-4", "who": "B", "tokens": ["晚上", "我", "回家", "煮飯", "，", "然後", "打掃", "。"], "fr": "Le soir, je suis rentré(e) cuisiner, puis j'ai fait le ménage."},
+    {"id": "d-journee-5", "who": "A", "tokens": ["你", "一整天", "都", "很", "忙", "！"], "fr": "Tu as été occupé(e) toute la journée !"},
+    {"id": "d-journee-6", "who": "B", "tokens": ["對", "！", "我", "想", "吃", "宵夜", "。"], "fr": "Oui ! J'ai envie d'un petit en-cas."}
+  ]}
+}

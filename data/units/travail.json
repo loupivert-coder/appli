@@ -1,0 +1,58 @@
+{
+  "id": "travail",
+  "title": "Le travail",
+  "icon": "工",
+  "level": "A1",
+  "grammar": [
+    {"title": "在 + lieu + 工作", "text": "Pour dire où l'on travaille : 在 + lieu + 工作. Pour la profession : 是 ou 當 + métier (當 insiste sur le rôle qu'on occupe).", "examples": [["我在公司工作。", "Je travaille dans une entreprise."],["她當護理師。", "Elle est infirmière."]]},
+    {"title": "辛苦了", "text": "辛苦了 « tu as dû te donner du mal » sert à remercier ou saluer quelqu'un après un effort, très utilisé au travail à Taïwan.", "examples": [["你辛苦了！", "Merci pour ton travail !"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "gong1zuo4", "hanzi": "工作", "zhuyin": "ㄍㄨㄥ ㄗㄨㄛˋ", "pinyin": "gōngzuò", "fr": "travail ; travailler"},
+      {"id": "zuo4-faire", "hanzi": "做", "zhuyin": "ㄗㄨㄛˋ", "pinyin": "zuò", "fr": "faire"},
+      {"id": "gong1si1", "hanzi": "公司", "zhuyin": "ㄍㄨㄥ ㄙ", "pinyin": "gōngsī", "fr": "entreprise"},
+      {"id": "tong2shi4", "hanzi": "同事", "zhuyin": "ㄊㄨㄥˊ ㄕˋ", "pinyin": "tóngshì", "fr": "collègue"},
+      {"id": "ban4gong1shi4", "hanzi": "辦公室", "zhuyin": "ㄅㄢˋ ㄍㄨㄥ ㄕˋ", "pinyin": "bàngōngshì", "fr": "bureau (le lieu)"},
+      {"id": "kai1hui4", "hanzi": "開會", "zhuyin": "ㄎㄞ ㄏㄨㄟˋ", "pinyin": "kāihuì", "fr": "être en réunion"}
+    ]},
+    {"words": [
+      {"id": "yi1sheng1", "hanzi": "醫生", "zhuyin": "ㄧ ㄕㄥ", "pinyin": "yīshēng", "fr": "médecin"},
+      {"id": "hu4li3shi1", "hanzi": "護理師", "zhuyin": "ㄏㄨˋ ㄌㄧˇ ㄕ", "pinyin": "hùlǐshī", "fr": "infirmier, infirmière"},
+      {"id": "gong1cheng2shi1", "hanzi": "工程師", "zhuyin": "ㄍㄨㄥ ㄔㄥˊ ㄕ", "pinyin": "gōngchéngshī", "fr": "ingénieur(e)"},
+      {"id": "dian4yuan2", "hanzi": "店員", "zhuyin": "ㄉㄧㄢˋ ㄩㄢˊ", "pinyin": "diànyuán", "fr": "vendeur, vendeuse"},
+      {"id": "si1ji1", "hanzi": "司機", "zhuyin": "ㄙ ㄐㄧ", "pinyin": "sījī", "fr": "chauffeur"},
+      {"id": "jing1li3", "hanzi": "經理", "zhuyin": "ㄐㄧㄥ ㄌㄧˇ", "pinyin": "jīnglǐ", "fr": "directeur, directrice"}
+    ]},
+    {"words": [
+      {"id": "dang1", "hanzi": "當", "zhuyin": "ㄉㄤ", "pinyin": "dāng", "fr": "être, travailler comme"},
+      {"id": "zhuan4qian2", "hanzi": "賺錢", "zhuyin": "ㄓㄨㄢˋ ㄑㄧㄢˊ", "pinyin": "zhuànqián", "fr": "gagner de l'argent"},
+      {"id": "xin1shui3", "hanzi": "薪水", "zhuyin": "ㄒㄧㄣ ㄕㄨㄟˇ", "pinyin": "xīnshuǐ", "fr": "salaire"},
+      {"id": "jia1ban1", "hanzi": "加班", "zhuyin": "ㄐㄧㄚ ㄅㄢ", "pinyin": "jiābān", "fr": "faire des heures supplémentaires"},
+      {"id": "xiu1xi2", "hanzi": "休息", "zhuyin": "ㄒㄧㄡ ㄒㄧˊ", "pinyin": "xiūxí", "fr": "se reposer", "note": "À Taïwan : xiūxí (2e ton)."},
+      {"id": "qing3jia4", "hanzi": "請假", "zhuyin": "ㄑㄧㄥˇ ㄐㄧㄚˋ", "pinyin": "qǐngjià", "fr": "prendre un congé"}
+    ]},
+    {"words": [
+      {"id": "zhao3", "hanzi": "找", "zhuyin": "ㄓㄠˇ", "pinyin": "zhǎo", "fr": "chercher"},
+      {"id": "da3gong1", "hanzi": "打工", "zhuyin": "ㄉㄚˇ ㄍㄨㄥ", "pinyin": "dǎgōng", "fr": "petit boulot (étudiant)"},
+      {"id": "mian4shi4", "hanzi": "面試", "zhuyin": "ㄇㄧㄢˋ ㄕˋ", "pinyin": "miànshì", "fr": "entretien d'embauche"},
+      {"id": "dian4zi3you2jian4", "hanzi": "電子郵件", "zhuyin": "ㄉㄧㄢˋ ㄗˇ ㄧㄡˊ ㄐㄧㄢˋ", "pinyin": "diànzǐ yóujiàn", "fr": "e-mail"},
+      {"id": "fa1", "hanzi": "發", "zhuyin": "ㄈㄚ", "pinyin": "fā", "fr": "envoyer (un message)"},
+      {"id": "xin1ku3", "hanzi": "辛苦", "zhuyin": "ㄒㄧㄣ ㄎㄨˇ", "pinyin": "xīnkǔ", "fr": "pénible, dur"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-travail-1", "tokens": ["我", "在", "公司", "工作"], "fr": "Je travaille dans une entreprise."},
+    {"id": "s-travail-2", "tokens": ["他", "當", "醫生"], "fr": "Il est médecin."},
+    {"id": "s-travail-3", "tokens": ["今天", "我", "要", "加班"], "fr": "Aujourd'hui, je dois faire des heures supplémentaires."},
+    {"id": "s-travail-4", "tokens": ["你", "辛苦", "了"], "fr": "Merci pour ton travail !"}
+  ],
+  "dialogue": {"context": "Parler de son métier", "lines": [
+    {"id": "d-travail-1", "who": "A", "tokens": ["你", "做", "什麼", "工作", "？"], "fr": "Quel est ton métier ?"},
+    {"id": "d-travail-2", "who": "B", "tokens": ["我", "是", "工程師", "。", "你", "呢", "？"], "fr": "Je suis ingénieur(e). Et toi ?"},
+    {"id": "d-travail-3", "who": "A", "tokens": ["我", "當", "護理師", "，", "在", "醫院", "工作", "。"], "fr": "Je suis infirmier(e), je travaille à l'hôpital."},
+    {"id": "d-travail-4", "who": "B", "tokens": ["你", "每天", "都", "很", "忙", "嗎", "？"], "fr": "Tu es très occupé(e) tous les jours ?"},
+    {"id": "d-travail-5", "who": "A", "tokens": ["很", "忙", "！", "常常", "加班", "。"], "fr": "Très ! Je fais souvent des heures supplémentaires."},
+    {"id": "d-travail-6", "who": "B", "tokens": ["辛苦", "了", "！"], "fr": "Bon courage !"}
+  ]}
+}

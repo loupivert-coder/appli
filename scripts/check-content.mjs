@@ -8,7 +8,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { zhuyinToPinyin, normPinyin, hanCount } from '../js/zhuyin.js';
+import zlib from 'node:zlib';
+import { zhuyinToPinyin, normPinyin, hanCount, parseSyllable, toneless } from '../js/zhuyin.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const errors = [], warnings = [], doubts = [];
@@ -18,6 +19,51 @@ const warn = (where, m) => warnings.push(`${where} : ${m}`);
 const index = JSON.parse(fs.readFileSync(path.join(root, 'data', 'index.json'), 'utf8'));
 const files = fs.readdirSync(path.join(root, 'data', 'units')).filter(f => f.endsWith('.json'));
 for (const f of files) if (!index.units.includes(f.replace(/\.json$/, ''))) warn(f, "fichier absent de data/index.json (ignoré par l'appli)");
+
+// Dictionnaire du ministère de l'Éducation de Taïwan (référence de prononciation)
+const moePath = path.join(root, 'tools', 'moe', 'bopomofo.json.gz');
+const MOE = fs.existsSync(moePath) ? JSON.parse(zlib.gunzipSync(fs.readFileSync(moePath)).toString('utf8')) : null;
+const moeGaps = [];
+const base = s => { try { return toneless(parseSyllable(s)); } catch (e) { return s; } };
+const tone = s => { try { return parseSyllable(s).tone; } catch (e) { return 0; } };
+const SANDHI = new Set(['一', '不']);   // tons modifiés à l'oral, notés dans nos données
+/** Compare nos syllabes à une lecture du dictionnaire. */
+function sameReading(chars, ours, ref) {
+  if (ours.length !== ref.length) return false;
+  return ours.every((s, i) => s === ref[i] || (SANDHI.has(chars[i]) && base(s) === base(ref[i])));
+}
+/** Vrai si chars[i..] se découpe en mots du dictionnaire (2 caractères ou plus, ou caractères seuls) dont les lectures correspondent. */
+function segment(chars, ours, i) {
+  if (i === chars.length) return true;
+  for (let j = chars.length; j > i; j--) {
+    const refs = MOE[chars.slice(i, j).join('')];
+    if (refs && refs.some(r => sameReading(chars.slice(i, j), ours.slice(i, j), r.split(/\s+/))) && segment(chars, ours, j)) return true;
+  }
+  return false;
+}
+function checkMoe(w, at) {
+  if (!MOE) return;
+  const chars = [...w.hanzi].filter(c => /\p{Script=Han}/u.test(c));
+  const ours = w.zhuyin.trim().split(/\s+/);
+  const refs = MOE[chars.join('')];
+  let problem = null;
+  if (refs) {
+    if (!refs.some(r => sameReading(chars, ours, r.split(/\s+/)))) problem = `dictionnaire : ${refs.join(' / ')}`;
+  } else if (!segment(chars, ours, 0)) {
+    // expression absente du dictionnaire et non découpable en mots connus : caractère par caractère
+    const bad = chars.map((c, i) => {
+      const r = (MOE[c] || []).filter(x => !x.includes(' '));
+      if (!r.length) return null;
+      const ok = r.some(x => x === ours[i] || base(x) === base(ours[i]) && (tone(ours[i]) === 5 || SANDHI.has(c)));
+      return ok ? null : `${c} = ${r.join(' / ')}`;
+    }).filter(Boolean);
+    if (bad.length) problem = `caractère(s) : ${bad.join(' ; ')}`;
+  }
+  if (problem) {
+    if (w.incertain) moeGaps.push(`${w.hanzi} ${w.zhuyin} (${problem}) — justifié : ${w.incertain}`);
+    else err(at, `zhuyin « ${w.zhuyin} » différent du dictionnaire du ministère (${problem})`);
+  }
+}
 
 const ids = new Map();          // id -> où
 const known = new Map();        // hanzi -> [mots] déjà introduits
@@ -38,6 +84,7 @@ function checkWord(w, where) {
       if (normPinyin(syl.join('')) !== normPinyin(w.pinyin)) err(at, `le pinyin « ${w.pinyin} » ne correspond pas au zhuyin (attendu : ${syl.join(' ')})`);
     } catch (e) { err(at, e.message); }
   }
+  if (w.zhuyin) checkMoe(w, at);
   if (w.incertain) doubts.push(`${w.hanzi} ${w.zhuyin} ${w.pinyin} — ${w.incertain}`);
   if (!known.has(w.hanzi)) known.set(w.hanzi, []);
   known.get(w.hanzi).push(w);
@@ -104,6 +151,8 @@ if (fs.existsSync(strokesFile)) {
 } else warn('écriture', 'data/strokes/index.json absent : lancer « npm run assets »');
 
 console.log(`${index.units.length} unités, ${nWords} mots, ${nSent} phrases.`);
+if (!MOE) console.log('(index du dictionnaire absent : tools/moe/bopomofo.json.gz, contrôle de prononciation sauté)');
+if (moeGaps.length) { console.log(`\nÉcarts assumés avec le dictionnaire (${moeGaps.length}) :`); moeGaps.forEach(d => console.log('  ≠ ' + d)); }
 if (doubts.length) { console.log(`\nEntrées incertaines (${doubts.length}) :`); doubts.forEach(d => console.log('  ? ' + d)); }
 if (warnings.length) { console.log(`\nAvertissements (${warnings.length}) :`); warnings.forEach(w => console.log('  ! ' + w)); }
 if (errors.length) { console.log(`\nERREURS (${errors.length}) :`); errors.forEach(e => console.log('  ✗ ' + e)); process.exit(1); }

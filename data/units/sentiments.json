@@ -1,0 +1,58 @@
+{
+  "id": "sentiments",
+  "title": "Sentiments",
+  "icon": "心",
+  "level": "A2",
+  "grammar": [
+    {"title": "因為…所以…", "text": "因為 « parce que » introduit la cause, 所以 « donc » la conséquence. On peut employer l'un sans l'autre.", "examples": [["因為明天考試，所以我很緊張。", "Comme j'ai un examen demain, je suis stressé(e)."]]},
+    {"title": "覺得 : donner son avis", "text": "覺得 + phrase : « trouver que, avoir l'impression que ».", "examples": [["我覺得中文很有意思。", "Je trouve le chinois très intéressant."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "kai1xin1", "hanzi": "開心", "zhuyin": "ㄎㄞ ㄒㄧㄣ", "pinyin": "kāixīn", "fr": "joyeux, content"},
+      {"id": "nan2guo4", "hanzi": "難過", "zhuyin": "ㄋㄢˊ ㄍㄨㄛˋ", "pinyin": "nánguò", "fr": "triste"},
+      {"id": "sheng1qi4", "hanzi": "生氣", "zhuyin": "ㄕㄥ ㄑㄧˋ", "pinyin": "shēngqì", "fr": "en colère"},
+      {"id": "hai4pa4", "hanzi": "害怕", "zhuyin": "ㄏㄞˋ ㄆㄚˋ", "pinyin": "hàipà", "fr": "avoir peur"},
+      {"id": "jin3zhang1", "hanzi": "緊張", "zhuyin": "ㄐㄧㄣˇ ㄓㄤ", "pinyin": "jǐnzhāng", "fr": "nerveux, stressé"},
+      {"id": "dan1xin1", "hanzi": "擔心", "zhuyin": "ㄉㄢ ㄒㄧㄣ", "pinyin": "dānxīn", "fr": "s'inquiéter"}
+    ]},
+    {"words": [
+      {"id": "jue2de5", "hanzi": "覺得", "zhuyin": "ㄐㄩㄝˊ ˙ㄉㄜ", "pinyin": "juéde", "fr": "trouver, penser"},
+      {"id": "ai4", "hanzi": "愛", "zhuyin": "ㄞˋ", "pinyin": "ài", "fr": "aimer (d'amour) ; adorer"},
+      {"id": "xi1wang4", "hanzi": "希望", "zhuyin": "ㄒㄧ ㄨㄤˋ", "pinyin": "xīwàng", "fr": "espérer"},
+      {"id": "gan3jue2", "hanzi": "感覺", "zhuyin": "ㄍㄢˇ ㄐㄩㄝˊ", "pinyin": "gǎnjué", "fr": "sentir ; sensation"},
+      {"id": "xin1qing2", "hanzi": "心情", "zhuyin": "ㄒㄧㄣ ㄑㄧㄥˊ", "pinyin": "xīnqíng", "fr": "humeur"},
+      {"id": "wu2liao2", "hanzi": "無聊", "zhuyin": "ㄨˊ ㄌㄧㄠˊ", "pinyin": "wúliáo", "fr": "s'ennuyer ; ennuyeux"}
+    ]},
+    {"words": [
+      {"id": "yin1wei4", "hanzi": "因為", "zhuyin": "ㄧㄣ ㄨㄟˋ", "pinyin": "yīnwèi", "fr": "parce que"},
+      {"id": "suo3yi3", "hanzi": "所以", "zhuyin": "ㄙㄨㄛˇ ㄧˇ", "pinyin": "suǒyǐ", "fr": "donc"},
+      {"id": "zhen1", "hanzi": "真", "zhuyin": "ㄓㄣ", "pinyin": "zhēn", "fr": "vraiment"},
+      {"id": "fei1chang2", "hanzi": "非常", "zhuyin": "ㄈㄟ ㄔㄤˊ", "pinyin": "fēicháng", "fr": "extrêmement"},
+      {"id": "bi3jiao4", "hanzi": "比較", "zhuyin": "ㄅㄧˇ ㄐㄧㄠˋ", "pinyin": "bǐjiào", "fr": "plutôt, relativement"},
+      {"id": "dan4shi5", "hanzi": "但是", "zhuyin": "ㄉㄢˋ ˙ㄕ", "pinyin": "dànshi", "fr": "mais"}
+    ]},
+    {"words": [
+      {"id": "ku1", "hanzi": "哭", "zhuyin": "ㄎㄨ", "pinyin": "kū", "fr": "pleurer"},
+      {"id": "xiao4", "hanzi": "笑", "zhuyin": "ㄒㄧㄠˋ", "pinyin": "xiào", "fr": "rire, sourire"},
+      {"id": "fang4xin1", "hanzi": "放心", "zhuyin": "ㄈㄤˋ ㄒㄧㄣ", "pinyin": "fàngxīn", "fr": "être rassuré(e)"},
+      {"id": "jia1you2", "hanzi": "加油", "zhuyin": "ㄐㄧㄚ ㄧㄡˊ", "pinyin": "jiāyóu", "fr": "courage ! allez !"},
+      {"id": "mei2shi4", "hanzi": "沒事", "zhuyin": "ㄇㄟˊ ㄕˋ", "pinyin": "méishì", "fr": "ce n'est rien"},
+      {"id": "zen3me5le5", "hanzi": "怎麼了", "zhuyin": "ㄗㄣˇ ˙ㄇㄜ ˙ㄌㄜ", "pinyin": "zěnmele", "fr": "qu'est-ce qui se passe ?"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-sentiments-1", "tokens": ["我", "今天", "很", "開心"], "fr": "Je suis très content(e) aujourd'hui."},
+    {"id": "s-sentiments-2", "tokens": ["你", "怎麼了"], "fr": "Qu'est-ce qui ne va pas ?"},
+    {"id": "s-sentiments-3", "tokens": ["因為", "明天", "考試", "，", "所以", "我", "很", "緊張"], "fr": "Comme j'ai un examen demain, je suis stressé(e)."},
+    {"id": "s-sentiments-4", "tokens": ["不", "要", "擔心"], "fr": "Ne t'inquiète pas."}
+  ],
+  "dialogue": {"context": "Veille d'examen", "lines": [
+    {"id": "d-sentiments-1", "who": "A", "tokens": ["你", "怎麼了", "？", "心情", "不", "好", "嗎", "？"], "fr": "Qu'est-ce qui se passe ? Tu n'as pas le moral ?"},
+    {"id": "d-sentiments-2", "who": "B", "tokens": ["明天", "考試", "，", "我", "很", "緊張", "。"], "fr": "J'ai un examen demain, je suis stressé(e)."},
+    {"id": "d-sentiments-3", "who": "A", "tokens": ["不", "要", "擔心", "，", "你", "很", "認真", "！"], "fr": "Ne t'inquiète pas, tu travailles beaucoup !"},
+    {"id": "d-sentiments-4", "who": "B", "tokens": ["謝謝", "。", "但是", "中文", "真", "難", "！"], "fr": "Merci. Mais le chinois, c'est vraiment difficile !"},
+    {"id": "d-sentiments-5", "who": "A", "tokens": ["加油", "！", "你", "可以", "的", "！"], "fr": "Courage ! Tu peux y arriver !"},
+    {"id": "d-sentiments-6", "who": "B", "tokens": ["好", "，", "我", "會", "加油", "！"], "fr": "D'accord, je vais m'accrocher !"}
+  ]}
+}

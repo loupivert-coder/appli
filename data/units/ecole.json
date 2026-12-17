@@ -1,0 +1,57 @@
+{
+  "id": "ecole",
+  "title": "École et études",
+  "icon": "學",
+  "level": "A1",
+  "grammar": [
+    {"title": "用 : avec, en utilisant", "text": "用 + outil ou langue + verbe : « faire quelque chose avec… ».", "examples": [["我用中文寫字。", "J'écris en chinois."],["你用筆寫。", "Écris au stylo."]]},
+    {"title": "Questions sur le sens", "text": "Pour demander ce que veut dire un mot : …是什麼意思？ Pour vérifier qu'on a compris : 你聽懂了嗎？", "examples": [["這個字是什麼意思？", "Que veut dire ce caractère ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "jiao4shi4", "hanzi": "教室", "zhuyin": "ㄐㄧㄠˋ ㄕˋ", "pinyin": "jiàoshì", "fr": "salle de classe"},
+      {"id": "gong1ke4", "hanzi": "功課", "zhuyin": "ㄍㄨㄥ ㄎㄜˋ", "pinyin": "gōngkè", "fr": "devoirs"},
+      {"id": "kao3shi4", "hanzi": "考試", "zhuyin": "ㄎㄠˇ ㄕˋ", "pinyin": "kǎoshì", "fr": "examen ; passer un examen"},
+      {"id": "ke4-cours", "hanzi": "課", "zhuyin": "ㄎㄜˋ", "pinyin": "kè", "fr": "cours, leçon"},
+      {"id": "xue2qi2", "hanzi": "學期", "zhuyin": "ㄒㄩㄝˊ ㄑㄧˊ", "pinyin": "xuéqí", "fr": "semestre"},
+      {"id": "da4xue2", "hanzi": "大學", "zhuyin": "ㄉㄚˋ ㄒㄩㄝˊ", "pinyin": "dàxué", "fr": "université"}
+    ]},
+    {"words": [
+      {"id": "xie3", "hanzi": "寫", "zhuyin": "ㄒㄧㄝˇ", "pinyin": "xiě", "fr": "écrire"},
+      {"id": "nian4shu1", "hanzi": "念書", "zhuyin": "ㄋㄧㄢˋ ㄕㄨ", "pinyin": "niànshū", "fr": "étudier (à Taïwan)"},
+      {"id": "bi3", "hanzi": "筆", "zhuyin": "ㄅㄧˇ", "pinyin": "bǐ", "fr": "stylo"},
+      {"id": "zi4", "hanzi": "字", "zhuyin": "ㄗˋ", "pinyin": "zì", "fr": "caractère (écrit), mot"},
+      {"id": "yong4", "hanzi": "用", "zhuyin": "ㄩㄥˋ", "pinyin": "yòng", "fr": "utiliser ; avec"},
+      {"id": "bi3ji4ben3", "hanzi": "筆記本", "zhuyin": "ㄅㄧˇ ㄐㄧˋ ㄅㄣˇ", "pinyin": "bǐjì běn", "fr": "cahier"}
+    ]},
+    {"words": [
+      {"id": "wen4", "hanzi": "問", "zhuyin": "ㄨㄣˋ", "pinyin": "wèn", "fr": "demander, poser une question"},
+      {"id": "hui2da2", "hanzi": "回答", "zhuyin": "ㄏㄨㄟˊ ㄉㄚˊ", "pinyin": "huídá", "fr": "répondre"},
+      {"id": "wen4ti2", "hanzi": "問題", "zhuyin": "ㄨㄣˋ ㄊㄧˊ", "pinyin": "wèntí", "fr": "question ; problème"},
+      {"id": "yi4si5", "hanzi": "意思", "zhuyin": "ㄧˋ ˙ㄙ", "pinyin": "yìsi", "fr": "sens, signification"},
+      {"id": "jian3dan1", "hanzi": "簡單", "zhuyin": "ㄐㄧㄢˇ ㄉㄢ", "pinyin": "jiǎndān", "fr": "simple"},
+      {"id": "nan2", "hanzi": "難", "zhuyin": "ㄋㄢˊ", "pinyin": "nán", "fr": "difficile"}
+    ]},
+    {"words": [
+      {"id": "jiao1", "hanzi": "教", "zhuyin": "ㄐㄧㄠ", "pinyin": "jiāo", "fr": "enseigner"},
+      {"id": "lian4xi2", "hanzi": "練習", "zhuyin": "ㄌㄧㄢˋ ㄒㄧˊ", "pinyin": "liànxí", "fr": "s'exercer ; exercice"},
+      {"id": "ting1dong3", "hanzi": "聽懂", "zhuyin": "ㄊㄧㄥ ㄉㄨㄥˇ", "pinyin": "tīngdǒng", "fr": "comprendre (à l'oral)"},
+      {"id": "zhi1dao5", "hanzi": "知道", "zhuyin": "ㄓ ˙ㄉㄠ", "pinyin": "zhīdao", "fr": "savoir"},
+      {"id": "ren4zhen1", "hanzi": "認真", "zhuyin": "ㄖㄣˋ ㄓㄣ", "pinyin": "rènzhēn", "fr": "sérieux, appliqué"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-ecole-1", "tokens": ["中文", "不", "難"], "fr": "Le chinois n'est pas difficile."},
+    {"id": "s-ecole-2", "tokens": ["這", "個", "字", "是", "什麼", "意思"], "fr": "Que veut dire ce caractère ?"},
+    {"id": "s-ecole-3", "tokens": ["老師", "教", "我們", "中文"], "fr": "Le professeur nous enseigne le chinois."},
+    {"id": "s-ecole-4", "tokens": ["你", "聽懂", "了", "嗎"], "fr": "Tu as compris ?"}
+  ],
+  "dialogue": {"context": "Après le cours de chinois", "lines": [
+    {"id": "d-ecole-1", "who": "A", "tokens": ["今天", "的", "功課", "是", "什麼", "？"], "fr": "Quels sont les devoirs pour aujourd'hui ?"},
+    {"id": "d-ecole-2", "who": "B", "tokens": ["練習", "寫", "字", "。"], "fr": "S'exercer à écrire des caractères."},
+    {"id": "d-ecole-3", "who": "A", "tokens": ["中文", "字", "很", "難", "！"], "fr": "Les caractères chinois sont très difficiles !"},
+    {"id": "d-ecole-4", "who": "B", "tokens": ["不", "難", "，", "你", "要", "每天", "練習", "。"], "fr": "Pas si difficiles, il faut t'exercer tous les jours."},
+    {"id": "d-ecole-5", "who": "A", "tokens": ["這", "個", "字", "是", "什麼", "意思", "？"], "fr": "Que veut dire ce caractère ?"},
+    {"id": "d-ecole-6", "who": "B", "tokens": ["我", "不", "知道", "，", "我們", "問", "老師", "。"], "fr": "Je ne sais pas, demandons au professeur."}
+  ]}
+}

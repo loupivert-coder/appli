@@ -1,0 +1,58 @@
+{
+  "id": "loisirs",
+  "title": "Loisirs",
+  "icon": "球",
+  "level": "A1",
+  "grammar": [
+    {"title": "喜歡 + verbe", "text": "喜歡 « aimer » se place devant un nom ou devant un verbe : 喜歡 + activité. 最 « le plus » se met devant 喜歡.", "examples": [["我喜歡聽音樂。", "J'aime écouter de la musique."],["他最喜歡游泳。", "Ce qu'il préfère, c'est nager."]]},
+    {"title": "La fréquence", "text": "Les mots de fréquence (常常 souvent, 有時候 parfois, 每天 tous les jours) se placent avant le verbe.", "examples": [["我常常爬山。", "Je fais souvent de la randonnée."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "xi3huan1", "hanzi": "喜歡", "zhuyin": "ㄒㄧˇ ㄏㄨㄢ", "pinyin": "xǐhuān", "fr": "aimer (bien)"},
+      {"id": "kan4shu1", "hanzi": "看書", "zhuyin": "ㄎㄢˋ ㄕㄨ", "pinyin": "kànshū", "fr": "lire"},
+      {"id": "dian4ying3", "hanzi": "電影", "zhuyin": "ㄉㄧㄢˋ ㄧㄥˇ", "pinyin": "diànyǐng", "fr": "film"},
+      {"id": "kan4dian4ying3", "hanzi": "看電影", "zhuyin": "ㄎㄢˋ ㄉㄧㄢˋ ㄧㄥˇ", "pinyin": "kàn diànyǐng", "fr": "voir un film"},
+      {"id": "yin1yue4", "hanzi": "音樂", "zhuyin": "ㄧㄣ ㄩㄝˋ", "pinyin": "yīnyuè", "fr": "musique"},
+      {"id": "ting1", "hanzi": "聽", "zhuyin": "ㄊㄧㄥ", "pinyin": "tīng", "fr": "écouter"}
+    ]},
+    {"words": [
+      {"id": "chang4ge1", "hanzi": "唱歌", "zhuyin": "ㄔㄤˋ ㄍㄜ", "pinyin": "chànggē", "fr": "chanter"},
+      {"id": "tiao4wu3", "hanzi": "跳舞", "zhuyin": "ㄊㄧㄠˋ ㄨˇ", "pinyin": "tiàowǔ", "fr": "danser"},
+      {"id": "da3qiu2", "hanzi": "打球", "zhuyin": "ㄉㄚˇ ㄑㄧㄡˊ", "pinyin": "dǎqiú", "fr": "jouer au ballon"},
+      {"id": "lan2qiu2", "hanzi": "籃球", "zhuyin": "ㄌㄢˊ ㄑㄧㄡˊ", "pinyin": "lánqiú", "fr": "basket-ball"},
+      {"id": "you2yong3", "hanzi": "游泳", "zhuyin": "ㄧㄡˊ ㄩㄥˇ", "pinyin": "yóuyǒng", "fr": "nager"},
+      {"id": "pa2shan1", "hanzi": "爬山", "zhuyin": "ㄆㄚˊ ㄕㄢ", "pinyin": "páshān", "fr": "faire de la randonnée (en montagne)"}
+    ]},
+    {"words": [
+      {"id": "pao3bu4", "hanzi": "跑步", "zhuyin": "ㄆㄠˇ ㄅㄨˋ", "pinyin": "pǎobù", "fr": "courir"},
+      {"id": "yun4dong4", "hanzi": "運動", "zhuyin": "ㄩㄣˋ ㄉㄨㄥˋ", "pinyin": "yùndòng", "fr": "faire du sport ; sport"},
+      {"id": "wan2", "hanzi": "玩", "zhuyin": "ㄨㄢˊ", "pinyin": "wán", "fr": "jouer, s'amuser"},
+      {"id": "hao3wan2", "hanzi": "好玩", "zhuyin": "ㄏㄠˇ ㄨㄢˊ", "pinyin": "hǎowán", "fr": "amusant"},
+      {"id": "you3yi4si5", "hanzi": "有意思", "zhuyin": "ㄧㄡˇ ㄧˋ ˙ㄙ", "pinyin": "yǒu yìsi", "fr": "intéressant"},
+      {"id": "shang4wang3", "hanzi": "上網", "zhuyin": "ㄕㄤˋ ㄨㄤˇ", "pinyin": "shàngwǎng", "fr": "aller sur Internet"}
+    ]},
+    {"words": [
+      {"id": "chang2chang2", "hanzi": "常常", "zhuyin": "ㄔㄤˊ ㄔㄤˊ", "pinyin": "chángcháng", "fr": "souvent"},
+      {"id": "you3shi2hou4", "hanzi": "有時候", "zhuyin": "ㄧㄡˇ ㄕˊ ˙ㄏㄡ", "pinyin": "yǒu shíhou", "fr": "parfois"},
+      {"id": "zui4", "hanzi": "最", "zhuyin": "ㄗㄨㄟˋ", "pinyin": "zuì", "fr": "le plus"},
+      {"id": "xing4qu4", "hanzi": "興趣", "zhuyin": "ㄒㄧㄥˋ ㄑㄩˋ", "pinyin": "xìngqù", "fr": "centre d'intérêt"},
+      {"id": "dian4shi4", "hanzi": "電視", "zhuyin": "ㄉㄧㄢˋ ㄕˋ", "pinyin": "diànshì", "fr": "télévision"},
+      {"id": "zhao4xiang4", "hanzi": "照相", "zhuyin": "ㄓㄠˋ ㄒㄧㄤˋ", "pinyin": "zhàoxiàng", "fr": "prendre une photo"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-loisirs-1", "tokens": ["我", "喜歡", "聽", "音樂"], "fr": "J'aime écouter de la musique."},
+    {"id": "s-loisirs-2", "tokens": ["你", "常常", "運動", "嗎"], "fr": "Tu fais souvent du sport ?"},
+    {"id": "s-loisirs-3", "tokens": ["週末", "我們", "一起", "去", "爬山"], "fr": "Ce week-end, allons faire de la randonnée ensemble."},
+    {"id": "s-loisirs-4", "tokens": ["他", "最", "喜歡", "游泳"], "fr": "Ce qu'il préfère, c'est nager."}
+  ],
+  "dialogue": {"context": "Parler de ses loisirs", "lines": [
+    {"id": "d-loisirs-1", "who": "A", "tokens": ["你", "的", "興趣", "是", "什麼", "？"], "fr": "Quels sont tes centres d'intérêt ?"},
+    {"id": "d-loisirs-2", "who": "B", "tokens": ["我", "喜歡", "看", "電影", "和", "聽", "音樂", "。", "你", "呢", "？"], "fr": "J'aime voir des films et écouter de la musique. Et toi ?"},
+    {"id": "d-loisirs-3", "who": "A", "tokens": ["我", "喜歡", "運動", "，", "我", "常常", "去", "爬山", "。"], "fr": "J'aime le sport, je vais souvent randonner."},
+    {"id": "d-loisirs-4", "who": "B", "tokens": ["爬山", "好玩", "嗎", "？"], "fr": "C'est amusant, la randonnée ?"},
+    {"id": "d-loisirs-5", "who": "A", "tokens": ["很", "好玩", "！", "週末", "我們", "一起", "去", "，", "好", "嗎", "？"], "fr": "Très ! On y va ensemble ce week-end ?"},
+    {"id": "d-loisirs-6", "who": "B", "tokens": ["好", "！"], "fr": "D'accord !"}
+  ]}
+}

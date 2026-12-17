@@ -3,28 +3,54 @@
   "title": "La famille",
   "icon": "家",
   "level": "A1",
+  "grammar": [
+    {"title": "的 : la possession", "text": "的 relie le possesseur à l'objet : 我的書 « mon livre ». Avec la famille proche et les amis, on l'omet souvent : 我媽媽 « ma mère ».", "examples": [["這是我的朋友。", "C'est mon ami(e)."],["我爸爸是老師。", "Mon père est professeur."]]},
+    {"title": "有 et 沒有", "text": "有 signifie « avoir » ou « il y a ». Sa négation est toujours 沒有, jamais 不有.", "examples": [["我有一個哥哥。", "J'ai un grand frère."],["我沒有兄弟姐妹。", "Je n'ai pas de frères et sœurs."]]}
+  ],
   "lessons": [
     {"words": [
       {"id": "ba4ba5", "hanzi": "爸爸", "zhuyin": "ㄅㄚˋ ˙ㄅㄚ", "pinyin": "bàba", "fr": "papa"},
       {"id": "ma1ma5", "hanzi": "媽媽", "zhuyin": "ㄇㄚ ˙ㄇㄚ", "pinyin": "māma", "fr": "maman"},
       {"id": "ge1ge5", "hanzi": "哥哥", "zhuyin": "ㄍㄜ ˙ㄍㄜ", "pinyin": "gēge", "fr": "grand frère"},
-      {"id": "jie3jie5", "hanzi": "姊姊", "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ", "pinyin": "jiějie", "fr": "grande sœur"}
+      {"id": "jie3jie5", "hanzi": "姐姐", "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ", "pinyin": "jiějie", "fr": "grande sœur", "note": "On écrit aussi 姊姊."},
+      {"id": "di4di5", "hanzi": "弟弟", "zhuyin": "ㄉㄧˋ ˙ㄉㄧ", "pinyin": "dìdi", "fr": "petit frère"},
+      {"id": "mei4mei5", "hanzi": "妹妹", "zhuyin": "ㄇㄟˋ ˙ㄇㄟ", "pinyin": "mèimei", "fr": "petite sœur"}
     ]},
     {"words": [
-      {"id": "di4di5", "hanzi": "弟弟", "zhuyin": "ㄉㄧˋ ˙ㄉㄧ", "pinyin": "dìdi", "fr": "petit frère"},
-      {"id": "mei4mei5", "hanzi": "妹妹", "zhuyin": "ㄇㄟˋ ˙ㄇㄟ", "pinyin": "mèimei", "fr": "petite sœur"},
-      {"id": "peng2you3", "hanzi": "朋友", "zhuyin": "ㄆㄥˊ ㄧㄡˇ", "pinyin": "péngyǒu", "fr": "ami(e)"},
-      {"id": "jia1", "hanzi": "家", "zhuyin": "ㄐㄧㄚ", "pinyin": "jiā", "fr": "maison, famille"}
+      {"id": "jia1", "hanzi": "家", "zhuyin": "ㄐㄧㄚ", "pinyin": "jiā", "fr": "maison, famille"},
+      {"id": "de5", "hanzi": "的", "zhuyin": "˙ㄉㄜ", "pinyin": "de", "fr": "(particule de possession)"},
+      {"id": "you3", "hanzi": "有", "zhuyin": "ㄧㄡˇ", "pinyin": "yǒu", "fr": "avoir ; il y a"},
+      {"id": "mei2you3", "hanzi": "沒有", "zhuyin": "ㄇㄟˊ ㄧㄡˇ", "pinyin": "méiyǒu", "fr": "ne pas avoir ; il n'y a pas"},
+      {"id": "han4", "hanzi": "和", "zhuyin": "ㄏㄢˋ", "pinyin": "hàn", "fr": "et (entre deux noms)", "incertain": "À Taïwan on entend ㄏㄢˋ (hàn) et ㄏㄜˊ (hé) ; le dictionnaire du ministère donne les deux."},
+      {"id": "xiong1di4jie3mei4", "hanzi": "兄弟姐妹", "zhuyin": "ㄒㄩㄥ ㄉㄧˋ ㄐㄧㄝˇ ㄇㄟˋ", "pinyin": "xiōngdì jiěmèi", "fr": "frères et sœurs"}
+    ]},
+    {"words": [
+      {"id": "ye2ye5", "hanzi": "爺爺", "zhuyin": "ㄧㄝˊ ˙ㄧㄝ", "pinyin": "yéye", "fr": "grand-père (côté paternel)"},
+      {"id": "nai3nai5", "hanzi": "奶奶", "zhuyin": "ㄋㄞˇ ˙ㄋㄞ", "pinyin": "nǎinai", "fr": "grand-mère (côté paternel)"},
+      {"id": "wai4gong1", "hanzi": "外公", "zhuyin": "ㄨㄞˋ ㄍㄨㄥ", "pinyin": "wàigōng", "fr": "grand-père (côté maternel)"},
+      {"id": "wai4po2", "hanzi": "外婆", "zhuyin": "ㄨㄞˋ ㄆㄛˊ", "pinyin": "wàipó", "fr": "grand-mère (côté maternel)"},
+      {"id": "er2zi3", "hanzi": "兒子", "zhuyin": "ㄦˊ ㄗˇ", "pinyin": "érzǐ", "fr": "fils"},
+      {"id": "nv3er2", "hanzi": "女兒", "zhuyin": "ㄋㄩˇ ㄦˊ", "pinyin": "nǚ'ér", "fr": "fille (enfant)"}
+    ]},
+    {"words": [
+      {"id": "tai4tai5", "hanzi": "太太", "zhuyin": "ㄊㄞˋ ˙ㄊㄞ", "pinyin": "tàitai", "fr": "épouse ; madame"},
+      {"id": "hai2zi5", "hanzi": "孩子", "zhuyin": "ㄏㄞˊ ˙ㄗ", "pinyin": "háizi", "fr": "enfant"},
+      {"id": "xiao3hai2", "hanzi": "小孩", "zhuyin": "ㄒㄧㄠˇ ㄏㄞˊ", "pinyin": "xiǎohái", "fr": "enfant (courant à Taïwan)"},
+      {"id": "dou1", "hanzi": "都", "zhuyin": "ㄉㄡ", "pinyin": "dōu", "fr": "tous, tout"},
+      {"id": "zhi3", "hanzi": "只", "zhuyin": "ㄓˇ", "pinyin": "zhǐ", "fr": "seulement"}
     ]}
   ],
   "sentences": [
     {"id": "s-famille-1", "tokens": ["他", "是", "我", "哥哥"], "fr": "C'est mon grand frère."},
-    {"id": "s-famille-2", "tokens": ["我", "爸爸", "是", "老師"], "fr": "Mon père est professeur."}
+    {"id": "s-famille-2", "tokens": ["我", "爸爸", "是", "老師"], "fr": "Mon père est professeur."},
+    {"id": "s-famille-3", "tokens": ["我", "有", "一", "個", "妹妹"], "fr": "J'ai une petite sœur."},
+    {"id": "s-famille-4", "tokens": ["我", "沒有", "兄弟姐妹"], "fr": "Je n'ai pas de frères et sœurs."}
   ],
-  "dialogue": {"context": "Présenter sa famille", "lines": [
-    {"id": "d-famille-1", "who": "A", "tokens": ["他", "是", "我", "爸爸", "。"], "fr": "Voici mon père."},
-    {"id": "d-famille-2", "who": "B", "tokens": ["你好", "！", "我", "是", "法國人", "。"], "fr": "Bonjour ! Je suis français(e)."},
-    {"id": "d-famille-3", "who": "A", "tokens": ["我", "爸爸", "是", "老師", "。"], "fr": "Mon père est professeur."},
-    {"id": "d-famille-4", "who": "B", "tokens": ["我", "媽媽", "是", "老師", "！"], "fr": "Ma mère est professeure !"}
+  "dialogue": {"context": "Parler de sa famille", "lines": [
+    {"id": "d-famille-1", "who": "A", "tokens": ["你", "家", "有", "幾", "個", "人", "？"], "fr": "Combien êtes-vous dans ta famille ?"},
+    {"id": "d-famille-2", "who": "B", "tokens": ["我", "家", "有", "四", "個", "人", "：", "爸爸", "、", "媽媽", "、", "姐姐", "和", "我", "。"], "fr": "Nous sommes quatre : papa, maman, ma grande sœur et moi."},
+    {"id": "d-famille-3", "who": "A", "tokens": ["你", "姐姐", "是", "學生", "嗎", "？"], "fr": "Ta grande sœur est étudiante ?"},
+    {"id": "d-famille-4", "who": "B", "tokens": ["不", "是", "，", "她", "是", "老師", "。", "你", "呢", "？"], "fr": "Non, elle est professeure. Et toi ?"},
+    {"id": "d-famille-5", "who": "A", "tokens": ["我", "只", "有", "一", "個", "弟弟", "。"], "fr": "J'ai seulement un petit frère."}
   ]}
 }

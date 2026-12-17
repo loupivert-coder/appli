@@ -1,0 +1,57 @@
+{
+  "id": "fruits-saveurs",
+  "title": "Fruits et saveurs",
+  "icon": "果",
+  "level": "A2",
+  "grammar": [
+    {"title": "又…又…", "text": "又 + adjectif + 又 + adjectif : « à la fois… et… ».", "examples": [["臺灣的芒果又香又甜。", "Les mangues de Taïwan sont à la fois parfumées et sucrées."]]},
+    {"title": "Adjectif + 的", "text": "Adjectif + 的 désigne une chose qui a cette qualité, sans répéter le nom.", "examples": [["我不喜歡苦的。", "Je n'aime pas ce qui est amer."],["有甜的嗎？", "Vous en avez des sucrés ?"]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "shui3guo3", "hanzi": "水果", "zhuyin": "ㄕㄨㄟˇ ㄍㄨㄛˇ", "pinyin": "shuǐguǒ", "fr": "fruit"},
+      {"id": "mang2guo3", "hanzi": "芒果", "zhuyin": "ㄇㄤˊ ㄍㄨㄛˇ", "pinyin": "mángguǒ", "fr": "mangue"},
+      {"id": "xiang1jiao1", "hanzi": "香蕉", "zhuyin": "ㄒㄧㄤ ㄐㄧㄠ", "pinyin": "xiāngjiāo", "fr": "banane"},
+      {"id": "xi1gua1", "hanzi": "西瓜", "zhuyin": "ㄒㄧ ㄍㄨㄚ", "pinyin": "xīguā", "fr": "pastèque"},
+      {"id": "feng4li2", "hanzi": "鳳梨", "zhuyin": "ㄈㄥˋ ㄌㄧˊ", "pinyin": "fènglí", "fr": "ananas (mot de Taïwan)"},
+      {"id": "ping2guo3", "hanzi": "蘋果", "zhuyin": "ㄆㄧㄥˊ ㄍㄨㄛˇ", "pinyin": "píngguǒ", "fr": "pomme"}
+    ]},
+    {"words": [
+      {"id": "pu2tao2", "hanzi": "葡萄", "zhuyin": "ㄆㄨˊ ㄊㄠˊ", "pinyin": "pútáo", "fr": "raisin"},
+      {"id": "cao3mei2", "hanzi": "草莓", "zhuyin": "ㄘㄠˇ ㄇㄟˊ", "pinyin": "cǎoméi", "fr": "fraise"},
+      {"id": "ba1le4", "hanzi": "芭樂", "zhuyin": "ㄅㄚ ㄌㄜˋ", "pinyin": "bālè", "fr": "goyave"},
+      {"id": "shi4jia1", "hanzi": "釋迦", "zhuyin": "ㄕˋ ㄐㄧㄚ", "pinyin": "shìjiā", "fr": "pomme-cannelle"},
+      {"id": "li4zhi1", "hanzi": "荔枝", "zhuyin": "ㄌㄧˋ ㄓ", "pinyin": "lìzhī", "fr": "litchi"},
+      {"id": "suan1", "hanzi": "酸", "zhuyin": "ㄙㄨㄢ", "pinyin": "suān", "fr": "acide"}
+    ]},
+    {"words": [
+      {"id": "ku3", "hanzi": "苦", "zhuyin": "ㄎㄨˇ", "pinyin": "kǔ", "fr": "amer"},
+      {"id": "wei4dao4", "hanzi": "味道", "zhuyin": "ㄨㄟˋ ㄉㄠˋ", "pinyin": "wèidào", "fr": "goût, saveur"},
+      {"id": "xin1xian5", "hanzi": "新鮮", "zhuyin": "ㄒㄧㄣ ˙ㄒㄧㄢ", "pinyin": "xīnxian", "fr": "frais"},
+      {"id": "you4", "hanzi": "又", "zhuyin": "ㄧㄡˋ", "pinyin": "yòu", "fr": "à la fois ; de nouveau"},
+      {"id": "shou2", "hanzi": "熟", "zhuyin": "ㄕㄡˊ", "pinyin": "shóu", "fr": "mûr ; cuit", "incertain": "Le dictionnaire donne ㄕㄨˊ (lecture de lecture) et ㄕㄡˊ (lecture orale, la plus courante)."},
+      {"id": "gong1jin1", "hanzi": "公斤", "zhuyin": "ㄍㄨㄥ ㄐㄧㄣ", "pinyin": "gōngjīn", "fr": "kilogramme"}
+    ]},
+    {"words": [
+      {"id": "jin1", "hanzi": "斤", "zhuyin": "ㄐㄧㄣ", "pinyin": "jīn", "fr": "livre taïwanaise (600 g)"},
+      {"id": "qie1", "hanzi": "切", "zhuyin": "ㄑㄧㄝ", "pinyin": "qiē", "fr": "couper"},
+      {"id": "shi4chi1", "hanzi": "試吃", "zhuyin": "ㄕˋ ㄔ", "pinyin": "shìchī", "fr": "goûter (un échantillon)"},
+      {"id": "tian2dian3", "hanzi": "甜點", "zhuyin": "ㄊㄧㄢˊ ㄉㄧㄢˇ", "pinyin": "tiándiǎn", "fr": "dessert"},
+      {"id": "dan4gao1", "hanzi": "蛋糕", "zhuyin": "ㄉㄢˋ ㄍㄠ", "pinyin": "dàngāo", "fr": "gâteau"},
+      {"id": "bing1qi2lin2", "hanzi": "冰淇淋", "zhuyin": "ㄅㄧㄥ ㄑㄧˊ ㄌㄧㄣˊ", "pinyin": "bīngqílín", "fr": "glace (crème glacée)"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-fruits-saveurs-1", "tokens": ["臺灣", "的", "芒果", "又", "香", "又", "甜"], "fr": "Les mangues de Taïwan sont à la fois parfumées et sucrées."},
+    {"id": "s-fruits-saveurs-2", "tokens": ["這", "個", "鳳梨", "很", "新鮮"], "fr": "Cet ananas est très frais."},
+    {"id": "s-fruits-saveurs-3", "tokens": ["一", "斤", "多少錢"], "fr": "Combien la livre ?"},
+    {"id": "s-fruits-saveurs-4", "tokens": ["我", "不", "喜歡", "苦", "的"], "fr": "Je n'aime pas ce qui est amer."}
+  ],
+  "dialogue": {"context": "Au stand de fruits", "lines": [
+    {"id": "d-fruits-saveurs-1", "who": "B", "tokens": ["老闆", "，", "芒果", "一", "斤", "多少錢", "？"], "fr": "Patron, combien la livre de mangues ?"},
+    {"id": "d-fruits-saveurs-2", "who": "A", "tokens": ["一", "斤", "八", "十", "塊", "。", "你", "要", "試吃", "嗎", "？"], "fr": "Quatre-vingts dollars la livre. Vous voulez goûter ?"},
+    {"id": "d-fruits-saveurs-3", "who": "B", "tokens": ["好", "，", "謝謝", "。", "又", "香", "又", "甜", "！"], "fr": "Oui, merci. C'est parfumé et sucré !"},
+    {"id": "d-fruits-saveurs-4", "who": "A", "tokens": ["這", "是", "今天", "的", "，", "很", "新鮮", "。"], "fr": "Elles sont arrivées aujourd'hui, très fraîches."},
+    {"id": "d-fruits-saveurs-5", "who": "B", "tokens": ["我", "要", "兩", "斤", "。"], "fr": "J'en prends deux livres."}
+  ]}
+}

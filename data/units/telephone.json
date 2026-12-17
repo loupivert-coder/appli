@@ -1,0 +1,56 @@
+{
+  "id": "telephone",
+  "title": "Au téléphone",
+  "icon": "話",
+  "level": "A2",
+  "grammar": [
+    {"title": "正在 : en train de", "text": "正在 + verbe décrit une action en cours. On peut ajouter 呢 à la fin.", "examples": [["他正在開會。", "Il est en réunion."],["我正在吃飯呢。", "Je suis en train de manger."]]},
+    {"title": "一下 : un petit moment", "text": "Après un verbe, 一下 adoucit la demande : « juste un instant, un peu ».", "examples": [["請等一下。", "Un instant, s'il vous plaît."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "shou3ji1", "hanzi": "手機", "zhuyin": "ㄕㄡˇ ㄐㄧ", "pinyin": "shǒujī", "fr": "téléphone portable"},
+      {"id": "da3dian4hua4", "hanzi": "打電話", "zhuyin": "ㄉㄚˇ ㄉㄧㄢˋ ㄏㄨㄚˋ", "pinyin": "dǎ diànhuà", "fr": "téléphoner"},
+      {"id": "wei2", "hanzi": "喂", "zhuyin": "ㄨㄟˊ", "pinyin": "wéi", "fr": "allô ?", "incertain": "Le dictionnaire donne ㄨㄟˋ ; au téléphone, on dit le plus souvent ㄨㄟˊ (wéi)."},
+      {"id": "jie1", "hanzi": "接", "zhuyin": "ㄐㄧㄝ", "pinyin": "jiē", "fr": "répondre (au téléphone) ; aller chercher"},
+      {"id": "xun4xi2", "hanzi": "訊息", "zhuyin": "ㄒㄩㄣˋ ㄒㄧˊ", "pinyin": "xùnxí", "fr": "message"},
+      {"id": "chuan2", "hanzi": "傳", "zhuyin": "ㄔㄨㄢˊ", "pinyin": "chuán", "fr": "envoyer (un message)"}
+    ]},
+    {"words": [
+      {"id": "zheng4zai4", "hanzi": "正在", "zhuyin": "ㄓㄥˋ ㄗㄞˋ", "pinyin": "zhèngzài", "fr": "être en train de"},
+      {"id": "deng3yi2xia4", "hanzi": "等一下", "zhuyin": "ㄉㄥˇ ㄧˊ ㄒㄧㄚˋ", "pinyin": "děng yíxià", "fr": "attendre un instant"},
+      {"id": "yi2xia4", "hanzi": "一下", "zhuyin": "ㄧˊ ㄒㄧㄚˋ", "pinyin": "yíxià", "fr": "un instant, un peu"},
+      {"id": "bu2zai4", "hanzi": "不在", "zhuyin": "ㄅㄨˊ ㄗㄞˋ", "pinyin": "búzài", "fr": "ne pas être là"},
+      {"id": "hui2", "hanzi": "回", "zhuyin": "ㄏㄨㄟˊ", "pinyin": "huí", "fr": "rentrer ; répondre (à un message)"},
+      {"id": "kuai4-rapide", "hanzi": "快", "zhuyin": "ㄎㄨㄞˋ", "pinyin": "kuài", "fr": "rapide ; vite"}
+    ]},
+    {"words": [
+      {"id": "da3cuo4", "hanzi": "打錯", "zhuyin": "ㄉㄚˇ ㄘㄨㄛˋ", "pinyin": "dǎcuò", "fr": "se tromper de numéro"},
+      {"id": "sheng1yin1", "hanzi": "聲音", "zhuyin": "ㄕㄥ ㄧㄣ", "pinyin": "shēngyīn", "fr": "voix, son"},
+      {"id": "da4sheng1", "hanzi": "大聲", "zhuyin": "ㄉㄚˋ ㄕㄥ", "pinyin": "dàshēng", "fr": "fort (voix)"},
+      {"id": "qing1chu3", "hanzi": "清楚", "zhuyin": "ㄑㄧㄥ ㄔㄨˇ", "pinyin": "qīngchǔ", "fr": "clair"},
+      {"id": "man4", "hanzi": "慢", "zhuyin": "ㄇㄢˋ", "pinyin": "màn", "fr": "lent"},
+      {"id": "wang3lu4", "hanzi": "網路", "zhuyin": "ㄨㄤˇ ㄌㄨˋ", "pinyin": "wǎnglù", "fr": "Internet"}
+    ]},
+    {"words": [
+      {"id": "shi4xun4", "hanzi": "視訊", "zhuyin": "ㄕˋ ㄒㄩㄣˋ", "pinyin": "shìxùn", "fr": "appel vidéo"},
+      {"id": "zhao4pian4", "hanzi": "照片", "zhuyin": "ㄓㄠˋ ㄆㄧㄢˋ", "pinyin": "zhàopiàn", "fr": "photo"},
+      {"id": "chong1dian4", "hanzi": "充電", "zhuyin": "ㄔㄨㄥ ㄉㄧㄢˋ", "pinyin": "chōngdiàn", "fr": "recharger"},
+      {"id": "mei2dian4", "hanzi": "沒電", "zhuyin": "ㄇㄟˊ ㄉㄧㄢˋ", "pinyin": "méidiàn", "fr": "ne plus avoir de batterie"},
+      {"id": "xun4hao4", "hanzi": "訊號", "zhuyin": "ㄒㄩㄣˋ ㄏㄠˋ", "pinyin": "xùnhào", "fr": "réseau, signal"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-telephone-1", "tokens": ["他", "正在", "開會"], "fr": "Il est en réunion."},
+    {"id": "s-telephone-2", "tokens": ["請", "等一下"], "fr": "Un instant, s'il vous plaît."},
+    {"id": "s-telephone-3", "tokens": ["你", "打錯", "了"], "fr": "Vous vous êtes trompé(e) de numéro."},
+    {"id": "s-telephone-4", "tokens": ["我", "的", "手機", "沒電", "了"], "fr": "Mon téléphone n'a plus de batterie."}
+  ],
+  "dialogue": {"context": "Un appel au bureau", "lines": [
+    {"id": "d-telephone-1", "who": "A", "tokens": ["喂", "？"], "fr": "Allô ?"},
+    {"id": "d-telephone-2", "who": "B", "tokens": ["喂", "，", "你好", "！", "請問", "經理", "在", "嗎", "？"], "fr": "Allô, bonjour ! Le directeur est là, s'il vous plaît ?"},
+    {"id": "d-telephone-3", "who": "A", "tokens": ["他", "不在", "，", "他", "正在", "開會", "。"], "fr": "Il n'est pas là, il est en réunion."},
+    {"id": "d-telephone-4", "who": "B", "tokens": ["好", "，", "我", "晚", "一點", "再", "打電話", "。"], "fr": "D'accord, je rappellerai un peu plus tard."},
+    {"id": "d-telephone-5", "who": "A", "tokens": ["好", "，", "再見", "！"], "fr": "D'accord, au revoir !"}
+  ]}
+}

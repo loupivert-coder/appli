@@ -1,0 +1,56 @@
+{
+  "id": "comparer",
+  "title": "Comparer",
+  "icon": "比",
+  "level": "A2",
+  "grammar": [
+    {"title": "比 : plus… que", "text": "A 比 B + adjectif : « A est plus… que B ». On ne met pas 很 devant l'adjectif, mais on peut ajouter 更 « encore plus ».", "examples": [["哥哥比我高。", "Mon grand frère est plus grand que moi."],["今天比昨天更熱。", "Aujourd'hui, il fait encore plus chaud qu'hier."]]},
+    {"title": "一樣 et 沒有", "text": "A 跟 B 一樣 + adjectif : « aussi… que ». A 沒有 B + adjectif : « moins… que ».", "examples": [["我跟他一樣高。", "Je suis aussi grand(e) que lui."],["臺北沒有高雄熱。", "Il fait moins chaud à Taipei qu'à Kaohsiung."]]}
+  ],
+  "lessons": [
+    {"words": [
+      {"id": "bi3-comparaison", "hanzi": "比", "zhuyin": "ㄅㄧˇ", "pinyin": "bǐ", "fr": "(comparaison) plus… que"},
+      {"id": "geng4", "hanzi": "更", "zhuyin": "ㄍㄥˋ", "pinyin": "gèng", "fr": "encore plus"},
+      {"id": "yi2yang4", "hanzi": "一樣", "zhuyin": "ㄧˊ ㄧㄤˋ", "pinyin": "yíyàng", "fr": "pareil, identique"},
+      {"id": "gen1", "hanzi": "跟", "zhuyin": "ㄍㄣ", "pinyin": "gēn", "fr": "avec ; et"},
+      {"id": "bu4tong2", "hanzi": "不同", "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ", "pinyin": "bùtóng", "fr": "différent"},
+      {"id": "cha4", "hanzi": "差", "zhuyin": "ㄔㄚˋ", "pinyin": "chà", "fr": "mauvais, médiocre"}
+    ]},
+    {"words": [
+      {"id": "gao1", "hanzi": "高", "zhuyin": "ㄍㄠ", "pinyin": "gāo", "fr": "grand, haut"},
+      {"id": "ai3", "hanzi": "矮", "zhuyin": "ㄞˇ", "pinyin": "ǎi", "fr": "petit (taille)"},
+      {"id": "pang4", "hanzi": "胖", "zhuyin": "ㄆㄤˋ", "pinyin": "pàng", "fr": "gros"},
+      {"id": "shou4", "hanzi": "瘦", "zhuyin": "ㄕㄡˋ", "pinyin": "shòu", "fr": "mince"},
+      {"id": "chang2", "hanzi": "長", "zhuyin": "ㄔㄤˊ", "pinyin": "cháng", "fr": "long"},
+      {"id": "duan3", "hanzi": "短", "zhuyin": "ㄉㄨㄢˇ", "pinyin": "duǎn", "fr": "court"}
+    ]},
+    {"words": [
+      {"id": "jiu4-vieux", "hanzi": "舊", "zhuyin": "ㄐㄧㄡˋ", "pinyin": "jiù", "fr": "vieux, usé (objet)"},
+      {"id": "lao3", "hanzi": "老", "zhuyin": "ㄌㄠˇ", "pinyin": "lǎo", "fr": "vieux, âgé"},
+      {"id": "nian2qing1", "hanzi": "年輕", "zhuyin": "ㄋㄧㄢˊ ㄑㄧㄥ", "pinyin": "niánqīng", "fr": "jeune"},
+      {"id": "zhong4", "hanzi": "重", "zhuyin": "ㄓㄨㄥˋ", "pinyin": "zhòng", "fr": "lourd"},
+      {"id": "qing1", "hanzi": "輕", "zhuyin": "ㄑㄧㄥ", "pinyin": "qīng", "fr": "léger"},
+      {"id": "rong2yi4", "hanzi": "容易", "zhuyin": "ㄖㄨㄥˊ ㄧˋ", "pinyin": "róngyì", "fr": "facile"}
+    ]},
+    {"words": [
+      {"id": "huai4", "hanzi": "壞", "zhuyin": "ㄏㄨㄞˋ", "pinyin": "huài", "fr": "mauvais ; en panne"},
+      {"id": "cuo4", "hanzi": "錯", "zhuyin": "ㄘㄨㄛˋ", "pinyin": "cuò", "fr": "faux, erroné"},
+      {"id": "yue4lai2yue4", "hanzi": "越來越", "zhuyin": "ㄩㄝˋ ㄌㄞˊ ㄩㄝˋ", "pinyin": "yuèláiyuè", "fr": "de plus en plus"},
+      {"id": "yi4ban1", "hanzi": "一般", "zhuyin": "ㄧˋ ㄅㄢ", "pinyin": "yìbān", "fr": "ordinaire, habituel"}
+    ]}
+  ],
+  "sentences": [
+    {"id": "s-comparer-1", "tokens": ["哥哥", "比", "我", "高"], "fr": "Mon grand frère est plus grand que moi."},
+    {"id": "s-comparer-2", "tokens": ["今天", "比", "昨天", "更", "熱"], "fr": "Aujourd'hui, il fait encore plus chaud qu'hier."},
+    {"id": "s-comparer-3", "tokens": ["我", "跟", "他", "一樣", "高"], "fr": "Je suis aussi grand(e) que lui."},
+    {"id": "s-comparer-4", "tokens": ["中文", "越來越", "容易"], "fr": "Le chinois devient de plus en plus facile."}
+  ],
+  "dialogue": {"context": "Taipei ou Kaohsiung ?", "lines": [
+    {"id": "d-comparer-1", "who": "A", "tokens": ["臺北", "跟", "高雄", "，", "哪", "個", "比較", "熱", "？"], "fr": "Entre Taipei et Kaohsiung, où fait-il le plus chaud ?"},
+    {"id": "d-comparer-2", "who": "B", "tokens": ["高雄", "比", "臺北", "熱", "。"], "fr": "Il fait plus chaud à Kaohsiung qu'à Taipei."},
+    {"id": "d-comparer-3", "who": "A", "tokens": ["高雄", "的", "冬天", "冷", "嗎", "？"], "fr": "L'hiver est froid à Kaohsiung ?"},
+    {"id": "d-comparer-4", "who": "B", "tokens": ["不", "冷", "，", "高雄", "沒有", "臺北", "冷", "。"], "fr": "Non, il fait moins froid à Kaohsiung qu'à Taipei."},
+    {"id": "d-comparer-5", "who": "A", "tokens": ["我", "比較", "喜歡", "熱", "的", "地方", "。"], "fr": "Je préfère les endroits chauds."},
+    {"id": "d-comparer-6", "who": "B", "tokens": ["你", "一定", "會", "喜歡", "高雄", "！"], "fr": "Tu vas sûrement aimer Kaohsiung !"}
+  ]}
+}
