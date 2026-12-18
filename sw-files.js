@@ -1,6 +1,6 @@
 // Généré par npm run build : ne pas modifier à la main.
 self.LANTERNE = {
- "version": "1924af9fb18b",
+ "version": "4f836d8d525b",
  "files": [
   "index.html",
   "manifest.webmanifest",

@@ -15,8 +15,9 @@ self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(APP);
     await c.addAll(files.map(f => new Request(abs(f), { cache: 'reload' })));
-    // première installation : actif tout de suite ; sinon on attend l'accord de l'utilisateur
-    if (!self.registration.active) await self.skipWaiting();
+    // nouvelle version : elle remplace l'ancienne tout de suite (la page se recharge d'elle-même ;
+    // la progression, gardée dans localStorage, n'est pas touchée)
+    await self.skipWaiting();
   })());
 });
 
